@@ -1102,3 +1102,234 @@ ggsave(
   # width/height 미지정 → 현재 디바이스 크기 사용
 )
 
+
+
+
+
+
+
+
+######## RAW Data Visualization
+# ---------- (한 번만) 기본 설정 ----------
+time_levels_raw <- c("T0","T1","T2","T3","T4")
+
+# pattern aesthetics가 이미 있으면 그걸 쓰고, 없으면 기본값
+pattern_levels0 <- if (exists("pattern_levels")) pattern_levels else c("Majority","Minority","Diffusion")
+pattern_fill0   <- if (exists("pattern_fill"))   pattern_fill   else c("Majority"="#e3f2fd", "Minority"="#ffe0b2", "Diffusion"="#e0f2f1")
+pattern_color0  <- if (exists("pattern_color"))  pattern_color  else c("Majority"="#1f77b4","Minority"="#ff7f0e","Diffusion"="#2ca02c")
+
+# box/line 정렬용 dodge 폭 (지금 네 코드에서 add_indiv_lines_to_behavior에 0.43을 쓰고 있어서 그걸 기본으로)
+dodge_w_raw <- 0.43
+
+traj_suffix <- function(g) {
+  c(always_pos="POS", always_neg="NEG", mixed="MIXED")[[g]]
+}
+
+# ggplot의 dodge와 동일한 offset 계산
+get_dodge_offsets_local <- function(levels, dodge_width) {
+  n <- length(levels)
+  offs <- ((seq_len(n) - 1) - (n - 1) / 2) * (dodge_width / n)
+  stats::setNames(offs, levels)
+}
+
+# ---------- 핵심: RAW boxplot + individual trajectories + task_type 세로 facet ----------
+plot_raw_box_with_traj <- function(
+    data, dv, ylab,
+    ylims = NULL,
+    dodge_width = dodge_w_raw,
+    indiv_alpha = 0.18,
+    indiv_linewidth = 0.25,
+    
+    # --- NEW: raw points ---
+    show_points = TRUE,
+    point_jitter = TRUE,
+    point_jitter_width = NULL,  # NULL이면 box 폭 기준으로 자동
+    point_size = 0.55,
+    point_alpha = 0.35,
+    point_seed  = 1
+) {
+  dat <- data %>%
+    dplyr::mutate(
+      pattern   = factor(pattern, levels = pattern_levels0),
+      task_type = factor(task_type, levels = c("Normative","Informative")),
+      timeF     = factor(timeF, levels = time_levels_raw),
+      time_idx  = as.numeric(timeF)
+    )
+  
+  offs <- get_dodge_offsets_local(pattern_levels0, dodge_width)
+  
+  dat <- dat %>%
+    dplyr::mutate(
+      x = time_idx + offs[as.character(pattern)]
+    )
+  
+  box_w <- (dodge_width / length(pattern_levels0)) * 0.9
+  
+  # ---- NEW: point x (deterministic jitter so print==save) ----
+  dat_pt <- dat
+  if (show_points) {
+    jw <- if (is.null(point_jitter_width)) box_w * 0.35 else point_jitter_width
+    
+    if (point_jitter) {
+      if (requireNamespace("withr", quietly = TRUE)) {
+        dat_pt <- withr::with_seed(point_seed, {
+          dat_pt %>% dplyr::mutate(x_pt = x + stats::runif(dplyr::n(), -jw, jw))
+        })
+      } else {
+        set.seed(point_seed)
+        dat_pt <- dat_pt %>% dplyr::mutate(x_pt = x + stats::runif(dplyr::n(), -jw, jw))
+      }
+    } else {
+      dat_pt <- dat_pt %>% dplyr::mutate(x_pt = x)
+    }
+  }
+  
+  ggplot2::ggplot(dat, ggplot2::aes(x = x, y = .data[[dv]])) +
+    # (1) boxplot
+    ggplot2::geom_boxplot(
+      ggplot2::aes(
+        fill  = pattern,
+        color = pattern,
+        group = interaction(time_idx, pattern)
+      ),
+      width = box_w,
+      outlier.shape = 1, outlier.size = 1.6,
+      alpha = 0.90,
+      linewidth = 0.3
+    ) +
+    # (2) individual trajectories (on top of boxes)
+    ggplot2::geom_line(
+      ggplot2::aes(group = interaction(participant_id, task_type), color = pattern),
+      alpha = indiv_alpha, linewidth = indiv_linewidth
+    ) +
+    # (3) NEW: raw points (small dots)
+    {if (show_points)
+      ggplot2::geom_point(
+        data = dat_pt,
+        ggplot2::aes(x = x_pt, y = .data[[dv]], color = pattern),
+        inherit.aes = FALSE,
+        size = point_size,
+        alpha = point_alpha
+      )
+    } +
+    # Normative/Informative를 위아래로
+    ggplot2::facet_wrap(~ task_type, ncol = 1) +
+    ggplot2::scale_x_continuous(
+      breaks = 1:5,
+      labels = time_levels_raw,
+      minor_breaks = NULL,
+      expand = ggplot2::expansion(mult = c(0.02, 0.02))
+    ) +
+    ggplot2::scale_fill_manual(values = pattern_fill0,  breaks = pattern_levels0, name = NULL) +
+    ggplot2::scale_color_manual(values = pattern_color0, breaks = pattern_levels0, name = NULL) +
+    ggplot2::labs(x = "Time", y = ylab) +
+    ggplot2::coord_cartesian(ylim = ylims, clip = "off") +
+    ggplot2::theme_gray(base_size = 12) +
+    ggplot2::theme(
+      legend.position  = "bottom",
+      panel.grid.minor = ggplot2::element_blank(),
+      axis.title.x     = ggplot2::element_text(margin = ggplot2::margin(t = 8)),
+      axis.title.y     = ggplot2::element_text(margin = ggplot2::margin(r = 8)),
+      plot.margin      = ggplot2::margin(t = 8, r = 8, b = 6, l = 8)
+    )
+}
+
+
+
+
+#### Opinion
+op_group <- "always_pos"
+op_group <- "always_neg" 
+op_group <- "mixed" # "always_neg", "mixed" 로 바꿔가며 한 번씩 실행
+
+ids_op <- traj_opinion %>%
+  dplyr::filter(opinion_traj_group == op_group) %>%
+  dplyr::select(participant_id, task_type)
+
+dat_op_raw <- resp_behavior %>%
+  dplyr::semi_join(ids_op, by = c("participant_id","task_type")) %>%
+  droplevels()
+
+cat("\n[OPINION RAW] group =", op_group,
+    "| rows =", nrow(dat_op_raw),
+    "| n(participant) =", dplyr::n_distinct(dat_op_raw$participant_id), "\n")
+
+fig_opinion_raw_boxtraj <- plot_raw_box_with_traj(
+  data = dat_op_raw,
+  dv   = "opinion",
+  ylab = "Opinion (Flipped Raw Value, -50 to 50)",
+  ylims = c(-50, 52),
+  show_points = TRUE,
+  point_jitter = FALSE   # 점을 정확히 선 위에만 두고 싶으면 FALSE
+)
+
+
+print(fig_opinion_raw_boxtraj)
+
+
+# 저장
+file_base <- file.path(out_dir, paste0("fig_opinion_raw_boxTraj-", traj_suffix(op_group)))
+
+ggsave(paste0(file_base, ".pdf"), fig_opinion_raw_boxtraj)
+ggsave(paste0(file_base, ".png"), fig_opinion_raw_boxtraj, dpi = 300)
+
+
+
+
+
+
+##### Confidence
+
+cf_group <- "always_pos"  # "always_neg", "mixed"
+
+ids_cf <- traj_conf %>%
+  dplyr::filter(conf_traj_group == cf_group) %>%
+  dplyr::select(participant_id, task_type)
+
+dat_cf_raw <- resp_behavior %>%
+  dplyr::semi_join(ids_cf, by = c("participant_id","task_type")) %>%
+  droplevels()
+
+cat("\n[CONF RAW] group =", cf_group,
+    "| rows =", nrow(dat_cf_raw),
+    "| n(participant) =", dplyr::n_distinct(dat_cf_raw$participant_id), "\n")
+
+fig_conf_raw_boxtraj <- plot_raw_box_with_traj(
+  data = dat_cf_raw,
+  dv   = "confidence",
+  ylab = "Confidence (Raw Value, 0 to 100)",
+  ylims = c(0, 102),
+  show_points = FALSE
+)
+
+print(fig_conf_raw_boxtraj)
+
+
+# 저장
+file_base <- file.path(out_dir, paste0("fig_conf_raw_boxTraj-", traj_suffix(cf_group)))
+
+ggsave(paste0(file_base, ".pdf"), fig_conf_raw_boxtraj)
+ggsave(paste0(file_base, ".png"), fig_conf_raw_boxtraj, dpi = 300)
+
+
+
+
+# singed flip 됐는지 확인 코드:
+if ("opinion_raw" %in% names(resp_behavior)) {
+  chk <- resp_behavior %>%
+    dplyr::group_by(participant_id, task_type) %>%
+    dplyr::summarise(
+      t0_raw = opinion_raw[timeF == "T0"][1],
+      t0     = opinion[timeF == "T0"][1],
+      .groups = "drop"
+    ) %>%
+    dplyr::summarise(
+      n_t0_neg_raw    = sum(t0_raw < 0, na.rm = TRUE),
+      n_flipped_to_pos = sum(t0_raw < 0 & t0 > 0, na.rm = TRUE)
+    )
+  print(chk)
+} else {
+  message("resp_behavior에 opinion_raw가 없어서 flip 검증을 못 했어. (현재 resp_behavior 생성 로직 확인 필요)")
+}
+
+

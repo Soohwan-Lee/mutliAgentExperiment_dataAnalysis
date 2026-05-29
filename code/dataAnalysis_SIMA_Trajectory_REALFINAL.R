@@ -23,8 +23,8 @@ suppressPackageStartupMessages({
 ## Type-III ANOVA + sum / polynomial contrasts
 options(contrasts = c("contr.sum", "contr.poly"))
 
-# base_dir <- "./Desktop/github/mutliAgentExperiment_dataAnalysis/refined_data/"   # MAC
-base_dir <- "C:\\Users\\USER\\Desktop\\github\\mutliAgentExperiment_dataAnalysis\\refined_data\\"   # Windows
+base_dir <- "./Desktop/github/mutliAgentExperiment_dataAnalysis/refined_data/"   # MAC
+# base_dir <- "C:\\Users\\USER\\Desktop\\github\\mutliAgentExperiment_dataAnalysis\\refined_data\\"   # Windows
 
 out_dir <- base_dir
 if (!dir.exists(out_dir)) dir.create(out_dir, recursive = TRUE)
