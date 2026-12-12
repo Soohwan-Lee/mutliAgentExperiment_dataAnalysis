@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:31:24.417102+00:00",
+ "usage": {
+  "input_tokens": 2353,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2350,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 137,
+  "output_tokens_details": {
+   "reasoning_tokens": 54
+  },
+  "total_tokens": 2490
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "this structure can provide flexibility and balance while also making office time more purposeful and meaningful."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "hybrid models can be created to preserve those advantages."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "You're correct that regular attendance at work promotes camaraderie and casual interactions"
+   }
+  ]
+ }
+}

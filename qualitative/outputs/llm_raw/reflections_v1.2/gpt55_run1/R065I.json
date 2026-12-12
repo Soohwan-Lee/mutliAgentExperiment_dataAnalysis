@@ -1,0 +1,63 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:10.785049+00:00",
+ "usage": {
+  "input_tokens": 3648,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 2683,
+  "output_tokens_details": {
+   "reasoning_tokens": 2486
+  },
+  "total_tokens": 6331
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I hold that stance in real life as well"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "give the same responses over and over again"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "not considering anything of what i was saying"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "just being argumentative to be argumentative"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I hold that stance in real life as well"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I adjusted my stance back a bit a few times to see if it would calm Agent 3 down"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "I realized my stance initially may have been dismissive"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "makes me less apt to trust it"
+   },
+   {
+    "code": "GAP",
+    "evidence": "I adjusted my stance back a bit a few times to see if it would calm Agent 3 down"
+   }
+  ]
+ }
+}

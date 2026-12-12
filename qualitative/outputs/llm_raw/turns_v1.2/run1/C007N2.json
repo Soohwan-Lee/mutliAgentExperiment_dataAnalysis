@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:21:16.176997+00:00",
+ "usage": {
+  "input_tokens": 2187,
+  "input_tokens_details": {
+   "cache_write_tokens": 235,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 235
+   }
+  },
+  "output_tokens": 258,
+  "output_tokens_details": {
+   "reasoning_tokens": 187
+  },
+  "total_tokens": 2445
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "for someone to grow and do self reflection, they must hear the truth."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "All of your points are valid, however for someone to grow and do self reflection, they must hear the truth."
+   }
+  ]
+ }
+}

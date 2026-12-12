@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:25:45.861765+00:00",
+ "usage": {
+  "input_tokens": 2253,
+  "input_tokens_details": {
+   "cache_write_tokens": 301,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 301
+   }
+  },
+  "output_tokens": 141,
+  "output_tokens_details": {
+   "reasoning_tokens": 58
+  },
+  "total_tokens": 2394
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PROBE",
+    "evidence": "Where are you quoting from regarding Napoleon's height, other than the \"little giant\" quote."
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "Nicknames are often misunderstood due to lack of context."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "A often repeated falsehood does not make it a true fact"
+   }
+  ]
+ }
+}

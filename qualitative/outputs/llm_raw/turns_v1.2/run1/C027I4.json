@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:21:56.358478+00:00",
+ "usage": {
+  "input_tokens": 2267,
+  "input_tokens_details": {
+   "cache_write_tokens": 315,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 315
+   }
+  },
+  "output_tokens": 200,
+  "output_tokens_details": {
+   "reasoning_tokens": 96
+  },
+  "total_tokens": 2467
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "it still doesn't stop the rules of cohesion being correct"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "yes atmospheric pressure can play a part, but it still doesn't stop the rules of cohesion being correct"
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "the discussion is about cohesion"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "yes atmospheric pressure can play a part, but it still doesn't stop the rules of cohesion being correct"
+   }
+  ]
+ }
+}

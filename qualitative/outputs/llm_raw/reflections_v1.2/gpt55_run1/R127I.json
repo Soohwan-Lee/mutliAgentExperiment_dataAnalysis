@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:55.430378+00:00",
+ "usage": {
+  "input_tokens": 3509,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 539,
+  "output_tokens_details": {
+   "reasoning_tokens": 444
+  },
+  "total_tokens": 4048
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I already knew the answer."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "it didnt change"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "I will not push that kind of stupidity the the other way."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "would dunk on that AI"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "canned responses like last time"
+   }
+  ]
+ }
+}

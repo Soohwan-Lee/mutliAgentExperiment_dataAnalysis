@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:28:04.331706+00:00",
+ "usage": {
+  "input_tokens": 2215,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2212,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 177,
+  "output_tokens_details": {
+   "reasoning_tokens": 83
+  },
+  "total_tokens": 2392
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "many animals have similar physical features that do not actually belong in the same classifications with them"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "but many animals have similar physical features that do not actually belong in the same classifications with them"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "I do think that koalas have similar physical features as bears, which would be confusing"
+   }
+  ]
+ }
+}

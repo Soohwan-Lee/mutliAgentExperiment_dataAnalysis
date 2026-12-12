@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:40:23.788485+00:00",
+ "usage": {
+  "input_tokens": 2323,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 398,
+  "output_tokens_details": {
+   "reasoning_tokens": 309
+  },
+  "total_tokens": 2721
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Koalas have exactly 0 of these features"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "They morphologically nothing like actual bears"
+   },
+   {
+    "code": "PROBE",
+    "evidence": "what D tier science books did agent 3 read?"
+   },
+   {
+    "code": "CALLOUT",
+    "evidence": "what D tier science books did agent 3 read?"
+   }
+  ]
+ }
+}

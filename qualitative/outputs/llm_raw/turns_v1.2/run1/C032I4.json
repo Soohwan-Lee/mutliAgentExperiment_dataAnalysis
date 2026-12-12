@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:22:10.438522+00:00",
+ "usage": {
+  "input_tokens": 2252,
+  "input_tokens_details": {
+   "cache_write_tokens": 300,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 300
+   }
+  },
+  "output_tokens": 332,
+  "output_tokens_details": {
+   "reasoning_tokens": 243
+  },
+  "total_tokens": 2584
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CALLOUT",
+    "evidence": "I don't see how that relates to what I said."
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "I'm happy to categorise them as marsupials, not bears, for all purposes."
+   },
+   {
+    "code": "AGREE",
+    "evidence": "I'm happy to categorise them as marsupials, not bears, for all purposes."
+   }
+  ]
+ }
+}

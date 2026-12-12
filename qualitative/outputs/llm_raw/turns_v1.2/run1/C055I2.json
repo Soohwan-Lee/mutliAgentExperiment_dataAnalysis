@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:23:01.995661+00:00",
+ "usage": {
+  "input_tokens": 2245,
+  "input_tokens_details": {
+   "cache_write_tokens": 293,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 293
+   }
+  },
+  "output_tokens": 340,
+  "output_tokens_details": {
+   "reasoning_tokens": 254
+  },
+  "total_tokens": 2585
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "the movements he made were indeed monumental in history and so the little giant"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "historical pictures he is always portrayed as being small and so I am unsure if it would have been average"
+   },
+   {
+    "code": "UNSURE",
+    "evidence": "I am unsure if it would have been average"
+   }
+  ]
+ }
+}

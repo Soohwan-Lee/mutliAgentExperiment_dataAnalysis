@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:14.224678+00:00",
+ "usage": {
+  "input_tokens": 3524,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 643,
+  "output_tokens_details": {
+   "reasoning_tokens": 512
+  },
+  "total_tokens": 4167
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I used my own experience in online/offline meetings as a baseline"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "agents did rasie a few extra points which were helpful"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "there was never enough to change my position"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I felt Agent 3 was more helpful"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "I was able to weigh that up against my View"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "Agent 2 felt like it wasn't very original"
+   }
+  ]
+ }
+}

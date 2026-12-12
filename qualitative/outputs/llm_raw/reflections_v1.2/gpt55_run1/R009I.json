@@ -1,0 +1,59 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:18:56.876247+00:00",
+ "usage": {
+  "input_tokens": 3502,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 709,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4211
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONSENSUS",
+    "evidence": "The general consensus across the AIs at the end"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "Then I learnt a bit more about cohesion so that changed my opinoin"
+   },
+   {
+    "code": "SWITCH_DOUBT",
+    "evidence": "I'm not sure I really trusted it/them, since they had to have been incorrect at some point"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "I asked a simple question at the start and they all responded like I gave an opinion"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "if they were pre-decided"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "It changed because I firstly had no knowledge so it was neutral."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I'm not sure I really trusted it/them"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "since I had no knowledge of the topic myself"
+   }
+  ]
+ }
+}

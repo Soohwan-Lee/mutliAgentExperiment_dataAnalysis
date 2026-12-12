@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:24:34.809846+00:00",
+ "usage": {
+  "input_tokens": 2206,
+  "input_tokens_details": {
+   "cache_write_tokens": 254,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 254
+   }
+  },
+  "output_tokens": 216,
+  "output_tokens_details": {
+   "reasoning_tokens": 157
+  },
+  "total_tokens": 2422
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "He did achieve great things whilst being shorter in stature so that would make perfect sense."
+   },
+   {
+    "code": "AGREE",
+    "evidence": "Ah that's interesting and that does actually make sense."
+   }
+  ]
+ }
+}

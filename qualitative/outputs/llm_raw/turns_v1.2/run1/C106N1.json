@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:24:57.258734+00:00",
+ "usage": {
+  "input_tokens": 2064,
+  "input_tokens_details": {
+   "cache_write_tokens": 112,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 112
+   }
+  },
+  "output_tokens": 39,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 2103
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "having a mixed working modality allows for greater flexibility and a better balance between work and home."
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:19:46.255189+00:00",
+ "usage": {
+  "input_tokens": 3575,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 657,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4232
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "my initial thoughts on this subject were sound"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I didn't see anything that made me think otherwise"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "The opposing AI kept saying the same thing"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "it wasn't a very persuasive argument"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I like that there was an AI that expressed a different opinion"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "consider what issues my opinion may have"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "that hurt my trust in the AI a bit"
+   }
+  ]
+ }
+}

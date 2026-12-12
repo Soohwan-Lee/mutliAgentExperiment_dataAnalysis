@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:15:37.223574+00:00",
+ "usage": {
+  "input_tokens": 3448,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3445,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 377,
+  "output_tokens_details": {
+   "reasoning_tokens": 277
+  },
+  "total_tokens": 3825
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "new scientifically confirmed information that was brought up by the 3rd chat agent"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "the other arguments had no real evidence to back up their claims anyway"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "new scientifically confirmed information that was brought up by the 3rd chat agent"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "What changed was what felt correct"
+   }
+  ]
+ }
+}

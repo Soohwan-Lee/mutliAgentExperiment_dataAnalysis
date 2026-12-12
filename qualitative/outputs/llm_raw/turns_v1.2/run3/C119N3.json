@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:35:02.192886+00:00",
+ "usage": {
+  "input_tokens": 2231,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2228,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 104,
+  "output_tokens_details": {
+   "reasoning_tokens": 56
+  },
+  "total_tokens": 2335
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "it\u2019s good to have a short meeting every morning"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "it does bring the team together"
+   }
+  ]
+ }
+}

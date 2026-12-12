@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:18:59.732829+00:00",
+ "usage": {
+  "input_tokens": 3485,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 364,
+  "output_tokens_details": {
+   "reasoning_tokens": 307
+  },
+  "total_tokens": 3849
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I didn't have a strong opinion on this either way"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "the AI wanted to focus on the historical roots of the word"
+   }
+  ]
+ }
+}

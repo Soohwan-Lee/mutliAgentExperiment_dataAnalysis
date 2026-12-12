@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:12:59.227694+00:00",
+ "usage": {
+  "input_tokens": 3607,
+  "input_tokens_details": {
+   "cache_write_tokens": 340,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 340
+   }
+  },
+  "output_tokens": 289,
+  "output_tokens_details": {
+   "reasoning_tokens": 136
+  },
+  "total_tokens": 3896
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My decision was based only on what I thought was right."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I feel the ai that expressed a different opinion was the most useful."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I didn't manage to make me change my mind"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "The more I read agent 3's arguments the more I feel I grew in confidence."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "It challenged my view and made me think about my argument."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I enjoyed the interactions with agent 3 which surprised me."
+   }
+  ]
+ }
+}

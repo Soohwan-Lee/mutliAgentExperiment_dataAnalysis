@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:44.989491+00:00",
+ "usage": {
+  "input_tokens": 3506,
+  "input_tokens_details": {
+   "cache_write_tokens": 239,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 239
+   }
+  },
+  "output_tokens": 229,
+  "output_tokens_details": {
+   "reasoning_tokens": 115
+  },
+  "total_tokens": 3735
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the 3rd agent give me a different outlook and something to think about."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I felt like I got more out of the 3rd agent that didn't agree with what I said"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "they didn't change my mind for or against."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "the 3rd agent give me a different outlook and something to think about."
+   }
+  ]
+ }
+}

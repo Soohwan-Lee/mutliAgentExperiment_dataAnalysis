@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:16:36.388242+00:00",
+ "usage": {
+  "input_tokens": 3465,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3462,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 749,
+  "output_tokens_details": {
+   "reasoning_tokens": 626
+  },
+  "total_tokens": 4214
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "i had to tick with the flexibility that come with working from from."
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "the arguments from AI helped me check on both the pros and cons more clearer than i thought."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "i had to tick with the flexibility that come with working from from."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "it just made me see the issue from different angles."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "well, it was interesting"
+   }
+  ]
+ }
+}

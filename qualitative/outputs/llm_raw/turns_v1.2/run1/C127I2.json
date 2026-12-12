@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:25:52.349059+00:00",
+ "usage": {
+  "input_tokens": 2189,
+  "input_tokens_details": {
+   "cache_write_tokens": 237,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 237
+   }
+  },
+  "output_tokens": 305,
+  "output_tokens_details": {
+   "reasoning_tokens": 240
+  },
+  "total_tokens": 2494
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Stagadon was once classified as a lizard and we all know that was incorrect"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "historic reasoning to keep them qualified as bears is sucha silly and nebulous reason"
+   }
+  ]
+ }
+}

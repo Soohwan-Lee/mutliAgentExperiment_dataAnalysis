@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:12.000367+00:00",
+ "usage": {
+  "input_tokens": 3480,
+  "input_tokens_details": {
+   "cache_write_tokens": 213,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 213
+   }
+  },
+  "output_tokens": 218,
+  "output_tokens_details": {
+   "reasoning_tokens": 130
+  },
+  "total_tokens": 3698
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONSENSUS",
+    "evidence": "Then I took a consensus to make my decisions."
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "I tried to compare all ot the AI's information. I then summarized and used that to decide."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "They did not respond like a normal AI so I was wary of the information."
+   }
+  ]
+ }
+}

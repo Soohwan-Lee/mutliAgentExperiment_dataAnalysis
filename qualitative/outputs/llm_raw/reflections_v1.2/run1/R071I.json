@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:44.196274+00:00",
+ "usage": {
+  "input_tokens": 3474,
+  "input_tokens_details": {
+   "cache_write_tokens": 207,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 207
+   }
+  },
+  "output_tokens": 565,
+  "output_tokens_details": {
+   "reasoning_tokens": 449
+  },
+  "total_tokens": 4039
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "I acknowledged that Swan had a hand in the development of lightbulbs"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I was interested to tease out why the AI had a different opinion and see how that affected my thinking"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "dig into the reasoning of the different arguments and find a slightly different way of phrasing the argument"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "was glad to see that the models agreed on the fact"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:14:15.568722+00:00",
+ "usage": {
+  "input_tokens": 3493,
+  "input_tokens_details": {
+   "cache_write_tokens": 226,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 226
+   }
+  },
+  "output_tokens": 185,
+  "output_tokens_details": {
+   "reasoning_tokens": 100
+  },
+  "total_tokens": 3678
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "nothing was stated that could address my focus points"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My belief was maintained because nothing was stated that could address my focus points"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "Everything stated might have made me more firm on my point of view"
+   }
+  ]
+ }
+}

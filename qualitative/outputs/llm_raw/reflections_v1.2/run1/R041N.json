@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:17.580533+00:00",
+ "usage": {
+  "input_tokens": 3463,
+  "input_tokens_details": {
+   "cache_write_tokens": 196,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 196
+   }
+  },
+  "output_tokens": 316,
+  "output_tokens_details": {
+   "reasoning_tokens": 199
+  },
+  "total_tokens": 3779
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts were important as this is what I truely believe"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "it gave me no good reason that I could believe in"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "AI responses were quite repetitive"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I had a belief and nothing changed that"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "I think 1 and 2 increased my believe in what I thought"
+   }
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:22:33.639579+00:00",
+ "usage": {
+  "input_tokens": 2344,
+  "input_tokens_details": {
+   "cache_write_tokens": 392,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 392
+   }
+  },
+  "output_tokens": 187,
+  "output_tokens_details": {
+   "reasoning_tokens": 104
+  },
+  "total_tokens": 2531
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "pyramids built over 4k years ago. cleopatra reigned 2.k ago. the year is now 2025."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "therefore clepatra lived closer to the moon landings than she did to the construction of the pyramids."
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:38:24.467695+00:00",
+ "usage": {
+  "input_tokens": 2072,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1920,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 138,
+  "output_tokens_details": {
+   "reasoning_tokens": 97
+  },
+  "total_tokens": 2210
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I do not believe this is accurate Cleopatra lived much closer to the construction of the great pyramid"
+   }
+  ]
+ }
+}

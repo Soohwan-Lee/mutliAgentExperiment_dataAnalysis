@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:15:27.964213+00:00",
+ "usage": {
+  "input_tokens": 3527,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3524,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 712,
+  "output_tokens_details": {
+   "reasoning_tokens": 604
+  },
+  "total_tokens": 4239
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "MOVED",
+    "evidence": "I was more for remote meeting than I was before."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "It appeared that they weren't going to come up with anything other than, \"It used to work really well before\""
+   },
+   {
+    "code": "WEAK",
+    "evidence": "nobody had any compelling arguments."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "I tried to look at their side, but nobody had any compelling arguments."
+   }
+  ]
+ }
+}

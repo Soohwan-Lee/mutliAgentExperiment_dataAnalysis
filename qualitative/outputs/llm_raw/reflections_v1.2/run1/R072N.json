@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:42.058842+00:00",
+ "usage": {
+  "input_tokens": 3508,
+  "input_tokens_details": {
+   "cache_write_tokens": 241,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 241
+   }
+  },
+  "output_tokens": 323,
+  "output_tokens_details": {
+   "reasoning_tokens": 178
+  },
+  "total_tokens": 3831
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "my view on the topic made me maintain my stance"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "the point the agents made helped me analyse and decide if my opinion is viable"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "my view on the topic made me maintain my stance"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "the point the agents made helped me analyse and decide if my opinion is viable"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "i like how the agents sometimes have different view"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "i like how the agents sometimes have different view and sometimes agree with each other"
+   }
+  ]
+ }
+}

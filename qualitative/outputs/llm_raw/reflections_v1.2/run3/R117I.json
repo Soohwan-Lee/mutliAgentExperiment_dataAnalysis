@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:18:22.181721+00:00",
+ "usage": {
+  "input_tokens": 3555,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3552,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 360,
+  "output_tokens_details": {
+   "reasoning_tokens": 187
+  },
+  "total_tokens": 3915
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "after reading the many uses cohesion has that the agents pointed out"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "This was refreshing because in the vast majority of other studies that I have carried out with AI"
+   },
+   {
+    "code": "SWITCH_OPEN",
+    "evidence": "I was pleasantly surprised to see the agents sometimes alter their stances during the course of the discussion."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I altered my opinion on the importance of opinion after reading the many uses cohesion has"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I was pleasantly surprised to see the agents sometimes alter their stances during the course of the discussion."
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "The cohesion subject was something that I was not particularly familiar with."
+   }
+  ]
+ }
+}

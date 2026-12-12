@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:31:02.181814+00:00",
+ "usage": {
+  "input_tokens": 2231,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2228,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 156,
+  "output_tokens_details": {
+   "reasoning_tokens": 92
+  },
+  "total_tokens": 2387
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "SCOPE",
+    "evidence": "Interruptions has nothing to do with this this topic."
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "If a meeting can be done in half an hour, rather than 2 hours then it gives people time"
+   }
+  ]
+ }
+}

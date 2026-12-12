@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:22:34.159418+00:00",
+ "usage": {
+  "input_tokens": 2344,
+  "input_tokens_details": {
+   "cache_write_tokens": 392,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 392
+   }
+  },
+  "output_tokens": 148,
+  "output_tokens_details": {
+   "reasoning_tokens": 90
+  },
+  "total_tokens": 2492
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PROBE",
+    "evidence": "show me the maths to support your viewpoint."
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "it's not about her living in ancient times, its about length of time between events"
+   }
+  ]
+ }
+}

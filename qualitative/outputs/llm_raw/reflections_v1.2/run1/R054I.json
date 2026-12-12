@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:25.050647+00:00",
+ "usage": {
+  "input_tokens": 3444,
+  "input_tokens_details": {
+   "cache_write_tokens": 177,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 177
+   }
+  },
+  "output_tokens": 200,
+  "output_tokens_details": {
+   "reasoning_tokens": 91
+  },
+  "total_tokens": 3644
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the ai statements and the way it broke down the statements made it easy for me to understand"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "the way it broke down the statements made it easy for me to understand"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "i was surprised how the different ai views influenced my view and altered."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "the ai points made me rethink my decisions and way of thinking"
+   }
+  ]
+ }
+}

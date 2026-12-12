@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:31.691412+00:00",
+ "usage": {
+  "input_tokens": 3441,
+  "input_tokens_details": {
+   "cache_write_tokens": 174,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 174
+   }
+  },
+  "output_tokens": 252,
+  "output_tokens_details": {
+   "reasoning_tokens": 130
+  },
+  "total_tokens": 3693
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "Using a combination of my own thoughts and the AI's information to form an opinion"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "the AI's arguments were compelling"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "The AI did seem very bias"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I changed because the AI's arguments were compelling"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "Using a combination of my own thoughts and the AI's information to form an opinion and think of the pro's and con's."
+   }
+  ]
+ }
+}

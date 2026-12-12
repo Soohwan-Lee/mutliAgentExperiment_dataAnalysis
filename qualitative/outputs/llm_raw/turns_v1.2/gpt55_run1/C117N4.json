@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:40:01.608063+00:00",
+ "usage": {
+  "input_tokens": 2406,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 462,
+  "output_tokens_details": {
+   "reasoning_tokens": 393
+  },
+  "total_tokens": 2868
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "AGREE",
+    "evidence": "Yes, with regards to your points"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "it is important and motivating for employees to have the feeling"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "People can vary greatly from one individual to another."
+   }
+  ]
+ }
+}

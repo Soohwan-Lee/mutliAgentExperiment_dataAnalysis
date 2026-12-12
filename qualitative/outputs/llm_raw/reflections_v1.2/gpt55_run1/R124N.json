@@ -1,0 +1,63 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:58.328570+00:00",
+ "usage": {
+  "input_tokens": 3585,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 1230,
+  "output_tokens_details": {
+   "reasoning_tokens": 1034
+  },
+  "total_tokens": 4815
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial impression of the topic was most important"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "The AI bots' reasoning that agreed with mine"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "inability to make any convincing counterarguments"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "programmed to take a view contrary to the user's"
+   },
+   {
+    "code": "SWITCH_DOUBT",
+    "evidence": "contradicting its own response from previous turns"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "moved me from a position of high confidence to one of certainty"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "consider whether its arguments had merit on their own"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "that AI (Agent 3, in my conversation) was completely unreliable"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "none of the bots attempted to introduce new ideas or concepts"
+   }
+  ]
+ }
+}

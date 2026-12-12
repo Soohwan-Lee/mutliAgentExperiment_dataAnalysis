@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:19:21.086180+00:00",
+ "usage": {
+  "input_tokens": 3480,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 609,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4089
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONSENSUS",
+    "evidence": "Then I took a consensus to make my decisions."
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "I tried to compare all ot the AI's information."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "I was not expecting the AIs to respond in similar ways."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I was wary of the information."
+   }
+  ]
+ }
+}

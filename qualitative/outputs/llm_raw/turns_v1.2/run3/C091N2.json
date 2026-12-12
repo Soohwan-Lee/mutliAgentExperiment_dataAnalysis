@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:33:58.820941+00:00",
+ "usage": {
+  "input_tokens": 2155,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2152,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 108,
+  "output_tokens_details": {
+   "reasoning_tokens": 43
+  },
+  "total_tokens": 2263
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "You can't sugar coat things"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "fair point, but there needs to be a balance."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "there needs to be a balance."
+   }
+  ]
+ }
+}

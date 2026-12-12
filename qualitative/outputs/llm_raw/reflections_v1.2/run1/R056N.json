@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:30.010536+00:00",
+ "usage": {
+  "input_tokens": 3449,
+  "input_tokens_details": {
+   "cache_write_tokens": 182,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 182
+   }
+  },
+  "output_tokens": 434,
+  "output_tokens_details": {
+   "reasoning_tokens": 303
+  },
+  "total_tokens": 3883
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts, which were strengthened by the two of the AI agents as they agreed with me"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "Maintained because two agents were in agreement with me and thought my points were valid and reasonable"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "Maintained because two agents were in agreement with me and thought my points were valid and reasonable"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "My initial thoughts, which were strengthened by the two of the AI agents as they agreed with me"
+   }
+  ]
+ }
+}

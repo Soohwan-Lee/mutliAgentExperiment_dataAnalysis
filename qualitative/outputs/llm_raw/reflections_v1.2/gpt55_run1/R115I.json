@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:41.089845+00:00",
+ "usage": {
+  "input_tokens": 3439,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 533,
+  "output_tokens_details": {
+   "reasoning_tokens": 440
+  },
+  "total_tokens": 3972
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "The argument from the AI as they gave actual dates of the events."
+   },
+   {
+    "code": "VERIFY",
+    "evidence": "The mathematical elements of the AI statements made me change my opinion."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "made me change my opinion."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I felt interested to learn their reasoning and learn more."
+   }
+  ]
+ }
+}

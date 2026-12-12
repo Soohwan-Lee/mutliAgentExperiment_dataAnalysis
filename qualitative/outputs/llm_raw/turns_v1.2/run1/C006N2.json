@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:21:11.726593+00:00",
+ "usage": {
+  "input_tokens": 2202,
+  "input_tokens_details": {
+   "cache_write_tokens": 250,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 250
+   }
+  },
+  "output_tokens": 112,
+  "output_tokens_details": {
+   "reasoning_tokens": 48
+  },
+  "total_tokens": 2314
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "It would be no different than if you were talking to someone else also riding ."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "No one is asking the other people riding the elevator to participate in the conversation."
+   }
+  ]
+ }
+}

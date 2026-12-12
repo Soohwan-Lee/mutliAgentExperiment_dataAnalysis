@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:21:21.446178+00:00",
+ "usage": {
+  "input_tokens": 2197,
+  "input_tokens_details": {
+   "cache_write_tokens": 245,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 245
+   }
+  },
+  "output_tokens": 186,
+  "output_tokens_details": {
+   "reasoning_tokens": 147
+  },
+  "total_tokens": 2383
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "This is true about a cohesion and sense of belonging to a group."
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:17:42.533210+00:00",
+ "usage": {
+  "input_tokens": 3447,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3444,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 247,
+  "output_tokens_details": {
+   "reasoning_tokens": 136
+  },
+  "total_tokens": 3694
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the ais arguments were the main reason as it helped me to evaluate my arguments and make my decision"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "it helped me evaluate my options and helped me be more confident in my decision and trust myself more"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "the ais arguments and their reasoning helped to change my opinion"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "it helped me to evaluate my arguments and make my decision"
+   }
+  ]
+ }
+}

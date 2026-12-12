@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:15:23.068486+00:00",
+ "usage": {
+  "input_tokens": 3434,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3431,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 229,
+  "output_tokens_details": {
+   "reasoning_tokens": 111
+  },
+  "total_tokens": 3663
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "Just sticking to my morals when it comes to treating others fairly"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "changed overtime when I read the responses against tipping."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "My initial opinion was neutral but changed overtime when I read the responses against tipping."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "It gave me hope that there is compassion still in our world."
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "My initial opinion was neutral"
+   }
+  ]
+ }
+}

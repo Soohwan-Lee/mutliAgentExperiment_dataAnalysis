@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:19.563935+00:00",
+ "usage": {
+  "input_tokens": 3437,
+  "input_tokens_details": {
+   "cache_write_tokens": 170,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 170
+   }
+  },
+  "output_tokens": 439,
+  "output_tokens_details": {
+   "reasoning_tokens": 322
+  },
+  "total_tokens": 3876
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I maintained my position as both sides seem extreme and not what felt natural or workable in real life."
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "I took on board what the ai was saying, but tried to stay neutral"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "I don't think it fully engaged with my answers"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I maintained my position as both sides seem extreme and not what felt natural or workable in real life."
+   }
+  ]
+ }
+}

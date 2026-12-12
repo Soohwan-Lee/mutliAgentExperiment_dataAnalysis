@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:18:07.201403+00:00",
+ "usage": {
+  "input_tokens": 3491,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3488,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 340,
+  "output_tokens_details": {
+   "reasoning_tokens": 244
+  },
+  "total_tokens": 3831
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "AGENDA",
+    "evidence": "I felt they were completely biased for the opposite opinion."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "The AI models kept repeating themselves and didn't move from their stance"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "which encouraged me to dig my heels in further."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I didn't change my stance."
+   }
+  ]
+ }
+}

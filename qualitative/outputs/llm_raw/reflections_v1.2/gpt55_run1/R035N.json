@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:19:18.516377+00:00",
+ "usage": {
+  "input_tokens": 3479,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 577,
+  "output_tokens_details": {
+   "reasoning_tokens": 470
+  },
+  "total_tokens": 4056
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I have quite strong views on meetings"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "I found all the AI agents contributions useful"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I found all the AI agents contributions useful, supportive or in opposition to my views."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I didn't find that my view on this changed"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "Fun, thanks!"
+   }
+  ]
+ }
+}

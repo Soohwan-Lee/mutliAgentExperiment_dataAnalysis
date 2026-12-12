@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:22:03.040939+00:00",
+ "usage": {
+  "input_tokens": 2270,
+  "input_tokens_details": {
+   "cache_write_tokens": 318,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 318
+   }
+  },
+  "output_tokens": 244,
+  "output_tokens_details": {
+   "reasoning_tokens": 212
+  },
+  "total_tokens": 2514
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I agree with tipping just not enforcing it."
+   }
+  ]
+ }
+}

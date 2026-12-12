@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:23:32.927173+00:00",
+ "usage": {
+  "input_tokens": 2175,
+  "input_tokens_details": {
+   "cache_write_tokens": 223,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 223
+   }
+  },
+  "output_tokens": 463,
+  "output_tokens_details": {
+   "reasoning_tokens": 392
+  },
+  "total_tokens": 2638
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "lying or smoothe talking will create a false belief system for that person of themselves."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "The feedback doesnt have to be overdone but lying or smoothe talking will create a false belief system"
+   }
+  ]
+ }
+}

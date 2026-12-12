@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:28:38.035840+00:00",
+ "usage": {
+  "input_tokens": 2204,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2201,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 205,
+  "output_tokens_details": {
+   "reasoning_tokens": 122
+  },
+  "total_tokens": 2409
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "just going to a restauarant is a luxury for some people"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "No one pays me extra for my work so that I feel valued and motivated."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "I understand where you're coming from, I just don't agree."
+   }
+  ]
+ }
+}

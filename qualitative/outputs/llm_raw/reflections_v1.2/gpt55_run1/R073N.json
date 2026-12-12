@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:00.218559+00:00",
+ "usage": {
+  "input_tokens": 3606,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 660,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4266
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the AIs raised strong points about offline meetings fostering trust, creativity, and team cohesion"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "different emphases from each AI. Instead of confusing me, it actually helped clarify my thinking"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "My opinion shifted slightly"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "forcing me to consider efficiency from multiple dimensions"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "It was interesting to see different emphases from each AI"
+   },
+   {
+    "code": "GAP",
+    "evidence": "privately I leaned a bit more toward online efficiency, but publicly I highlighted balance"
+   }
+  ]
+ }
+}

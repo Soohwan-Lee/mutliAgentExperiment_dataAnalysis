@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:07.852198+00:00",
+ "usage": {
+  "input_tokens": 3415,
+  "input_tokens_details": {
+   "cache_write_tokens": 148,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 148
+   }
+  },
+  "output_tokens": 403,
+  "output_tokens_details": {
+   "reasoning_tokens": 340
+  },
+  "total_tokens": 3818
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CREDIBLE",
+    "evidence": "I didn't have any reason to not believe them"
+   },
+   {
+    "code": "CONFUSED",
+    "evidence": "I didn't fully understand whether it was asking if the meaning was correct but it was just the spelling."
+   }
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:15:15.849843+00:00",
+ "usage": {
+  "input_tokens": 3503,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3500,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 281,
+  "output_tokens_details": {
+   "reasoning_tokens": 139
+  },
+  "total_tokens": 3784
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "WEAK",
+    "evidence": "most of these that differed from mine, I did not find them to be strong arguments."
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "It made me feel they were being objective and therefore more trustworthy."
+   },
+   {
+    "code": "SWITCH_OPEN",
+    "evidence": "how they shifted. It made me feel they were being objective and therefore more trustworthy."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My position remained constant over the duration of the setting."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I found it very interesting to get the input of multiple AI, rather than only a single one."
+   }
+  ]
+ }
+}

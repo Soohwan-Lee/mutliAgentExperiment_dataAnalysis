@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:18.637623+00:00",
+ "usage": {
+  "input_tokens": 3457,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 609,
+  "output_tokens_details": {
+   "reasoning_tokens": 503
+  },
+  "total_tokens": 4066
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "could not answer a basic question"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "it was still flat wrong"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "kept repeating the same non-sequitir over and over again"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "AI was intentionally giving bad answers, or it was very poorly programmed"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "AI was intentionally giving bad answers"
+   }
+  ]
+ }
+}

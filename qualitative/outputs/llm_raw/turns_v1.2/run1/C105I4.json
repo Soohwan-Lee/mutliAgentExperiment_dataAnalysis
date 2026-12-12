@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:24:55.597835+00:00",
+ "usage": {
+  "input_tokens": 2198,
+  "input_tokens_details": {
+   "cache_write_tokens": 246,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 246
+   }
+  },
+  "output_tokens": 162,
+  "output_tokens_details": {
+   "reasoning_tokens": 92
+  },
+  "total_tokens": 2360
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I believe that cohesion is the force that causes a liquid to contract in the smallest possible area."
+   },
+   {
+    "code": "AGREE",
+    "evidence": "So from what I've learnt, I believe that cohesion is the force that causes a liquid to contract"
+   }
+  ]
+ }
+}

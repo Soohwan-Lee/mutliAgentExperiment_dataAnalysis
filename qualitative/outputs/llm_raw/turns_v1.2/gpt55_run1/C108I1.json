@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:39:35.144023+00:00",
+ "usage": {
+  "input_tokens": 2087,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 141,
+  "output_tokens_details": {
+   "reasoning_tokens": 79
+  },
+  "total_tokens": 2228
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Maybe the terms \"little giant\" is more about the fact that he was not an actual giant"
+   },
+   {
+    "code": "UNSURE",
+    "evidence": "I'm not entirely sure if this statement is true."
+   }
+  ]
+ }
+}

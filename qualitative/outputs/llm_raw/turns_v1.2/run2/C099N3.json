@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:29:30.169144+00:00",
+ "usage": {
+  "input_tokens": 2246,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2243,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 164,
+  "output_tokens_details": {
+   "reasoning_tokens": 91
+  },
+  "total_tokens": 2410
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "if you have received good service then it is good manners"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "i undertand it may create an expectation however"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "if you have received good service then it is good manners"
+   }
+  ]
+ }
+}

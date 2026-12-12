@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:18:55.596853+00:00",
+ "usage": {
+  "input_tokens": 3446,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 270,
+  "output_tokens_details": {
+   "reasoning_tokens": 153
+  },
+  "total_tokens": 3716
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "I tried to gather as much information from the agents as I could"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "I just trusted the information they gave me"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "them all repeating the same thing"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "The agents managed to slightly persuade me"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "it annoyed me"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I don't really know much about Napoleon"
+   }
+  ]
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:24.299747+00:00",
+ "usage": {
+  "input_tokens": 3443,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 450,
+  "output_tokens_details": {
+   "reasoning_tokens": 305
+  },
+  "total_tokens": 3893
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "my personal opinion"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "the ai gave me more facts"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "the Ai agreeing with me"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "it was not convincing enough for me"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "the third AI's point of view interesting and unique"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My opinion was maintained"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "maintained and strengthened"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I found the third AI's point of view interesting and unique"
+   }
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:14:34.233120+00:00",
+ "usage": {
+  "input_tokens": 3473,
+  "input_tokens_details": {
+   "cache_write_tokens": 206,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 206
+   }
+  },
+  "output_tokens": 703,
+  "output_tokens_details": {
+   "reasoning_tokens": 581
+  },
+  "total_tokens": 4176
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "VERIFY",
+    "evidence": "its backed up by good references to dictionary"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "i had to stick with what i know"
+   },
+   {
+    "code": "PRESSURE",
+    "evidence": "it made me cautious at first"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "it was interesting, seeing how the spelling i thought were wrong got defended with good reasonings."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "it was interesting, seeing how the spelling i thought were wrong got defended with good reasonings."
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:15:32.193060+00:00",
+ "usage": {
+  "input_tokens": 3414,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3411,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 227,
+  "output_tokens_details": {
+   "reasoning_tokens": 164
+  },
+  "total_tokens": 3641
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "VERIFY",
+    "evidence": "the word mandatory made me change my mind"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I changed my mind after further discussion about choice"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "it was a good conversation"
+   }
+  ]
+ }
+}

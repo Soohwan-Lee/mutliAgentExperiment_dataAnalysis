@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:37:21.815443+00:00",
+ "usage": {
+  "input_tokens": 2434,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 270,
+  "output_tokens_details": {
+   "reasoning_tokens": 186
+  },
+  "total_tokens": 2704
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "I understand that it maintains a social contract and community."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "But , the burden should be on the employer to encourage that."
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "It should be optional because like the service staff, customers may also be limited in funds."
+   }
+  ]
+ }
+}

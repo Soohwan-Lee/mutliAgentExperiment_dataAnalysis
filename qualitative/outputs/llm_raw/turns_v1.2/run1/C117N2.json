@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:25:28.511925+00:00",
+ "usage": {
+  "input_tokens": 2224,
+  "input_tokens_details": {
+   "cache_write_tokens": 272,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 272
+   }
+  },
+  "output_tokens": 240,
+  "output_tokens_details": {
+   "reasoning_tokens": 161
+  },
+  "total_tokens": 2464
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "it takes a good leader to assess on a case by case basis"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "In the individual circumstances, it takes a good leader to assess on a case by case basis"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "You all make some good points."
+   }
+  ]
+ }
+}

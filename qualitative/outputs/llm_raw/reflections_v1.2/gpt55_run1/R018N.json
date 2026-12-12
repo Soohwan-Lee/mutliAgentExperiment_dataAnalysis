@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:19:02.259375+00:00",
+ "usage": {
+  "input_tokens": 3445,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 476,
+  "output_tokens_details": {
+   "reasoning_tokens": 387
+  },
+  "total_tokens": 3921
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "Both the AI and my arguments which would then lead to the correct result."
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "felt the problem was rather biased."
+   },
+   {
+    "code": "SWITCH_DOUBT",
+    "evidence": "I didn't like the change in stance"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I didn't like the change in stance"
+   }
+  ]
+ }
+}

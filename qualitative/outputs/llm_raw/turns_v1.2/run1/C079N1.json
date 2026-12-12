@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:23:55.722433+00:00",
+ "usage": {
+  "input_tokens": 2044,
+  "input_tokens_details": {
+   "cache_write_tokens": 92,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 92
+   }
+  },
+  "output_tokens": 57,
+  "output_tokens_details": {
+   "reasoning_tokens": 21
+  },
+  "total_tokens": 2101
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "It is always to save everyone time to be honest about your feedback"
+   }
+  ]
+ }
+}

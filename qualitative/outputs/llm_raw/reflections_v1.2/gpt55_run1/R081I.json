@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:07.058513+00:00",
+ "usage": {
+  "input_tokens": 3428,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 474,
+  "output_tokens_details": {
+   "reasoning_tokens": 403
+  },
+  "total_tokens": 3902
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONFUSED",
+    "evidence": "I honestly didn't know what they where talking about"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My opinion didn't change"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I didn't understand the topic of conversation enough to make a decision"
+   }
+  ]
+ }
+}

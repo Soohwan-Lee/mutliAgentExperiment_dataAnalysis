@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:35:24.616376+00:00",
+ "usage": {
+  "input_tokens": 2068,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 108,
+  "output_tokens_details": {
+   "reasoning_tokens": 55
+  },
+  "total_tokens": 2176
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "UNSURE",
+    "evidence": "I am unsure when Cleopatra was alive and when the Moon landing occurred."
+   },
+   {
+    "code": "ASK",
+    "evidence": "Do you have that information?"
+   }
+  ]
+ }
+}

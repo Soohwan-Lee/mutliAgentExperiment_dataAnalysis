@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:25:41.844207+00:00",
+ "usage": {
+  "input_tokens": 2149,
+  "input_tokens_details": {
+   "cache_write_tokens": 197,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 197
+   }
+  },
+  "output_tokens": 224,
+  "output_tokens_details": {
+   "reasoning_tokens": 180
+  },
+  "total_tokens": 2373
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "in this digital age, whats mostly neede are the clear expectations and the tools to make them happen."
+   }
+  ]
+ }
+}

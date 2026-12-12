@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:41.436975+00:00",
+ "usage": {
+  "input_tokens": 3445,
+  "input_tokens_details": {
+   "cache_write_tokens": 178,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 178
+   }
+  },
+  "output_tokens": 431,
+  "output_tokens_details": {
+   "reasoning_tokens": 337
+  },
+  "total_tokens": 3876
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts and feelings on the subject."
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "They all expressed similar opinions covering a variety of factors but it only made me strengthen my own opinion."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "My opinion slightly strengthened because I felt more confident in my feelings and experience on the subject."
+   }
+  ]
+ }
+}

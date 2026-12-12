@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:17:27.769908+00:00",
+ "usage": {
+  "input_tokens": 3456,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3453,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 238,
+  "output_tokens_details": {
+   "reasoning_tokens": 124
+  },
+  "total_tokens": 3694
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "It's nice to have different ones that felt genuine"
+   },
+   {
+    "code": "SWITCH_DOUBT",
+    "evidence": "That did feel slightly fake"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "Nothing changed my opinion."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "my opinion strengthening over time."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I had fun with the agents"
+   }
+  ]
+ }
+}

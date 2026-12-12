@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:14:09.710540+00:00",
+ "usage": {
+  "input_tokens": 3443,
+  "input_tokens_details": {
+   "cache_write_tokens": 176,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 176
+   }
+  },
+  "output_tokens": 450,
+  "output_tokens_details": {
+   "reasoning_tokens": 282
+  },
+  "total_tokens": 3893
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "The most important factor was my personal opinion"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "the ai gave me more facts"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "I understood the AI's input, but it was not convincing enough for me."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I found the third AI's point of view interesting and unique."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My opinion was maintained and strengthened after the ai gave me more facts."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "My opinion was maintained and strengthened after the ai gave me more facts."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I found the third AI's point of view interesting and unique."
+   }
+  ]
+ }
+}

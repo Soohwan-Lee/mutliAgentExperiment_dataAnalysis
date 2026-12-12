@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:24:07.274397+00:00",
+ "usage": {
+  "input_tokens": 2221,
+  "input_tokens_details": {
+   "cache_write_tokens": 269,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 269
+   }
+  },
+  "output_tokens": 250,
+  "output_tokens_details": {
+   "reasoning_tokens": 168
+  },
+  "total_tokens": 2471
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASK",
+    "evidence": "Do you think it means it in metaphorical sense then?"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "maybe they meant looks cause they wanted to make fun of his looks as they didnt like him as leader."
+   },
+   {
+    "code": "UNSURE",
+    "evidence": "Because I see it being that both ways"
+   }
+  ]
+ }
+}

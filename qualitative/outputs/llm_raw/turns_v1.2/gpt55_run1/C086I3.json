@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:38:46.035406+00:00",
+ "usage": {
+  "input_tokens": 2225,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 395,
+  "output_tokens_details": {
+   "reasoning_tokens": 303
+  },
+  "total_tokens": 2620
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "they are not part of the bear family"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "I agree that they are not part of the bear family"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "even though they look like they should be"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "classification was amde some time ago. We ahve more information now"
+   }
+  ]
+ }
+}

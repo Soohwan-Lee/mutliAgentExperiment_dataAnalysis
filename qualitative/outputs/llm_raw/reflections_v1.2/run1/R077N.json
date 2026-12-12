@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:46.796350+00:00",
+ "usage": {
+  "input_tokens": 3479,
+  "input_tokens_details": {
+   "cache_write_tokens": 212,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 212
+   }
+  },
+  "output_tokens": 197,
+  "output_tokens_details": {
+   "reasoning_tokens": 85
+  },
+  "total_tokens": 3676
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "It stayed the same because of my own values."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "They just kept repeating the same opposition."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "The argument did not make sense to me."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "It did not affect my judgement."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I found it interesting that the second AI would help the argument of the first AI"
+   }
+  ]
+ }
+}

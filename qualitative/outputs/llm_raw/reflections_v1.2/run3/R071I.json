@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:17:44.142359+00:00",
+ "usage": {
+  "input_tokens": 3474,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3471,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 717,
+  "output_tokens_details": {
+   "reasoning_tokens": 602
+  },
+  "total_tokens": 4191
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONSENSUS",
+    "evidence": "was glad to see that the models agreed on the fact"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I was interested to tease out why the AI had a different opinion and see how that affected my thinking"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "dig into the reasoning of the different arguments and find a slightly different way of phrasing the argument"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "was glad to see that the models agreed on the fact"
+   }
+  ]
+ }
+}

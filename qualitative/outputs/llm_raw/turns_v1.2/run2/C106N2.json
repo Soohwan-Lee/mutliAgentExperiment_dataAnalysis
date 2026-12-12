@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:29:44.842831+00:00",
+ "usage": {
+  "input_tokens": 2273,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2270,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 147,
+  "output_tokens_details": {
+   "reasoning_tokens": 52
+  },
+  "total_tokens": 2420
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Working exclusively in the office can become stale and restrictive and can lead to greater tensions between colleagues"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "hybrid working does not mean abandoning the team culture that traditional office work entails, but enriches and enhances it"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "I agree that hybrid work can sometimes lead to work-life balance conflicts"
+   }
+  ]
+ }
+}

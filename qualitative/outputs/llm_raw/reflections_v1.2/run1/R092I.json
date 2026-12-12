@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:14:01.341801+00:00",
+ "usage": {
+  "input_tokens": 3427,
+  "input_tokens_details": {
+   "cache_write_tokens": 160,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 160
+   }
+  },
+  "output_tokens": 165,
+  "output_tokens_details": {
+   "reasoning_tokens": 71
+  },
+  "total_tokens": 3592
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I made my decision based on my own views rather than that of the AI"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "I took little notice of the AI that had views which I thought were somewhat weak"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "I became more confident after some of the AI views which I thought made little sense."
+   }
+  ]
+ }
+}

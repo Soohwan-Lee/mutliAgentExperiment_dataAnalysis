@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:16:33.166803+00:00",
+ "usage": {
+  "input_tokens": 3446,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3443,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 359,
+  "output_tokens_details": {
+   "reasoning_tokens": 253
+  },
+  "total_tokens": 3805
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My own knowledge and understanding is what I relied upon"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "There was no strong evidence or argument from the agent's for me to change my stance"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "There was no strong evidence or argument from the agent's for me to change my stance"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "my opinion was only really strengthened"
+   }
+  ]
+ }
+}

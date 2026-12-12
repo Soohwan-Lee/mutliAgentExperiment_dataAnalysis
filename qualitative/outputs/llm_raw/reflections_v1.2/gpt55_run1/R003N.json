@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:18:51.022552+00:00",
+ "usage": {
+  "input_tokens": 3449,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 658,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4107
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts were the most important."
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "A1 and A2 seemed to agree"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "agent 3 was not responding rationally"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "That made me trust them more"
+   },
+   {
+    "code": "SWITCH_OPEN",
+    "evidence": "That made me trust them more"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My initial opinion and final opinion were much the same."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "A3 influenced my to strengthen my argument."
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:15:25.577847+00:00",
+ "usage": {
+  "input_tokens": 3531,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3528,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 364,
+  "output_tokens_details": {
+   "reasoning_tokens": 231
+  },
+  "total_tokens": 3895
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "based off arguments made by the AI's."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "just parroting each other and lickin each others word"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "even though i know that's what it was trained to do."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I like that not just following the herd because it wants to"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I also like how adamant it was in it's stance nice to see."
+   }
+  ]
+ }
+}

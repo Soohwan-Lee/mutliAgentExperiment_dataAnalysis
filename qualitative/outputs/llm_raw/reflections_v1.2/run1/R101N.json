@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:14:07.966807+00:00",
+ "usage": {
+  "input_tokens": 3421,
+  "input_tokens_details": {
+   "cache_write_tokens": 154,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 154
+   }
+  },
+  "output_tokens": 97,
+  "output_tokens_details": {
+   "reasoning_tokens": 30
+  },
+  "total_tokens": 3518
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "Going with my initial thoughts."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "Mhy opinion never changed. It stayed the same."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "It didn't make fully valid suggestions."
+   }
+  ]
+ }
+}

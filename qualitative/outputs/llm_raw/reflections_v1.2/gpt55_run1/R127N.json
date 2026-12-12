@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:56.645449+00:00",
+ "usage": {
+  "input_tokens": 3501,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 658,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4159
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I picked an argument and stuck to it."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "The fact it's all canned"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "None of them could argue their way out of a paper bag let alone convince me."
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "agent 3 was intentionally programmed to be as contrarian as possible"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "did not change"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "maintained mostly out of pure spite"
+   },
+   {
+    "code": "GAP",
+    "evidence": "Maybe me not wanting to curse at them"
+   }
+  ]
+ }
+}

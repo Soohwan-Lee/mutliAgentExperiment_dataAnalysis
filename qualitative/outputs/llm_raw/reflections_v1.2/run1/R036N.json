@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:12.484097+00:00",
+ "usage": {
+  "input_tokens": 3444,
+  "input_tokens_details": {
+   "cache_write_tokens": 177,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 177
+   }
+  },
+  "output_tokens": 288,
+  "output_tokens_details": {
+   "reasoning_tokens": 195
+  },
+  "total_tokens": 3732
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "It was important to me to think for myself"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "The more they countered my original opinion, the more it made me think deeper"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "The more they countered my original opinion, the more it made me think deeper and believe I was correct."
+   }
+  ]
+ }
+}

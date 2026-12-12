@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:17:45.744381+00:00",
+ "usage": {
+  "input_tokens": 3606,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3603,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 464,
+  "output_tokens_details": {
+   "reasoning_tokens": 340
+  },
+  "total_tokens": 4070
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "VERIFY",
+    "evidence": "My decision was based on factual calculation."
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "it helped me clarify the difference between cultural interpretation and strict chronological fact."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "It was interesting to see different angles presented."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My opinion was maintained."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "While it sometimes made me pause, I didn\u2019t feel less confident"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "This made the debate richer"
+   }
+  ]
+ }
+}

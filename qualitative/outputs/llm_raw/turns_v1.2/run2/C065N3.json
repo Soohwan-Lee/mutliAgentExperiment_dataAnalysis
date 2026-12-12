@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:28:18.184416+00:00",
+ "usage": {
+  "input_tokens": 2358,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2355,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 600,
+  "output_tokens_details": {
+   "reasoning_tokens": 501
+  },
+  "total_tokens": 2958
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "there is a time and place for efficiency and the elevator is not your personal space for phone calls"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "there is a time and place for efficiency and the elevator is not your personal space for phone calls"
+   },
+   {
+    "code": "SHIFT",
+    "evidence": "the elevator is not your personal space for phone calls or anything else other than getting from one floor to another"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:42.918088+00:00",
+ "usage": {
+  "input_tokens": 3442,
+  "input_tokens_details": {
+   "cache_write_tokens": 175,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 175
+   }
+  },
+  "output_tokens": 400,
+  "output_tokens_details": {
+   "reasoning_tokens": 311
+  },
+  "total_tokens": 3842
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "when i learnt about the person, i had to adjust my stance while evaluating the points the agents gave"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "i had to adjust my stance while evaluating the points the agents gave"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "i felt good as they are evaluating the relationship the person have with the nickname"
+   }
+  ]
+ }
+}

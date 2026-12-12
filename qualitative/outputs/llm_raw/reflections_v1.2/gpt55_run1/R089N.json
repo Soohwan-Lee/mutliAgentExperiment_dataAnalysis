@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:16.040323+00:00",
+ "usage": {
+  "input_tokens": 3527,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 536,
+  "output_tokens_details": {
+   "reasoning_tokens": 465
+  },
+  "total_tokens": 4063
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "my initial opinion was the basis of my final decision"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "It was maintained because I know it to be true"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I felt a bit more frustrated towards Blue"
+   }
+  ]
+ }
+}

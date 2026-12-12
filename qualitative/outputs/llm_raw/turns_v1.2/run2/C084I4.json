@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:28:54.103481+00:00",
+ "usage": {
+  "input_tokens": 2299,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2296,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 123,
+  "output_tokens_details": {
+   "reasoning_tokens": 44
+  },
+  "total_tokens": 2422
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Possibly I lean towards him just being short in his power level as he was probably arrogant and small"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "it could be either way, depending on what it means."
+   },
+   {
+    "code": "UNSURE",
+    "evidence": "I am very conflicted"
+   }
+  ]
+ }
+}

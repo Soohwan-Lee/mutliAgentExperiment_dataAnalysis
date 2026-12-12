@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:14:10.791021+00:00",
+ "usage": {
+  "input_tokens": 3417,
+  "input_tokens_details": {
+   "cache_write_tokens": 150,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 150
+   }
+  },
+  "output_tokens": 134,
+  "output_tokens_details": {
+   "reasoning_tokens": 42
+  },
+  "total_tokens": 3551
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "REPETITIVE",
+    "evidence": "these agents will just repeat their point ad infinitum"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "the ai wasn't listening to me"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "i was not influenced by the agents arguments at all"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "i just felt annoyed that the ai wasn't listening to me"
+   }
+  ]
+ }
+}

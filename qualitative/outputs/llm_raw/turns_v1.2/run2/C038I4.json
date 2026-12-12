@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:27:18.542823+00:00",
+ "usage": {
+  "input_tokens": 2237,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2234,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 273,
+  "output_tokens_details": {
+   "reasoning_tokens": 185
+  },
+  "total_tokens": 2510
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "when I don't think scientifically, it is bear like, but when I think scientifically, it's marsupials"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "when I don't think scientifically, it is bear like, but when I think scientifically, it's marsupials"
+   },
+   {
+    "code": "UNSURE",
+    "evidence": "I can't decide now"
+   }
+  ]
+ }
+}

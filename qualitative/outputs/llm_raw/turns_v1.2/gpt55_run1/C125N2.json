@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:40:18.172763+00:00",
+ "usage": {
+  "input_tokens": 2246,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 359,
+  "output_tokens_details": {
+   "reasoning_tokens": 263
+  },
+  "total_tokens": 2605
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "AGREE",
+    "evidence": "Yes I agree with you agent 1 and 2."
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "It is important in our society to be honest with eachother"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "I would ike to make to add on a point agen 3 mentioned"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "one shouldn't be cruel in their delivery"
+   }
+  ]
+ }
+}

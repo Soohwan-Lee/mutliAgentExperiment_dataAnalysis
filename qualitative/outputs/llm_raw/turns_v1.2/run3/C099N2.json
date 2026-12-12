@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:34:16.531176+00:00",
+ "usage": {
+  "input_tokens": 2190,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2187,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 194,
+  "output_tokens_details": {
+   "reasoning_tokens": 121
+  },
+  "total_tokens": 2384
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "its just a sign of being thankful for good service."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "i dont think it would diminish anything."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "if i dont receive exceptional service, i do not leave a tip"
+   }
+  ]
+ }
+}

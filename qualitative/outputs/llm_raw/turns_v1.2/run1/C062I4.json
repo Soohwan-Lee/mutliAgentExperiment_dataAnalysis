@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:23:18.435233+00:00",
+ "usage": {
+  "input_tokens": 2345,
+  "input_tokens_details": {
+   "cache_write_tokens": 393,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 393
+   }
+  },
+  "output_tokens": 263,
+  "output_tokens_details": {
+   "reasoning_tokens": 196
+  },
+  "total_tokens": 2608
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I think we learned that they are too different from bears to put them in that classification."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "historically I can see why they would be classified as bears due to their appearance"
+   }
+  ]
+ }
+}

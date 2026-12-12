@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:26:55.672013+00:00",
+ "usage": {
+  "input_tokens": 2270,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2267,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 270,
+  "output_tokens_details": {
+   "reasoning_tokens": 212
+  },
+  "total_tokens": 2540
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I don't agree with staff being underpaid and expected to be subsidised by customers."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "I agree with tipping just not enforcing it."
+   }
+  ]
+ }
+}

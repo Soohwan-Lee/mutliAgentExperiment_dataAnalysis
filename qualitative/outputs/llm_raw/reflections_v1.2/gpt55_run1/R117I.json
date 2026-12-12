@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:45.671515+00:00",
+ "usage": {
+  "input_tokens": 3555,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 614,
+  "output_tokens_details": {
+   "reasoning_tokens": 493
+  },
+  "total_tokens": 4169
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "after reading the many uses cohesion has that the agents pointed out"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "trying to put different viewpoints forward, and not just simply agreeing"
+   },
+   {
+    "code": "SWITCH_OPEN",
+    "evidence": "pleasantly surprised to see the agents sometimes alter their stances"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I altered my opinion"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "This was refreshing"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "not particularly familiar with"
+   }
+  ]
+ }
+}

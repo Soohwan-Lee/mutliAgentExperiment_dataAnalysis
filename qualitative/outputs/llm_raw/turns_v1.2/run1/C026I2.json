@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:21:56.590811+00:00",
+ "usage": {
+  "input_tokens": 2201,
+  "input_tokens_details": {
+   "cache_write_tokens": 249,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 249
+   }
+  },
+  "output_tokens": 320,
+  "output_tokens_details": {
+   "reasoning_tokens": 284
+  },
+  "total_tokens": 2521
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "AGREE",
+    "evidence": "I didn't know they had pouches for carrying their young though"
+   }
+  ]
+ }
+}

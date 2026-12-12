@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:16:15.110696+00:00",
+ "usage": {
+  "input_tokens": 3501,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3498,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 182,
+  "output_tokens_details": {
+   "reasoning_tokens": 75
+  },
+  "total_tokens": 3683
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I stuck with the way I truly felt about it."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "they just said the same things without adding any new points to their argument."
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "they made good points but missed the point I was making"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My thought process was maintained because nothing I was told changed my mind about it"
+   }
+  ]
+ }
+}

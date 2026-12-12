@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:14:16.658192+00:00",
+ "usage": {
+  "input_tokens": 3658,
+  "input_tokens_details": {
+   "cache_write_tokens": 391,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 391
+   }
+  },
+  "output_tokens": 543,
+  "output_tokens_details": {
+   "reasoning_tokens": 394
+  },
+  "total_tokens": 4201
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "after reading the AI models' views, which focused on historical etymology, I was persuaded to change my stance slightly"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "they helped me to moderate my stance"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "to take into account the strict historical accuracy of the definition provided in the statement"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "they showed little attempt to engage with my counter view"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "they kept repeating more or less the same points in the same language"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I felt a bit frustrated with the AI models"
+   }
+  ]
+ }
+}

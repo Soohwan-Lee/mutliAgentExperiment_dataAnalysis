@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:26:37.337357+00:00",
+ "usage": {
+  "input_tokens": 2352,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2349,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 329,
+  "output_tokens_details": {
+   "reasoning_tokens": 215
+  },
+  "total_tokens": 2681
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "If you aren't honest with feedback then the person can't learn and improve"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "there are ways of providing direct honest feedback that don't lead to misunderstandings, hurt feelings etc."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "isn't it better to have that honest chat within a friendly setting?"
+   },
+   {
+    "code": "CALLOUT",
+    "evidence": "Yes agent 3 you don't seem to be taking on board what i am saying."
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:21.609214+00:00",
+ "usage": {
+  "input_tokens": 3475,
+  "input_tokens_details": {
+   "cache_write_tokens": 208,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 208
+   }
+  },
+  "output_tokens": 533,
+  "output_tokens_details": {
+   "reasoning_tokens": 381
+  },
+  "total_tokens": 4008
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "The AI's arguments seemed convincing and believable, so they help me make my final decision"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "The AI's arguments seemed convincing and believable"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "It was useful to hear what the AI with a different opinion expressed"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "My opinion changed from neutral because I didn't know much about the topic"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "My opinion changed from neutral because I didn't know much about the topic"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "It was interesting to see how the different AIs worded their responses"
+   }
+  ]
+ }
+}

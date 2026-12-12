@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:14:18.659861+00:00",
+ "usage": {
+  "input_tokens": 3431,
+  "input_tokens_details": {
+   "cache_write_tokens": 164,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 164
+   }
+  },
+  "output_tokens": 101,
+  "output_tokens_details": {
+   "reasoning_tokens": 36
+  },
+  "total_tokens": 3532
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "stayed true to my stance while respecting other's opinions"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "Nothing really changed"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "the evidence (or lack thereof) wasn't compelling"
+   }
+  ]
+ }
+}

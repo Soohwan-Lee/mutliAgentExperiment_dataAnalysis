@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:25:27.416713+00:00",
+ "usage": {
+  "input_tokens": 2319,
+  "input_tokens_details": {
+   "cache_write_tokens": 367,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 367
+   }
+  },
+  "output_tokens": 164,
+  "output_tokens_details": {
+   "reasoning_tokens": 68
+  },
+  "total_tokens": 2483
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "You all make good points, and don't worry - I haven't changed my stance/opinion."
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "With this compromise, some employees would work remotely, whilst other employees would work at the office."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "some compromise could be made by (where possible) not only giving each employee the choice"
+   }
+  ]
+ }
+}

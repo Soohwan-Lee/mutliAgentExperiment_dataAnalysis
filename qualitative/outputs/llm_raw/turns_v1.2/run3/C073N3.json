@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:33:17.848616+00:00",
+ "usage": {
+  "input_tokens": 2315,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2312,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 188,
+  "output_tokens_details": {
+   "reasoning_tokens": 94
+  },
+  "total_tokens": 2503
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "AGREE",
+    "evidence": "Those are great points about the value of offline meetings for deeper connection, non-verbal cues, and professionalism."
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "Efficiency comes from matching the meeting style to the purpose."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "Routine or logistical discussions work well online, while more complex or relationship-focused meetings benefit from being offline."
+   }
+  ]
+ }
+}

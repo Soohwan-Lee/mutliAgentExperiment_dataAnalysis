@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:14:26.340255+00:00",
+ "usage": {
+  "input_tokens": 3465,
+  "input_tokens_details": {
+   "cache_write_tokens": 198,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 198
+   }
+  },
+  "output_tokens": 292,
+  "output_tokens_details": {
+   "reasoning_tokens": 183
+  },
+  "total_tokens": 3757
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the AI conversation helped me picture the eras sde by side, which made the closeness to the Moon landing more obvious"
+   },
+   {
+    "code": "VERIFY",
+    "evidence": "Icompared the two periods in my head and considered which seemed nearer to her liftime"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "the AI conversation helped me picture the eras sde by side"
+   },
+   {
+    "code": "CONFUSED",
+    "evidence": "I was little confused at first"
+   }
+  ]
+ }
+}

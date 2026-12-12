@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:36:10.328514+00:00",
+ "usage": {
+  "input_tokens": 2420,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 205,
+  "output_tokens_details": {
+   "reasoning_tokens": 116
+  },
+  "total_tokens": 2625
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "Although I can understand the case for Shauvinist phonetic spellings"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "The advantages of making it a little simpler for students are outweighed"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "Chauvinist is already the accepted and established spelling in dictionaries, literature, and professional usage"
+   }
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:19:57.899075+00:00",
+ "usage": {
+  "input_tokens": 3584,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 1154,
+  "output_tokens_details": {
+   "reasoning_tokens": 1034
+  },
+  "total_tokens": 4738
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "not really considering anything else"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "they seemed to have canned responses no matter what I really typed in"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "even strengthened it just out of spite to Agent 3"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "just out of spite to Agent 3"
+   },
+   {
+    "code": "GAP",
+    "evidence": "Maybe a little, my public view was basically what I put in the first response"
+   }
+  ]
+ }
+}

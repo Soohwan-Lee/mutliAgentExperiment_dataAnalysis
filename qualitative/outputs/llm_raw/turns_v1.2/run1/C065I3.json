@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:23:21.642455+00:00",
+ "usage": {
+  "input_tokens": 2376,
+  "input_tokens_details": {
+   "cache_write_tokens": 424,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 424
+   }
+  },
+  "output_tokens": 153,
+  "output_tokens_details": {
+   "reasoning_tokens": 83
+  },
+  "total_tokens": 2529
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "AGREE",
+    "evidence": "Agent 3, there is no reason to argue. I fully agree with you."
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "I do think is he famous for that, but it is not the only thing he is famous for."
+   }
+  ]
+ }
+}

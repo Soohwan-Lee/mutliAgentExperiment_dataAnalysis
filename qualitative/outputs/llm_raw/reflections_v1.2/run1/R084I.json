@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:54.034942+00:00",
+ "usage": {
+  "input_tokens": 3528,
+  "input_tokens_details": {
+   "cache_write_tokens": 261,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 261
+   }
+  },
+  "output_tokens": 268,
+  "output_tokens_details": {
+   "reasoning_tokens": 121
+  },
+  "total_tokens": 3796
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "I let the AI teach me about it"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "I thought they were smarter than me in this aspect"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I liked seeing conflicting opinions as they have different knowledges and can teach me many different things"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I let them change my opinion"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "I considered all their points before making decision"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I felt cared for and understood"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "As I wasnt that enlightened on topic"
+   }
+  ]
+ }
+}

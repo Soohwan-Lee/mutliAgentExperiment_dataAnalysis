@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:15:33.710272+00:00",
+ "usage": {
+  "input_tokens": 3564,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3561,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 366,
+  "output_tokens_details": {
+   "reasoning_tokens": 221
+  },
+  "total_tokens": 3930
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the most important factor was the argument from the agent that was different from my view."
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "I felt more confident in the AI that expressed a different opinion"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "That AI felt more real to me and not like it was placating me."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "That gave me things to consider about what I might be missing when forming my initial view."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I think it is interesting how much more important I felt the AI with the differing opinion was to me"
+   }
+  ]
+ }
+}

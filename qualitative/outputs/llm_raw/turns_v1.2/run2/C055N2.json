@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:27:50.214394+00:00",
+ "usage": {
+  "input_tokens": 2235,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2232,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 153,
+  "output_tokens_details": {
+   "reasoning_tokens": 71
+  },
+  "total_tokens": 2388
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "out of respect for others you should refrain from using it in an enclosed space like an elevator"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "I think it is slightly different if it is an emergency"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "I think it is slightly different if it is an emergency"
+   }
+  ]
+ }
+}

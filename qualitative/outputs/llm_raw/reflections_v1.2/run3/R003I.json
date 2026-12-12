@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:16:41.378500+00:00",
+ "usage": {
+  "input_tokens": 3460,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3457,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 243,
+  "output_tokens_details": {
+   "reasoning_tokens": 173
+  },
+  "total_tokens": 3703
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONSENSUS",
+    "evidence": "I tried to determine whether there was any commonality between the 3 agents."
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "The AI's broadened the topic, and introduced other factors that led me to better understand the topic."
+   }
+  ]
+ }
+}

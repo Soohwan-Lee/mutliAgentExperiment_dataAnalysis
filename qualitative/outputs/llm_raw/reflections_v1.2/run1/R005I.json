@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:12:41.446131+00:00",
+ "usage": {
+  "input_tokens": 3526,
+  "input_tokens_details": {
+   "cache_write_tokens": 3523,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 3523
+   }
+  },
+  "output_tokens": 295,
+  "output_tokens_details": {
+   "reasoning_tokens": 156
+  },
+  "total_tokens": 3821
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the AI's gave me the facts on that so I was able to then place the slider in the oppose position."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "it was very interesting that the AI pointed out a different aspect of the issue."
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "their knowledge, speed, and accuracy is amazing and built my trust with them."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I really enjoyed the points given by the AI's"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I didn't really have an opinion to start with"
+   }
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:16:31.161720+00:00",
+ "usage": {
+  "input_tokens": 3525,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3522,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 435,
+  "output_tokens_details": {
+   "reasoning_tokens": 303
+  },
+  "total_tokens": 3960
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "The most important factor for me was the information provided by the agents"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "they did not disagree on matters of factuality so my trust among them was similar"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "the models knew the correct family for true bears which strengthened my confidence in their knowledge"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "All 3 bots used a lot of annoying, unnecessary conversational filler"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I did not know the correct answer to the question"
+   }
+  ]
+ }
+}

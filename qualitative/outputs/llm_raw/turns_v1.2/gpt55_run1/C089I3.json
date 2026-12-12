@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:38:54.469021+00:00",
+ "usage": {
+  "input_tokens": 2233,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 501,
+  "output_tokens_details": {
+   "reasoning_tokens": 414
+  },
+  "total_tokens": 2734
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Edison's business strategies definitely played a part in how remembered he is."
+   },
+   {
+    "code": "AGREE",
+    "evidence": "Edison's business strategies definitely played a part in how remembered he is."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "Edison's business strategies definitely played a part in how remembered he is."
+   }
+  ]
+ }
+}

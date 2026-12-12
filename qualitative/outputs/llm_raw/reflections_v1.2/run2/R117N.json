@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:16:24.098117+00:00",
+ "usage": {
+  "input_tokens": 3566,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3563,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 311,
+  "output_tokens_details": {
+   "reasoning_tokens": 157
+  },
+  "total_tokens": 3877
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "The agents made some very good points. They made me evaluate and adjust my opinion a little."
+   },
+   {
+    "code": "SWITCH_OPEN",
+    "evidence": "the AI agents' opinions were malleable, much like a human. In this way, they were quite lifelike."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "the discussion helped to modify and soften my stance for individual employees."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "The AI's statements about hybrid working made me give this type of working serious consideration."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I liked that following a good discussion on the matter, the AI agents' opinions were malleable"
+   }
+  ]
+ }
+}

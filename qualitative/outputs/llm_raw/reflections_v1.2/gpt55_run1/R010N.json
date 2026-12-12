@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:18:57.142449+00:00",
+ "usage": {
+  "input_tokens": 3463,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 610,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4073
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "realized the importance of their comments"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "they all seemed to feel the same way"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I changes my opinion"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "They made good points that Im had not thought about"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I enjoyed the multi responses"
+   }
+  ]
+ }
+}

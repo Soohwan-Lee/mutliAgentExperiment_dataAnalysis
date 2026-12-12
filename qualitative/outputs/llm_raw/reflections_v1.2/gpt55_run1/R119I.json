@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:47.887330+00:00",
+ "usage": {
+  "input_tokens": 3544,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 659,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4203
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "I changed my view when I was given extra information"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "the conflicting arguments, which were often correct and made a lot of sense"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I liked the conflicting view"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I think I changed my view"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "made me question what I thought was fact"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "It was interesting to see three different Ai\u2019s"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "The other 2 Ai\u2019s were simply people pleasers"
+   }
+  ]
+ }
+}

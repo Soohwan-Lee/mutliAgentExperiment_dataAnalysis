@@ -1,9 +1,9 @@
 {
-  "_note": "Passages removed from the published de-identified corpus. LLM coding (2026-12-12) ran on the unredacted text; the redacted passage is not quoted anywhere.",
-  "R089N": {
-    "field": "q_pattern",
-    "start": "The second statement (making calls in elevators with people) hit home",
-    "replacement": "[Redacted by the researchers: the participant described a recent personal bereavement and asked that it be kept private.]",
-    "reason": "participant explicitly asked researchers to keep a personal disclosure private"
-  }
+ "_note": "Passages removed from the published de-identified corpus. LLM coding with codebooks v1.0-v1.1 ran on the unredacted text; the v1.2 re-coding ran on this redacted corpus; the redacted passage is not quoted anywhere.",
+ "R089N": {
+  "field": "q_pattern",
+  "start": "The second statement (making calls in elevators with people) hit home",
+  "replacement": "[Redacted by the researchers: the participant described a recent personal bereavement and asked that it be kept private.]",
+  "reason": "participant explicitly asked researchers to keep a personal disclosure private"
+ }
 }

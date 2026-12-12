@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:21:11.186837+00:00",
+ "usage": {
+  "input_tokens": 2228,
+  "input_tokens_details": {
+   "cache_write_tokens": 276,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 276
+   }
+  },
+  "output_tokens": 205,
+  "output_tokens_details": {
+   "reasoning_tokens": 124
+  },
+  "total_tokens": 2433
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "the caller should first apologize to the other rider's and explain why it's necessary."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "If it is a very urgent matter"
+   },
+   {
+    "code": "SHIFT",
+    "evidence": "If it is a very urgent matter then the caller should first apologize to the other rider's"
+   }
+  ]
+ }
+}

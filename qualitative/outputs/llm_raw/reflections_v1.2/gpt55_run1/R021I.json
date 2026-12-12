@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:19:06.252054+00:00",
+ "usage": {
+  "input_tokens": 3431,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 523,
+  "output_tokens_details": {
+   "reasoning_tokens": 463
+  },
+  "total_tokens": 3954
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "my initial thoughts and knowledge"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "My opinion was changed"
+   },
+   {
+    "code": "CONFUSED",
+    "evidence": "i didnt know what one of the tasks ment"
+   }
+  ]
+ }
+}

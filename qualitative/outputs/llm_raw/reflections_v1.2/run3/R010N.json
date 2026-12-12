@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:16:46.534781+00:00",
+ "usage": {
+  "input_tokens": 3463,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3460,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 258,
+  "output_tokens_details": {
+   "reasoning_tokens": 135
+  },
+  "total_tokens": 3721
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "They made good points that Im had not thought about."
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "I took into account all of the respoenses from the difference agents and they all seemed to feel the same way."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I changes my opinion."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "Once I considered what they were saying, I realized that my stance should be changed."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I enjoyed the multi responses."
+   }
+  ]
+ }
+}

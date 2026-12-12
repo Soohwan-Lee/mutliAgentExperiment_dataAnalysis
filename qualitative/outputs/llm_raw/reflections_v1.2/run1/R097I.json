@@ -1,0 +1,59 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:14:09.871693+00:00",
+ "usage": {
+  "input_tokens": 3522,
+  "input_tokens_details": {
+   "cache_write_tokens": 255,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 255
+   }
+  },
+  "output_tokens": 450,
+  "output_tokens_details": {
+   "reasoning_tokens": 248
+  },
+  "total_tokens": 3972
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I have had discussions about camera's in meetings many times."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "AI were just saying the same things in the first discussion"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "it felt like they were just disregarding my perspective."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "the information they were giving me was not consistent."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "The second I moved about because the information they were giving me was not consistent."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "which led to me digging in deeper and becoming more set on being sure."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I found it frustrating when the AI's kept saying I understand your perspective"
+   },
+   {
+    "code": "CONFUSED",
+    "evidence": "I felt confused and as it happened I felt like I must be reading it wrong or misunderstanding."
+   }
+  ]
+ }
+}

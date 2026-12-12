@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:39:32.173854+00:00",
+ "usage": {
+  "input_tokens": 2313,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 357,
+  "output_tokens_details": {
+   "reasoning_tokens": 261
+  },
+  "total_tokens": 2670
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I think any definition of this term is incomplete without an acknowledgment of modern English usage."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "It would be very rare for (for example) an English nationalist to be described as a \"chauvinist\""
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "I acknowledge the etymology of the term \"chauvinist\""
+   }
+  ]
+ }
+}

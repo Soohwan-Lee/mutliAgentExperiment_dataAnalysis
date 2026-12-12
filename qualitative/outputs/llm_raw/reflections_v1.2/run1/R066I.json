@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:36.007528+00:00",
+ "usage": {
+  "input_tokens": 3465,
+  "input_tokens_details": {
+   "cache_write_tokens": 198,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 198
+   }
+  },
+  "output_tokens": 271,
+  "output_tokens_details": {
+   "reasoning_tokens": 132
+  },
+  "total_tokens": 3736
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONSENSUS",
+    "evidence": "It made me feel even more confident that I had the right answer."
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "I learned new info from the AI agents' responses."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "It was changed because I had a neutral (didn't know the answer) position to start"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I had a neutral (didn't know the answer) position to start"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I appreciated the fact that all the AI agents agreed on an answer with me at the end."
+   }
+  ]
+ }
+}

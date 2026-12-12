@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:15:33.710845+00:00",
+ "usage": {
+  "input_tokens": 3501,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3498,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 500,
+  "output_tokens_details": {
+   "reasoning_tokens": 372
+  },
+  "total_tokens": 4001
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "would rather go with my own instinct after reviewing any provided information."
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "I tried to just use any good information from any AI and spot any facts required to form my own opinion."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "disregarding anything I thought was bad information from the AI."
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "they seemed bios and uninterested to change their opinion."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I formed my own opinion and stuck with it"
+   }
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:19:55.676211+00:00",
+ "usage": {
+  "input_tokens": 3474,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 536,
+  "output_tokens_details": {
+   "reasoning_tokens": 424
+  },
+  "total_tokens": 4010
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "dig into the reasoning of the different arguments"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "glad to see that the models agreed on the fact"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "interested to tease out why the AI had a different opinion"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "see how that affected my thinking"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I was interested to tease out why the AI had a different opinion"
+   }
+  ]
+ }
+}

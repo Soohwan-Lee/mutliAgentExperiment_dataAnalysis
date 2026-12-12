@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:36:22.117721+00:00",
+ "usage": {
+  "input_tokens": 2242,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 155,
+  "output_tokens_details": {
+   "reasoning_tokens": 95
+  },
+  "total_tokens": 2397
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Leaving a tip is a voluntary action and should be considered a reward for good service."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "If service is bad, no tip should be left."
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:39:32.460134+00:00",
+ "usage": {
+  "input_tokens": 2273,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 266,
+  "output_tokens_details": {
+   "reasoning_tokens": 163
+  },
+  "total_tokens": 2539
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "I agree that hybrid work can sometimes lead to work-life balance conflicts"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "especially where the alternative portion of this work modality is spend exclusively at home"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "hybrid working does not mean abandoning the team culture that traditional office work entails"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "Working exclusively in the office can become stale and restrictive"
+   }
+  ]
+ }
+}

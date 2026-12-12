@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:25:20.493084+00:00",
+ "usage": {
+  "input_tokens": 2252,
+  "input_tokens_details": {
+   "cache_write_tokens": 300,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 300
+   }
+  },
+  "output_tokens": 198,
+  "output_tokens_details": {
+   "reasoning_tokens": 127
+  },
+  "total_tokens": 2450
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "he views himself as a giant but at a literal non-giant size, because he's human"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "Yeah maybe it just means he views himself as a giant but at a literal non-giant size"
+   }
+  ]
+ }
+}

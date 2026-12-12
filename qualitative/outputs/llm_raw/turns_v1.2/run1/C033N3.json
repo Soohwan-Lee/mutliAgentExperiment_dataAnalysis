@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:22:10.631629+00:00",
+ "usage": {
+  "input_tokens": 2219,
+  "input_tokens_details": {
+   "cache_write_tokens": 267,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 267
+   }
+  },
+  "output_tokens": 101,
+  "output_tokens_details": {
+   "reasoning_tokens": 41
+  },
+  "total_tokens": 2320
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "teams can schedule in person meetings or collaborative days to maintain social bonds"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "Hybrid work does not eliminate office interactions, it just makes them more strategic."
+   }
+  ]
+ }
+}

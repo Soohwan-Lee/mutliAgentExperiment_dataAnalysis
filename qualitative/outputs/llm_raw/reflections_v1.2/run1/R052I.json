@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:23.208772+00:00",
+ "usage": {
+  "input_tokens": 3437,
+  "input_tokens_details": {
+   "cache_write_tokens": 170,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 170
+   }
+  },
+  "output_tokens": 228,
+  "output_tokens_details": {
+   "reasoning_tokens": 127
+  },
+  "total_tokens": 3665
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My own experiences and beliefs about spelling, grammar,etymology"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "none of the Ai's statements were convincing"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "It was maintained because none of the Ai's statements were convincing"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "They recycle the same arguments despite being presented with a new point/idea."
+   }
+  ]
+ }
+}

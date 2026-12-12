@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:15:19.118677+00:00",
+ "usage": {
+  "input_tokens": 3417,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3414,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 85,
+  "output_tokens_details": {
+   "reasoning_tokens": 23
+  },
+  "total_tokens": 3502
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My own intitial thoughts as i have attended a lot of meetings"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "It stayed the ssame based on my experience so I was not really influenced"
+   }
+  ]
+ }
+}

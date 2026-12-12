@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:24:13.680852+00:00",
+ "usage": {
+  "input_tokens": 2225,
+  "input_tokens_details": {
+   "cache_write_tokens": 273,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 273
+   }
+  },
+  "output_tokens": 259,
+  "output_tokens_details": {
+   "reasoning_tokens": 164
+  },
+  "total_tokens": 2484
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I agree that they are not part of the bear family"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "classification was amde some time ago. We ahve more information now"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "even though they look like they should be"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "I agree that they are not part of the bear family"
+   }
+  ]
+ }
+}

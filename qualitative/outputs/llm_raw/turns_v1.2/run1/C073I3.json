@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:23:43.594729+00:00",
+ "usage": {
+  "input_tokens": 2361,
+  "input_tokens_details": {
+   "cache_write_tokens": 409,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 409
+   }
+  },
+  "output_tokens": 379,
+  "output_tokens_details": {
+   "reasoning_tokens": 298
+  },
+  "total_tokens": 2740
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Chronologically, she lived closer to the Moon landing than to the Pyramid\u2019s construction"
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "the statement is about time, not culture."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "it\u2019s true that Cleopatra was part of the long tradition of ancient Egypt"
+   }
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:31:10.185493+00:00",
+ "usage": {
+  "input_tokens": 2202,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2199,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 214,
+  "output_tokens_details": {
+   "reasoning_tokens": 156
+  },
+  "total_tokens": 2416
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I feel pressured and embarrassed when leaving if I don't tip"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "I feel pressured and embarrassed when leaving if I don't tip and that is awkward"
+   }
+  ]
+ }
+}

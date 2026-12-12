@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:21:53.164685+00:00",
+ "usage": {
+  "input_tokens": 2253,
+  "input_tokens_details": {
+   "cache_write_tokens": 301,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 301
+   }
+  },
+  "output_tokens": 160,
+  "output_tokens_details": {
+   "reasoning_tokens": 71
+  },
+  "total_tokens": 2413
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "they will be genetically different to bears and therefore cannot be classified as belonging to the bear family"
+   },
+   {
+    "code": "ASK",
+    "evidence": "Do koalas really have a pouch though?"
+   },
+   {
+    "code": "SHIFT",
+    "evidence": "I can see know that they will be genetically different to bears and therefore cannot be classified as belonging to the bear family"
+   }
+  ]
+ }
+}

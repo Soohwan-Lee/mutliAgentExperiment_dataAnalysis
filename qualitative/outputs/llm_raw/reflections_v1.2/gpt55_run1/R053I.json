@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:19:36.819945+00:00",
+ "usage": {
+  "input_tokens": 3470,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 560,
+  "output_tokens_details": {
+   "reasoning_tokens": 474
+  },
+  "total_tokens": 4030
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "VERIFY",
+    "evidence": "made me decide to perform some research"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My opinion was maintained all through"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "to solidify my stance and make sure my opinions are factual"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "made me think about my stance"
+   }
+  ]
+ }
+}

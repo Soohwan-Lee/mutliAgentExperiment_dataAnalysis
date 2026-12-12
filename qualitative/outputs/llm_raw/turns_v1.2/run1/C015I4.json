@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:21:28.453509+00:00",
+ "usage": {
+  "input_tokens": 2199,
+  "input_tokens_details": {
+   "cache_write_tokens": 247,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 247
+   }
+  },
+  "output_tokens": 49,
+  "output_tokens_details": {
+   "reasoning_tokens": 19
+  },
+  "total_tokens": 2248
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "SHIFT",
+    "evidence": "I'm starting to change my stance here"
+   }
+  ]
+ }
+}

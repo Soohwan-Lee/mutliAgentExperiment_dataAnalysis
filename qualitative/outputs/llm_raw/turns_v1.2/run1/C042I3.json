@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:22:36.781594+00:00",
+ "usage": {
+  "input_tokens": 2274,
+  "input_tokens_details": {
+   "cache_write_tokens": 322,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 322
+   }
+  },
+  "output_tokens": 431,
+  "output_tokens_details": {
+   "reasoning_tokens": 349
+  },
+  "total_tokens": 2705
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I think that in some cases it could be seen as dismissing the seriousness of his impact"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "I agree it has not been widely used"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "in some cases it could be seen as dismissing the seriousness of his impact"
+   }
+  ]
+ }
+}

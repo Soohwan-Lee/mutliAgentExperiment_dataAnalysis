@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:29:32.309628+00:00",
+ "usage": {
+  "input_tokens": 2229,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2226,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 231,
+  "output_tokens_details": {
+   "reasoning_tokens": 137
+  },
+  "total_tokens": 2460
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "We don't tip nurses or doctors when they have saved lives?"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "It might be a 'social norm' but that doesn't mean that it's the correct thing to do."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "It might be a 'social norm' but that doesn't mean that it's the correct thing to do."
+   }
+  ]
+ }
+}

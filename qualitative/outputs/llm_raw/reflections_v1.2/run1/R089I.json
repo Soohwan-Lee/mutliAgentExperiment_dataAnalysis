@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:14:02.239945+00:00",
+ "usage": {
+  "input_tokens": 3504,
+  "input_tokens_details": {
+   "cache_write_tokens": 237,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 237
+   }
+  },
+  "output_tokens": 416,
+  "output_tokens_details": {
+   "reasoning_tokens": 309
+  },
+  "total_tokens": 3920
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I definitely relied on my own prior knowledge"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "The professionalism and (hopefully) objectively true facts were what influenced me primarily."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I didn't let it stop me from taking Blue's information into account, as sometimes beliefs need to be challenged."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I definitely felt a bit of wariness towards Blue"
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:18:51.198063+00:00",
+ "usage": {
+  "input_tokens": 3526,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 669,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4195
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the AI's gave me the correct answer"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "they gave me the facts"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "their knowledge, speed, and accuracy is amazing and built my trust with them"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "it was very interesting that the AI pointed out a different aspect"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I was able to then place the slider in the oppose position"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I really enjoyed the points given by the AI's"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I didn't really have an opinion to start with"
+   }
+  ]
+ }
+}

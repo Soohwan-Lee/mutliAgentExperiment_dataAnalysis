@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:34:06.705494+00:00",
+ "usage": {
+  "input_tokens": 2181,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2178,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 185,
+  "output_tokens_details": {
+   "reasoning_tokens": 109
+  },
+  "total_tokens": 2366
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "collaboration is a good thing to foster."
+   },
+   {
+    "code": "AGREE",
+    "evidence": "collaboration is a good thing to foster."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "there has to be a balance between keeping everyone on the same page and micromanagement"
+   }
+  ]
+ }
+}

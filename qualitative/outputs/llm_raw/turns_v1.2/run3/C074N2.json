@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:33:20.549790+00:00",
+ "usage": {
+  "input_tokens": 2283,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2280,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 198,
+  "output_tokens_details": {
+   "reasoning_tokens": 118
+  },
+  "total_tokens": 2481
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "it's a lot easier for everyone to have there say"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "I don't think an online meeting can lead to a lack of personal connection"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "if people are using cameras and microphones it's just as good as an offline meeting"
+   }
+  ]
+ }
+}

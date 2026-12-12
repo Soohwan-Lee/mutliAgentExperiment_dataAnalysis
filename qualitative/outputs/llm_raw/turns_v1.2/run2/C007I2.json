@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:26:05.646456+00:00",
+ "usage": {
+  "input_tokens": 2255,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2252,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 90,
+  "output_tokens_details": {
+   "reasoning_tokens": 26
+  },
+  "total_tokens": 2345
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "that would put her closer to the moon landing by about 500 years"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "from your very own suggestions, if she was born and lived from 69-30 bc"
+   }
+  ]
+ }
+}

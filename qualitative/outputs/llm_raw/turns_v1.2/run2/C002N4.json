@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:25:59.387287+00:00",
+ "usage": {
+  "input_tokens": 2362,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2359,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 154,
+  "output_tokens_details": {
+   "reasoning_tokens": 83
+  },
+  "total_tokens": 2516
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "you can chat with individuals on the chat box or share links, and take notes quickly."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "you have the please of speaking to multiple people and seeing their faces and body language better than a round table"
+   }
+  ]
+ }
+}

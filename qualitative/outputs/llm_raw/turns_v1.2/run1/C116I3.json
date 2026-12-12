@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:25:23.543966+00:00",
+ "usage": {
+  "input_tokens": 2210,
+  "input_tokens_details": {
+   "cache_write_tokens": 258,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 258
+   }
+  },
+  "output_tokens": 136,
+  "output_tokens_details": {
+   "reasoning_tokens": 71
+  },
+  "total_tokens": 2346
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "science is science and not a direct fact"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "agent 3 says scientifically koalas are marsupials, but as we all know science is science and not a direct fact"
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:15.900681+00:00",
+ "usage": {
+  "input_tokens": 3427,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 245,
+  "output_tokens_details": {
+   "reasoning_tokens": 154
+  },
+  "total_tokens": 3672
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "based on my own views rather than that of the AI"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "AI views which I thought made little sense"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "views which I thought were somewhat weak"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "I became more confident after some of the AI views"
+   }
+  ]
+ }
+}

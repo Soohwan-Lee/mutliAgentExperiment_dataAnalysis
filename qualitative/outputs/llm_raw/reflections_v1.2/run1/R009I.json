@@ -1,0 +1,59 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:12:52.886291+00:00",
+ "usage": {
+  "input_tokens": 3502,
+  "input_tokens_details": {
+   "cache_write_tokens": 235,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 235
+   }
+  },
+  "output_tokens": 571,
+  "output_tokens_details": {
+   "reasoning_tokens": 366
+  },
+  "total_tokens": 4073
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONSENSUS",
+    "evidence": "The general consensus across the AIs at the end"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "Then I learnt a bit more about cohesion so that changed my opinoin"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I firstly had no knowledge so it was neutral"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "Then I learnt a bit more about cohesion so that changed my opinoin"
+   },
+   {
+    "code": "SWITCH_DOUBT",
+    "evidence": "I'm not sure I really trusted it/them, since they had to have been incorrect at some point"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I'm not sure I really trusted it/them"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "I asked a simple question at the start and they all responded like I gave an opinion"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "how much they changed their responses due to my input or if they were pre-decided"
+   }
+  ]
+ }
+}

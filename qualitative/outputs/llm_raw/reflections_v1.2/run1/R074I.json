@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:47.574739+00:00",
+ "usage": {
+  "input_tokens": 3532,
+  "input_tokens_details": {
+   "cache_write_tokens": 265,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 265
+   }
+  },
+  "output_tokens": 458,
+  "output_tokens_details": {
+   "reasoning_tokens": 358
+  },
+  "total_tokens": 3990
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "they told me koalas were not bears but marsupials"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "the argument was better than mine and it was and it changed my mind"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I changed my mind on the koala question"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I didn't really know if they were bears or not"
+   }
+  ]
+ }
+}

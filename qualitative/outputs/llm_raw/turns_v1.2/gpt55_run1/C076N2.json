@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:38:19.578319+00:00",
+ "usage": {
+  "input_tokens": 2204,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 262,
+  "output_tokens_details": {
+   "reasoning_tokens": 193
+  },
+  "total_tokens": 2466
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "No one pays me extra for my work so that I feel valued and motivated."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "I just don't agree."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "I understand where you're coming from"
+   }
+  ]
+ }
+}

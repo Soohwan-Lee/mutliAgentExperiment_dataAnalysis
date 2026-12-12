@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:25:17.958773+00:00",
+ "usage": {
+  "input_tokens": 2267,
+  "input_tokens_details": {
+   "cache_write_tokens": 315,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 315
+   }
+  },
+  "output_tokens": 148,
+  "output_tokens_details": {
+   "reasoning_tokens": 60
+  },
+  "total_tokens": 2415
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I don't think elevators require everyone to stand in silence, that also can feel awkward"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "I don't think elevators require everyone to stand in silence, that also can feel awkward"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "it may not be the best time to speak and that they will call back"
+   }
+  ]
+ }
+}

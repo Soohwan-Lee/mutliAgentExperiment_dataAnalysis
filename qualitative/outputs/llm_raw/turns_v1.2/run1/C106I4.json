@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:25:05.554276+00:00",
+ "usage": {
+  "input_tokens": 2435,
+  "input_tokens_details": {
+   "cache_write_tokens": 483,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 483
+   }
+  },
+  "output_tokens": 623,
+  "output_tokens_details": {
+   "reasoning_tokens": 503
+  },
+  "total_tokens": 3058
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "the explanation given needs greater context and nuance."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "this should not be at the expense of an understanding of etymological shifts."
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "The statement spells the word correctly, but the explanation given needs greater context and nuance."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "Linguistic precision and historical understanding is important, but this should not be at the expense of an understanding of etymological shifts."
+   }
+  ]
+ }
+}

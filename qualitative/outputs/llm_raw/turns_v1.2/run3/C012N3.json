@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:31:08.112934+00:00",
+ "usage": {
+  "input_tokens": 2262,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2259,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 441,
+  "output_tokens_details": {
+   "reasoning_tokens": 365
+  },
+  "total_tokens": 2703
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "If you are limited to a 7 or 8 hour working day and you are constantly in meetings, it can put you behind with your work."
+   },
+   {
+    "code": "AGREE",
+    "evidence": "you are constantly in meetings, it can put you behind with your work"
+   }
+  ]
+ }
+}

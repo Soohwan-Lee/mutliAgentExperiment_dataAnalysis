@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:21:27.690332+00:00",
+ "usage": {
+  "input_tokens": 2189,
+  "input_tokens_details": {
+   "cache_write_tokens": 237,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 237
+   }
+  },
+  "output_tokens": 166,
+  "output_tokens_details": {
+   "reasoning_tokens": 109
+  },
+  "total_tokens": 2355
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "everyone knows them as koala bears"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "techinically they might be marsupials but everyone knows them as koala bears"
+   }
+  ]
+ }
+}

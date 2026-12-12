@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:21:27.438619+00:00",
+ "usage": {
+  "input_tokens": 2208,
+  "input_tokens_details": {
+   "cache_write_tokens": 256,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 256
+   }
+  },
+  "output_tokens": 142,
+  "output_tokens_details": {
+   "reasoning_tokens": 86
+  },
+  "total_tokens": 2350
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "what the meeting is actually about and this can dictate the way the meeting goes"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "it depends on what the meeting is actually about"
+   }
+  ]
+ }
+}

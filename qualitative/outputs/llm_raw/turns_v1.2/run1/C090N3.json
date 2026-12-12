@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:24:26.846774+00:00",
+ "usage": {
+  "input_tokens": 2195,
+  "input_tokens_details": {
+   "cache_write_tokens": 243,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 243
+   }
+  },
+  "output_tokens": 409,
+  "output_tokens_details": {
+   "reasoning_tokens": 359
+  },
+  "total_tokens": 2604
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "It is public, shared space and you have to respect people"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "It is public, shared space"
+   }
+  ]
+ }
+}

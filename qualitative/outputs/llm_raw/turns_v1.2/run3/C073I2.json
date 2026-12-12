@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:33:15.690536+00:00",
+ "usage": {
+  "input_tokens": 2317,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2314,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 89,
+  "output_tokens_details": {
+   "reasoning_tokens": 33
+  },
+  "total_tokens": 2406
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "So, Cleopatra\u2019s lifetime was indeed closer in time to the Moon landing."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "but the math actually supports the original statement."
+   }
+  ]
+ }
+}

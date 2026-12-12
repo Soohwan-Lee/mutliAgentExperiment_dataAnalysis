@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:25:40.323284+00:00",
+ "usage": {
+  "input_tokens": 2251,
+  "input_tokens_details": {
+   "cache_write_tokens": 299,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 299
+   }
+  },
+  "output_tokens": 53,
+  "output_tokens_details": {
+   "reasoning_tokens": 18
+  },
+  "total_tokens": 2304
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASK",
+    "evidence": "exactly how closely related are koalas and ursidae?"
+   }
+  ]
+ }
+}

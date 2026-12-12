@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:23:21.874522+00:00",
+ "usage": {
+  "input_tokens": 2058,
+  "input_tokens_details": {
+   "cache_write_tokens": 106,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 106
+   }
+  },
+  "output_tokens": 138,
+  "output_tokens_details": {
+   "reasoning_tokens": 74
+  },
+  "total_tokens": 2196
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "UNSURE",
+    "evidence": "I'm honestly not sure"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "I could see why this nickname would make sense."
+   },
+   {
+    "code": "ASK",
+    "evidence": "Though wasn't everyone in France short back then?"
+   }
+  ]
+ }
+}

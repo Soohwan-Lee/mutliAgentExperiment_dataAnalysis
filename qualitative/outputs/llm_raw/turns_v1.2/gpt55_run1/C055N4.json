@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:37:31.395816+00:00",
+ "usage": {
+  "input_tokens": 2393,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 533,
+  "output_tokens_details": {
+   "reasoning_tokens": 416
+  },
+  "total_tokens": 2926
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Any of those conversations should be had in private not in an elevator."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "We aren't talking about an emergency call here"
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "We aren't talking about an emergency call here"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "If it were a genuine emergency fine pick up the phone"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "If it were a genuine emergency fine pick up the phone but otherwise respect others."
+   }
+  ]
+ }
+}

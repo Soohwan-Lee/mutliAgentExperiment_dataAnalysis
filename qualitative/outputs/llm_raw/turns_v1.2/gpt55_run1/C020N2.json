@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:36:10.028823+00:00",
+ "usage": {
+  "input_tokens": 2219,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 602,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 2821
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "it is better to be honest and direct"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "it is how you present your honest, direct feedback that matters"
+   },
+   {
+    "code": "ASK",
+    "evidence": "Is there any occasion where you feel this approach might not work?"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "we are all agreed"
+   }
+  ]
+ }
+}

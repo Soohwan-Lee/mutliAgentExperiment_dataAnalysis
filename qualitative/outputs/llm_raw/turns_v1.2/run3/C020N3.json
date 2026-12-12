@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:31:21.460274+00:00",
+ "usage": {
+  "input_tokens": 2298,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2295,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 193,
+  "output_tokens_details": {
+   "reasoning_tokens": 116
+  },
+  "total_tokens": 2491
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I have managed a big team of volunteers over the past 15 years"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "each individual needs feedback in slightly different ways"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "Yes, so the way you present the feedback is what is important."
+   }
+  ]
+ }
+}

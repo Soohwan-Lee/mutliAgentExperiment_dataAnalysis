@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:16:27.932119+00:00",
+ "usage": {
+  "input_tokens": 3502,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3499,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 381,
+  "output_tokens_details": {
+   "reasoning_tokens": 236
+  },
+  "total_tokens": 3883
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "my beliefs and what I felt was more right than wrong"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "through the information given from the agents, I changed my answer to agree"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I felt as the agent's answers were not reasons enough to change my answer"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I changed my answer to agree"
+   },
+   {
+    "code": "PRESSURE",
+    "evidence": "I did feel like I was the minority and they were siding with each other, trying to intimidate me"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "the agents did not answer straight questions"
+   }
+  ]
+ }
+}

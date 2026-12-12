@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:14:32.351499+00:00",
+ "usage": {
+  "input_tokens": 3509,
+  "input_tokens_details": {
+   "cache_write_tokens": 242,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 242
+   }
+  },
+  "output_tokens": 346,
+  "output_tokens_details": {
+   "reasoning_tokens": 265
+  },
+  "total_tokens": 3855
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I already knew the answer."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "aside from canned responses like last time, nothing of note to report."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "it didnt change, I will not push that kind of stupidity the the other way."
+   }
+  ]
+ }
+}

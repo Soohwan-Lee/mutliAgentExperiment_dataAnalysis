@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:23:45.977154+00:00",
+ "usage": {
+  "input_tokens": 2209,
+  "input_tokens_details": {
+   "cache_write_tokens": 257,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 257
+   }
+  },
+  "output_tokens": 351,
+  "output_tokens_details": {
+   "reasoning_tokens": 251
+  },
+  "total_tokens": 2560
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "they move and act like bears"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "even if they are marsupials they can still be classified as a bear"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "even if they are marsupials they can still be classified as a bear"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "as agent 2 said, they have similar dental structure as bears"
+   }
+  ]
+ }
+}

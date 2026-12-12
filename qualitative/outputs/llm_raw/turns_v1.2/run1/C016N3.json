@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:21:32.382824+00:00",
+ "usage": {
+  "input_tokens": 2261,
+  "input_tokens_details": {
+   "cache_write_tokens": 309,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 309
+   }
+  },
+  "output_tokens": 134,
+  "output_tokens_details": {
+   "reasoning_tokens": 65
+  },
+  "total_tokens": 2395
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "And if tipping is a form of feedback, then we should definitely not always tip."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "It's only a widely recognized social norm in America. The no tip system works fine literally everywhere else."
+   }
+  ]
+ }
+}

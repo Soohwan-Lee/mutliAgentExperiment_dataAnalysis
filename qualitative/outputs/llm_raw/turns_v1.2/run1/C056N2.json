@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:23:06.136284+00:00",
+ "usage": {
+  "input_tokens": 2169,
+  "input_tokens_details": {
+   "cache_write_tokens": 217,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 217
+   }
+  },
+  "output_tokens": 331,
+  "output_tokens_details": {
+   "reasoning_tokens": 275
+  },
+  "total_tokens": 2500
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "By being honest and direct, everyone knows where they stand"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "you can be honest and direct as well as being polite and considerate"
+   }
+  ]
+ }
+}

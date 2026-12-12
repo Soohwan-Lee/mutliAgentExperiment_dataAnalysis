@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:21:05.746431+00:00",
+ "usage": {
+  "input_tokens": 2207,
+  "input_tokens_details": {
+   "cache_write_tokens": 255,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 255
+   }
+  },
+  "output_tokens": 101,
+  "output_tokens_details": {
+   "reasoning_tokens": 50
+  },
+  "total_tokens": 2308
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "there should be no obligation."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "A tip should only be given when the service and food is good"
+   }
+  ]
+ }
+}

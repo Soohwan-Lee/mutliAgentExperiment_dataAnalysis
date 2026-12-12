@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:21:35.965151+00:00",
+ "usage": {
+  "input_tokens": 2255,
+  "input_tokens_details": {
+   "cache_write_tokens": 303,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 303
+   }
+  },
+  "output_tokens": 120,
+  "output_tokens_details": {
+   "reasoning_tokens": 49
+  },
+  "total_tokens": 2375
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "a phone call with another person would be no different than speaking with someone else in the lift."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "not everyone who enters the lift is quiet. Quite often talking can go on in an elevator between colleagues"
+   }
+  ]
+ }
+}

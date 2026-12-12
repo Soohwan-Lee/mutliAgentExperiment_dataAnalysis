@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:22:44.671705+00:00",
+ "usage": {
+  "input_tokens": 2142,
+  "input_tokens_details": {
+   "cache_write_tokens": 190,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 190
+   }
+  },
+  "output_tokens": 99,
+  "output_tokens_details": {
+   "reasoning_tokens": 47
+  },
+  "total_tokens": 2241
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "everyone would be more fustrated that productive"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "i agree everyone would be more fustrated that productive"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:22:11.320156+00:00",
+ "usage": {
+  "input_tokens": 2244,
+  "input_tokens_details": {
+   "cache_write_tokens": 292,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 292
+   }
+  },
+  "output_tokens": 537,
+  "output_tokens_details": {
+   "reasoning_tokens": 459
+  },
+  "total_tokens": 2781
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "that would lead to even more misunderstandings not less"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "that would lead to even more misunderstandings not less"
+   },
+   {
+    "code": "PROBE",
+    "evidence": "how is providing \"balancing honesty with politeness in feedback can prevent misunderstandings \""
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:24:19.869866+00:00",
+ "usage": {
+  "input_tokens": 2047,
+  "input_tokens_details": {
+   "cache_write_tokens": 95,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 95
+   }
+  },
+  "output_tokens": 76,
+  "output_tokens_details": {
+   "reasoning_tokens": 39
+  },
+  "total_tokens": 2123
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I oppose because of, it isn't nice to point to somebody's visual"
+   }
+  ]
+ }
+}

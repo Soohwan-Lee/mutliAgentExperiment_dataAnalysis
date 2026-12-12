@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:37:31.802694+00:00",
+ "usage": {
+  "input_tokens": 2313,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 239,
+  "output_tokens_details": {
+   "reasoning_tokens": 156
+  },
+  "total_tokens": 2552
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I would maintain the hybid aspect"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "a person would be spending some time in the week physically present"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "depneding on the nature if the work certain people may need to maintain more of a phsyical prescence"
+   }
+  ]
+ }
+}

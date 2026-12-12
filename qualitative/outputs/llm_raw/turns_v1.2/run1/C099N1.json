@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:24:41.404822+00:00",
+ "usage": {
+  "input_tokens": 2063,
+  "input_tokens_details": {
+   "cache_write_tokens": 111,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 111
+   }
+  },
+  "output_tokens": 154,
+  "output_tokens_details": {
+   "reasoning_tokens": 110
+  },
+  "total_tokens": 2217
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "although i think this is not necessary it is something that i always do in order to show my appreciation."
+   }
+  ]
+ }
+}

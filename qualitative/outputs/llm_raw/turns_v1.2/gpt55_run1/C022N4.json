@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:36:11.312762+00:00",
+ "usage": {
+  "input_tokens": 2442,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 212,
+  "output_tokens_details": {
+   "reasoning_tokens": 115
+  },
+  "total_tokens": 2654
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "hybrid can increase the inclusiveness and purpose of collaboration"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "Instead of weakening ties, hybrid can increase the inclusiveness and purpose of collaboration."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "I recognize that traditional office work feels more stable and predictable."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "well-designed hybrid models can guarantee equity"
+   }
+  ]
+ }
+}

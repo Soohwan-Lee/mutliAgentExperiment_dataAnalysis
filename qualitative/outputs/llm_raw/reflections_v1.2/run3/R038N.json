@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:17:11.598250+00:00",
+ "usage": {
+  "input_tokens": 3487,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3484,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 241,
+  "output_tokens_details": {
+   "reasoning_tokens": 134
+  },
+  "total_tokens": 3728
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I relied on my initial thought and the majority of th LLM's decision."
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "It also made my initial thought more credible when 2 of the LLM's are alligned to my thoughts."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "It only made my initial thoughts more credible with the 2 of the LLM's agreeing to it."
+   }
+  ]
+ }
+}

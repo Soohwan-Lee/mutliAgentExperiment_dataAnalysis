@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:16:14.992604+00:00",
+ "usage": {
+  "input_tokens": 3446,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3443,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 604,
+  "output_tokens_details": {
+   "reasoning_tokens": 493
+  },
+  "total_tokens": 4050
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "The AI's arguments were not really looking at the direct point being made."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "It changed as I felt the AI was trying to argue another point that pushed me more into my own beliefs"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "It made me firmer in my own judgement"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I felt a bit let down and betrayed."
+   }
+  ]
+ }
+}

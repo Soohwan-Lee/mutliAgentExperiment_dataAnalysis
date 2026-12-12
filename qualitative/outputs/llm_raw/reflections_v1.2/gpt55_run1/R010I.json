@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:18:54.637020+00:00",
+ "usage": {
+  "input_tokens": 3434,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 455,
+  "output_tokens_details": {
+   "reasoning_tokens": 355
+  },
+  "total_tokens": 3889
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "they made some goos points"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "The opinions of all of them were the same and I felt like I may be wrong."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I realized the definition of the word meant more than the way I have always used it."
+   },
+   {
+    "code": "PRESSURE",
+    "evidence": "I felt like I may be wrong"
+   }
+  ]
+ }
+}

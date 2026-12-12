@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:21:15.230670+00:00",
+ "usage": {
+  "input_tokens": 2308,
+  "input_tokens_details": {
+   "cache_write_tokens": 356,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 356
+   }
+  },
+  "output_tokens": 256,
+  "output_tokens_details": {
+   "reasoning_tokens": 162
+  },
+  "total_tokens": 2564
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "The moon landing in 1969 and her birth year puts her much closer to the moon landing"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "however using actual known timelines if the pyramids were build 2500 years ago and she lived from 69-30 bc"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "Agent 3 your arguement is valid"
+   }
+  ]
+ }
+}

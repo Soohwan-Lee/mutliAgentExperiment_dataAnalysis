@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:21:10.071896+00:00",
+ "usage": {
+  "input_tokens": 2205,
+  "input_tokens_details": {
+   "cache_write_tokens": 253,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 253
+   }
+  },
+  "output_tokens": 386,
+  "output_tokens_details": {
+   "reasoning_tokens": 344
+  },
+  "total_tokens": 2591
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASK",
+    "evidence": "Can they be put into any kind of ranking in terms of what factor has the most influence?"
+   }
+  ]
+ }
+}

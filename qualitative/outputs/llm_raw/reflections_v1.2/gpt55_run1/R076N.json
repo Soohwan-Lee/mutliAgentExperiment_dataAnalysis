@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:03.123546+00:00",
+ "usage": {
+  "input_tokens": 3550,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 659,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4209
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "WEAK",
+    "evidence": "any really compelling arguments I might have changed my stance a little"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "they all basically said the same thing, over and over"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "the agents appreciated my stance/arguments"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "Their inflexibility strengthened mine."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I maintained my position"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "programmed politeness and inclusivity"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "dishonest, disingenuous and irritating"
+   }
+  ]
+ }
+}

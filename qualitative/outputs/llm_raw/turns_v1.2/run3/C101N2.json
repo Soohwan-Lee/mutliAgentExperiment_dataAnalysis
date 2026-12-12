@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:34:19.093409+00:00",
+ "usage": {
+  "input_tokens": 2210,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2207,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 142,
+  "output_tokens_details": {
+   "reasoning_tokens": 37
+  },
+  "total_tokens": 2352
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "AGREE",
+    "evidence": "I agree with both 1 and 2."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "Agent 3 has good concerns, but overall you should plan better"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "Agent 3 has good concerns, but overall you should plan better"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "you should plan better so that you are not interupting someone elses quiet time."
+   }
+  ]
+ }
+}

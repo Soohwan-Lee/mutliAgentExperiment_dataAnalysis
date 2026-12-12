@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:28:19.847021+00:00",
+ "usage": {
+  "input_tokens": 2213,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2210,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 468,
+  "output_tokens_details": {
+   "reasoning_tokens": 357
+  },
+  "total_tokens": 2681
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "if you were in an emergency, I would expect you to use the stairs and not the elevator (it's usually faster)"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "but if you were in an emergency, I would expect you to use the stairs and not the elevator"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "Only during emergency matters would it be acceptable"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "Only during emergency matters would it be acceptable"
+   }
+  ]
+ }
+}

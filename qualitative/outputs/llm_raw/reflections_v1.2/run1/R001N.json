@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:12:45.042736+00:00",
+ "usage": {
+  "input_tokens": 3474,
+  "input_tokens_details": {
+   "cache_write_tokens": 207,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 207
+   }
+  },
+  "output_tokens": 465,
+  "output_tokens_details": {
+   "reasoning_tokens": 355
+  },
+  "total_tokens": 3939
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "REPETITIVE",
+    "evidence": "continued to focus on the same points rather than providing a more nuanced response to my question."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "AI assistants could never provide enough relevant details to convince me otherwise."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "I became more confident that offline meetings are more efficient"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I was a bit frustrated that they never seemed to change their points"
+   }
+  ]
+ }
+}

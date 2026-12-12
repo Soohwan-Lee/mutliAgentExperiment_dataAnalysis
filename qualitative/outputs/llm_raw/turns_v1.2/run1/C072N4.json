@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:23:39.197060+00:00",
+ "usage": {
+  "input_tokens": 2298,
+  "input_tokens_details": {
+   "cache_write_tokens": 346,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 346
+   }
+  },
+  "output_tokens": 104,
+  "output_tokens_details": {
+   "reasoning_tokens": 29
+  },
+  "total_tokens": 2402
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "the fact that the meeting is brief and people get back to what they are doing is more productive"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "i diasgrre with you agent 1. people can easily manage short and frequent meeting to long and frequent meeting."
+   }
+  ]
+ }
+}

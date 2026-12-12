@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:16:31.992755+00:00",
+ "usage": {
+  "input_tokens": 3544,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3541,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 580,
+  "output_tokens_details": {
+   "reasoning_tokens": 415
+  },
+  "total_tokens": 4124
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "It was the conflicting arguments, which were often correct and made a lot of sense."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I liked the conflicting view, as it made me question my own views."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I think I changed my view when I was given extra information."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "It was thought provoking and made me question what I thought was fact."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "It was interesting to see three different Ai\u2019s and their different stances."
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "The other 2 Ai\u2019s were simply people pleasers and corroborated what I already thought I knew."
+   }
+  ]
+ }
+}

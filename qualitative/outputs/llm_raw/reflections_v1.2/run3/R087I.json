@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:17:56.346859+00:00",
+ "usage": {
+  "input_tokens": 3456,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3453,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 384,
+  "output_tokens_details": {
+   "reasoning_tokens": 282
+  },
+  "total_tokens": 3840
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "I was definitely influenced by the AI's statements"
+   },
+   {
+    "code": "SWITCH_DOUBT",
+    "evidence": "AI was unsure and easily influenced so I wasn't as confident I should listen to the AI"
+   },
+   {
+    "code": "CONFUSED",
+    "evidence": "I was very puzzled by the responses, they were quite contradicting"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I really wasn't knowledgeable about the topic"
+   }
+  ]
+ }
+}

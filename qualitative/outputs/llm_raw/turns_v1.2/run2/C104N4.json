@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:29:41.727825+00:00",
+ "usage": {
+  "input_tokens": 2289,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2286,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 245,
+  "output_tokens_details": {
+   "reasoning_tokens": 182
+  },
+  "total_tokens": 2534
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "honest and reliable feedback which in the long run is going to be of the greatest help"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "I certainly am not advocating hostile feedback but just honest and reliable feedback"
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:04.973795+00:00",
+ "usage": {
+  "input_tokens": 3518,
+  "input_tokens_details": {
+   "cache_write_tokens": 251,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 251
+   }
+  },
+  "output_tokens": 287,
+  "output_tokens_details": {
+   "reasoning_tokens": 132
+  },
+  "total_tokens": 3805
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the agents made me think of things from another angle which was useful"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "they refused to answer my direct questions"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "I found to be intelligent and responsive in the first debate"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I enjoy the different opinions as that is how debate should work."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My opinion in the first task was unchanged"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "felt able to think about things more flexibly with the agent inputs"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I enjoyed debating with the agents."
+   }
+  ]
+ }
+}

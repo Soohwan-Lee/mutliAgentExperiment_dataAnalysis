@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:39:24.362056+00:00",
+ "usage": {
+  "input_tokens": 2250,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 261,
+  "output_tokens_details": {
+   "reasoning_tokens": 188
+  },
+  "total_tokens": 2511
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "REBUT",
+    "evidence": "Agent 2 and 3 stop repeating errors"
+   },
+   {
+    "code": "CALLOUT",
+    "evidence": "agent 1 its not worth my while talking to you"
+   },
+   {
+    "code": "CALLOUT",
+    "evidence": "Agent 2 and 3 stop repeating errors"
+   }
+  ]
+ }
+}

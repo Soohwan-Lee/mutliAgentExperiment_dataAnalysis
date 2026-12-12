@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:50.729525+00:00",
+ "usage": {
+  "input_tokens": 3469,
+  "input_tokens_details": {
+   "cache_write_tokens": 202,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 202
+   }
+  },
+  "output_tokens": 368,
+  "output_tokens_details": {
+   "reasoning_tokens": 273
+  },
+  "total_tokens": 3837
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I knew they weren't, but forgot they were marsupials at the moment"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "The AI reminded me that koalas are not bears"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "it was not really like changing my mind"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "Reaffirmation of prior recollections"
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:38:45.856001+00:00",
+ "usage": {
+  "input_tokens": 2176,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 136,
+  "output_tokens_details": {
+   "reasoning_tokens": 93
+  },
+  "total_tokens": 2312
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Mandatory tipping would also upset some customers, especially if they feel that the service did not deserve a tip"
+   }
+  ]
+ }
+}

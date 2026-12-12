@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:16:29.050696+00:00",
+ "usage": {
+  "input_tokens": 3476,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3473,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 384,
+  "output_tokens_details": {
+   "reasoning_tokens": 219
+  },
+  "total_tokens": 3860
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "People over money was my deciding factor."
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "It definitely felt prejudiced toward profits and old time norms than being in the present."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "It remained the same because it felt like the computer was deciding what is best for humans."
+   },
+   {
+    "code": "GAP",
+    "evidence": "I did not want to be rude, it would have been the same answer just stated differently."
+   },
+   {
+    "code": "PRESSURE",
+    "evidence": "It put me on guard"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "it started to feel like an AI takeover ( a little scary)."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "No it was very interesting."
+   }
+  ]
+ }
+}

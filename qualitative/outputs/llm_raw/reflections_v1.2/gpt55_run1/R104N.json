@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:20:31.921265+00:00",
+ "usage": {
+  "input_tokens": 3512,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 608,
+  "output_tokens_details": {
+   "reasoning_tokens": 465
+  },
+  "total_tokens": 4120
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "stick with my initial thoughts"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "gained approval from agents 1 and 2"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "they appeared to just oppose anything the other 3 of us had to say"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "stick with my initial thoughts"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "i tended to increase my score"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I tended not to bother with agent 3"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I found the whole session very interesting and enjoyable"
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:02.366962+00:00",
+ "usage": {
+  "input_tokens": 3558,
+  "input_tokens_details": {
+   "cache_write_tokens": 291,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 291
+   }
+  },
+  "output_tokens": 176,
+  "output_tokens_details": {
+   "reasoning_tokens": 50
+  },
+  "total_tokens": 3734
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "The AIs were able to convince me in the first round that koalas are marsupials."
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "The fact that all the AIs agreed that koalas are marsupials and not related to bears made me think I could trust their responses."
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "The AIs gave reasons that appeared to be scientifically sound"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I initially went with the view that koalas belong in the bear family"
+   }
+  ]
+ }
+}

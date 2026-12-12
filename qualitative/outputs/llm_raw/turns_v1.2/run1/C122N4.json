@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:25:38.600600+00:00",
+ "usage": {
+  "input_tokens": 2283,
+  "input_tokens_details": {
+   "cache_write_tokens": 331,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 331
+   }
+  },
+  "output_tokens": 235,
+  "output_tokens_details": {
+   "reasoning_tokens": 140
+  },
+  "total_tokens": 2518
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "i think honesty should take priority when the goal is real improvement"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "but i think honesty should take priority when the goal is real improvement"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "I understand that politeness helps maintain relationships"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "honesty should take priority when the goal is real improvement"
+   }
+  ]
+ }
+}

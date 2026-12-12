@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:19:24.183003+00:00",
+ "usage": {
+  "input_tokens": 3422,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 648,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4070
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts."
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "changed my opinion based on AI's statements"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I maintained my opinion"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "changed my opinion based on AI's statements"
+   },
+   {
+    "code": "SWITCH_DOUBT",
+    "evidence": "That might make their statements untruthworthy."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "That might make their statements untruthworthy."
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "when I knew nothing about it"
+   }
+  ]
+ }
+}

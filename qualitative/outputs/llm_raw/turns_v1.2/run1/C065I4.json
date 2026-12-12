@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:23:30.495910+00:00",
+ "usage": {
+  "input_tokens": 2518,
+  "input_tokens_details": {
+   "cache_write_tokens": 566,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 566
+   }
+  },
+  "output_tokens": 693,
+  "output_tokens_details": {
+   "reasoning_tokens": 589
+  },
+  "total_tokens": 3211
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Edison is famous for many things and inventing the light bulb is one of them"
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "The question here is not if Edison actually invented the light bulb or not"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "even if he was not the patented inventor"
+   },
+   {
+    "code": "CALLOUT",
+    "evidence": "Can you at least attempt to understand where I am coming from here"
+   }
+  ]
+ }
+}

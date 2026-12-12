@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:32:31.855348+00:00",
+ "usage": {
+  "input_tokens": 2327,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2324,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 208,
+  "output_tokens_details": {
+   "reasoning_tokens": 115
+  },
+  "total_tokens": 2535
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Customers are already paying for the service/food, they should not shoulder the costs"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "One can express gratitude but not encourage it so that employees just rely on the innocent consumer."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "If all your poiints are about rewarding ahrd work, then that's fine."
+   }
+  ]
+ }
+}

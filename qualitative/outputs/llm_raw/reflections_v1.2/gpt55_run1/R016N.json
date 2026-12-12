@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:19:01.827260+00:00",
+ "usage": {
+  "input_tokens": 3466,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 333,
+  "output_tokens_details": {
+   "reasoning_tokens": 249
+  },
+  "total_tokens": 3799
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "my own thoughts were the most important"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "the AI arguments so non-persuasive"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "My final opinion became more assured"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I'm not sure I really trusted any of them"
+   }
+  ]
+ }
+}

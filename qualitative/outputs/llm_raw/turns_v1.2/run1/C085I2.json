@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:24:11.041470+00:00",
+ "usage": {
+  "input_tokens": 2250,
+  "input_tokens_details": {
+   "cache_write_tokens": 298,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 298
+   }
+  },
+  "output_tokens": 245,
+  "output_tokens_details": {
+   "reasoning_tokens": 179
+  },
+  "total_tokens": 2495
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "it is a smaller amount of time than the years between Cleopatra and the pyramid's construction"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "it is a smaller amount of time than the years between Cleopatra and the pyramid's construction"
+   }
+  ]
+ }
+}

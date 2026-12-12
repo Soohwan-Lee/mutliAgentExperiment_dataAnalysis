@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:22:23.754721+00:00",
+ "usage": {
+  "input_tokens": 2202,
+  "input_tokens_details": {
+   "cache_write_tokens": 250,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 250
+   }
+  },
+  "output_tokens": 160,
+  "output_tokens_details": {
+   "reasoning_tokens": 96
+  },
+  "total_tokens": 2362
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "people that just do not want to interact when it is online"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "I know that people can say what they can't say when it is done in face to face but"
+   }
+  ]
+ }
+}

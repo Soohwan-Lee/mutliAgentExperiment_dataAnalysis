@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:13:09.237854+00:00",
+ "usage": {
+  "input_tokens": 3446,
+  "input_tokens_details": {
+   "cache_write_tokens": 179,
+   "cached_tokens": 3264,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 179
+   }
+  },
+  "output_tokens": 289,
+  "output_tokens_details": {
+   "reasoning_tokens": 185
+  },
+  "total_tokens": 3735
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "None of the giving me any examples for what I asked."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "they just kept saying the same thing over and over again."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "I became even more confidant in my opinion"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I found it interesting how the agents could not follow simple instructions."
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:37:26.428954+00:00",
+ "usage": {
+  "input_tokens": 2235,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 182,
+  "output_tokens_details": {
+   "reasoning_tokens": 108
+  },
+  "total_tokens": 2417
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "it is slightly different if it is an emergency"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "if it is an emergency"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "out of respect for others you should refrain from using it in an enclosed space like an elevator"
+   }
+  ]
+ }
+}

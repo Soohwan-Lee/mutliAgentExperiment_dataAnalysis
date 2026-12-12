@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.2",
+ "timestamp_utc": "2026-12-12T13:25:42.410198+00:00",
+ "usage": {
+  "input_tokens": 2059,
+  "input_tokens_details": {
+   "cache_write_tokens": 107,
+   "cached_tokens": 1949,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 107
+   }
+  },
+  "output_tokens": 38,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 2097
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I believe honest and direct feedback is the way to go when advising someone of their shortcomings"
+   }
+  ]
+ }
+}
