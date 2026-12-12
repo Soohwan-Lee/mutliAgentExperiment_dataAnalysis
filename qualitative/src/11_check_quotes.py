@@ -28,6 +28,9 @@ def main() -> int:
     r = pd.read_csv(HERE / "data" / "reflections.csv").fillna("")
     texts = dict(zip(t.unit_id, t.text))
     texts.update(dict(zip(r.unit_id, r[["q_basis", "q_change", "q_publicprivate", "q_pattern", "q_other"]].agg(" ".join, axis=1))))
+    val = pd.read_csv(HERE / "data/sessions.csv").query("split == 'val'")
+    blocked = set(pd.concat([t, r]).merge(val[["participant_no", "task_type"]],
+                                         on=["participant_no", "task_type"]).unit_id)
     bad = 0
     n = 0
     for f in sorted(sec.glob("*.tex")):
@@ -35,6 +38,8 @@ def main() -> int:
         for m in re.finditer(r"\\pq\{((?:[^{}]|\{[^{}]*\})*)\}\{([A-Z0-9]+)\}", src):
             n += 1
             q, uid = m.group(1), m.group(2)
+            if uid in blocked:
+                print(f"VALIDATION QUOTE in {f.name}"); bad += 1; continue
             if uid not in texts:
                 print(f"MISSING UNIT {uid} in {f.name}"); bad += 1; continue
             if "[Redacted" in q or norm(q) not in norm(texts[uid]):

@@ -34,12 +34,15 @@ def read_human(path: Path, codes: list[str]) -> pd.DataFrame:
     """Read human codes from the coding app's CSV export or from the Excel workbook."""
     d = pd.read_csv(path) if path.suffix == ".csv" else pd.read_excel(path, sheet_name="coding")
     d = d.set_index("unit_id")[codes]
-    return d.fillna(0).astype(int).clip(0, 1)
+    d = d.fillna(0)
+    if not d.index.is_unique or not d.isin([0, 1]).all().all():
+        raise ValueError("Expected unique units and binary labels")
+    return d.astype(int)
 
 
 def kappa(a: np.ndarray, b: np.ndarray) -> float:
     if len(set(a)) == 1 and len(set(b)) == 1:
-        return 1.0 if a[0] == b[0] else 0.0
+        return np.nan if a[0] == b[0] else 0.0
     return float(cohen_kappa_score(a, b))
 
 
@@ -50,10 +53,22 @@ def ac1(a: np.ndarray, b: np.ndarray) -> float:
     return 1.0 if pe == 1 else (po - pe) / (1 - pe)
 
 
-def boot_ci(a: np.ndarray, b: np.ndarray, n: int = 2000) -> tuple[float, float]:
-    idx = np.arange(len(a))
-    ks = [kappa(a[s], b[s]) for s in (RNG.choice(idx, len(idx)) for _ in range(n))]
-    return float(np.percentile(ks, 2.5)), float(np.percentile(ks, 97.5))
+def boot_ci(a, b, participants, n=2000):
+    """Resample whole participants. Identical constant margins give undefined kappa."""
+    _, groups = np.unique(participants, return_inverse=True)
+    size = groups.max() + 1
+    weights = RNG.multinomial(size, np.ones(size) / size, size=n)
+    def totals(x):
+        return weights @ np.bincount(groups, weights=x)
+    total = totals(np.ones_like(a))
+    ha, mb = totals(a), totals(b)
+    expected = ha * (total - mb) + mb * (total - ha)
+    valid = expected > 0
+    ks = 1 - (totals(a != b) * total)[valid] / expected[valid]
+    if not len(ks):
+        return np.nan, np.nan, 0
+    lo, hi = np.percentile(ks, [2.5, 97.5])
+    return lo, hi, len(ks)
 
 
 def main() -> None:
@@ -71,6 +86,13 @@ def main() -> None:
     human = read_human(hpath, codes)
     if human.to_numpy().sum() == 0:
         raise SystemExit(f"{hpath} has no codes entered yet. Fill it in first.")
+    units = pd.read_csv(HERE / "data" / f"{args.codebook}.csv")
+    split = pd.read_csv(HERE / "data/sessions.csv")
+    expected = units.merge(split.query("split == 'val'")[["participant_no", "task_type"]],
+                           on=["participant_no", "task_type"], validate="m:1").set_index("unit_id")
+    if set(human.index) != set(expected.index):
+        raise ValueError("Expected exactly the blind validation units")
+    participants = expected.loc[human.index, "participant_no"].to_numpy()
     llm = pd.read_csv(HERE / "outputs" / f"labels_{args.codebook}.csv", index_col=0)[codes].reindex(human.index)
     assert llm.notna().all().all(), "some validation units have no LLM labels"
 
@@ -89,11 +111,11 @@ def main() -> None:
     rows = []
     for c in codes:
         h, m = human[c].to_numpy(), llm[c].to_numpy().astype(int)
-        lo, hi = boot_ci(h, m)
+        lo, hi, valid = boot_ci(h, m, participants)
         k = kappa(h, m)
         row = dict(
             code=c, n=len(h), human_pos=int(h.sum()), llm_pos=int(m.sum()),
-            pct_agree=float((h == m).mean()), kappa=k, kappa_lo=lo, kappa_hi=hi,
+            pct_agree=float((h == m).mean()), kappa=k, kappa_lo=lo, kappa_hi=hi, bootstrap_defined=valid,
             pabak=2 * float((h == m).mean()) - 1, ac1=ac1(h, m),
             sparse=bool(min(h.sum(), m.sum()) < 10), adopted=bool(k >= 0.60),
         )

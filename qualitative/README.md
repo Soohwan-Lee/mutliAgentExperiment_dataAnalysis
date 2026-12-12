@@ -8,6 +8,7 @@ Codebook-based analysis of the 1,015 participant chat turns and 254 reflections,
 uv sync                                        # Python >= 3.11
 uv run python src/09_analysis.py               # descriptive tables and tests   -> outputs/analysis/
 uv run python src/13_process_analysis.py       # turn-level, switch, semantic   -> outputs/analysis/process_*
+uv run python src/14_contrasts.py              # exploratory timing, accounts and factual endpoints
 uv run python src/10_export_tex.py [--paper ../../<manuscript repo>]   # numbers and tables -> outputs/tex/
 ```
 
@@ -32,6 +33,7 @@ All LLM outputs and embeddings are cached, so these steps need no API key. Scrip
 | 11 | `11_check_quotes.py` | Checks that every quotation in the manuscript occurs verbatim under its unit label | console |
 | 12 | `12_check_codebook.py` | Checks that every codebook example occurs verbatim in the dev split | console |
 | 13 | `13_process_analysis.py` | GEE of the opinion updates before and after each move; Diffusion vs. Minority cycle updates; semantic measures vs. appraisals; GEE robustness of the Toward/Away contrasts with participant clusters | `outputs/analysis/process_*`, `outputs/figure_data/process.json` |
+| 14 | `14_contrasts.py` | Paired update contrasts, threshold sensitivity, final polarity and ASK by correctness interaction | `outputs/analysis/contrasts.json` |
 
 ## Trajectories
 
@@ -62,7 +64,7 @@ The CHI '26 grouping is reproduced exactly. The groups are renamed by their mean
 
 The procedure is in [`validation/INSTRUCTIONS.md`](validation/INSTRUCTIONS.md), and the decision rules were fixed in advance.
 
-- **Blind coding.** The first author codes the 64-session validation split blind in the offline coding app. A second coder codes the 64 reflections.
+- **Blind coding.** The first author codes the 64-session validation split blind in the offline coding app. This study uses one human coder.
 - **Adoption rule.** A code is adopted when human–LLM κ ≥ .60. Sparse codes (fewer than 10 positives in the validation split) are reported with AC1 and PABAK.
 - **Intra-coder agreement.** A 20% re-code after ≥ 14 days gives intra-coder agreement.
 - **Sparse-code audit.** After the blind pass, every LLM-positive unit for a code with fewer than 30 corpus positives is audited.
