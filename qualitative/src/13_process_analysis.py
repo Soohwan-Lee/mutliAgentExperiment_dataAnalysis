@@ -29,6 +29,7 @@ import pandas as pd
 import statsmodels.api as sm
 import statsmodels.formula.api as smf
 from scipy.stats import fisher_exact, mannwhitneyu
+from statsmodels.stats.multitest import multipletests
 
 warnings.filterwarnings("ignore")
 HERE = Path(__file__).resolve().parents[1]
@@ -81,14 +82,29 @@ def main() -> None:
                          mean_before_with=dd.loc[dd[mv] == 1, "Dprev"].mean(), mean_before_without=dd.loc[dd[mv] == 0, "Dprev"].mean(),
                          b_before=before[0], lo_before=before[1], hi_before=before[2], p_before=before[3]))
     tl = pd.DataFrame(rows)
+    tl["p_after_bh11"] = multipletests(tl["p_after"], method="fdr_bh")[1]
+    tl["p_before_bh11"] = multipletests(tl["p_before"], method="fdr_bh")[1]
+    p22 = multipletests(list(tl["p_after"]) + list(tl["p_before"]), method="fdr_bh")[1]
+    tl["p_after_bh22"] = p22[:len(tl)]
+    tl["p_before_bh22"] = p22[len(tl):]
     tl.to_csv(A / "process_turn_level.csv", index=False)
     for _, r in tl.iterrows():
         for w in ("after", "before"):
             NUM[f"tl:{r.move}:{w}:b"] = f1(r[f"b_{w}"]); NUM[f"tl:{r.move}:{w}:p"] = fp(r[f"p_{w}"])
+            NUM[f"tl:{r.move}:{w}:pbh11"] = fp(r[f"p_{w}_bh11"]); NUM[f"tl:{r.move}:{w}:pbh"] = fp(r[f"p_{w}_bh22"])
             NUM[f"tl:{r.move}:{w}:lo"] = f1(r[f"lo_{w}"]); NUM[f"tl:{r.move}:{w}:hi"] = f1(r[f"hi_{w}"])
             NUM[f"tl:{r.move}:{w}:with"] = f1(r[f"mean_{w}_with"]); NUM[f"tl:{r.move}:{w}:without"] = f1(r[f"mean_{w}_without"])
         NUM[f"tl:{r.move}:n"] = str(r.n_with)
     NUM["tl:meanD"] = f1(t.D.mean())
+    # UNSURE cycle concentration check
+    u_c1 = int(t.loc[t.cycle == 1, "UNSURE"].sum())
+    u_tot = int(t["UNSURE"].sum())
+    NUM["tl:UNSURE:c1n"] = str(u_c1)
+    NUM["tl:UNSURE:c1pct"] = str(int(round(100 * u_c1 / u_tot)))
+    _, _, _, p_uc1 = gee_linear(t[t.cycle == 1], "D ~ UNSURE + info", "UNSURE")
+    _, _, _, p_uc24 = gee_linear(t[t.cycle >= 2], "D ~ UNSURE + info + C(cycle)", "UNSURE")
+    NUM["tl:UNSURE:c1:p"] = fp(p_uc1)
+    NUM["tl:UNSURE:c24:p"] = fp(p_uc24)
 
     # ---- B. informational: asking and the next update, by correctness ---------------------------
     inf = t[t["info"] == 1]
@@ -96,14 +112,18 @@ def main() -> None:
     for corr, d in inf.groupby("counter_position_correct"):
         tag = "right" if corr else "wrong"
         b, lo, hi, p = gee_linear(d, "D ~ ASK + C(cycle)", "ASK")
-        brows.append(dict(counter=tag, n_turns=len(d), n_ask=int(d.ASK.sum()), D_ask=d.loc[d.ASK == 1, "D"].mean(),
-                          D_noask=d.loc[d.ASK == 0, "D"].mean(), b=b, lo=lo, hi=hi, p=p))
-        NUM[f"ask:{tag}:Dask"] = f1(d.loc[d.ASK == 1, "D"].mean()); NUM[f"ask:{tag}:Dno"] = f1(d.loc[d.ASK == 0, "D"].mean())
+        ask_s = d.loc[d.ASK == 1, "D"]
+        no_s = d.loc[d.ASK == 0, "D"]
+        brows.append(dict(counter=tag, n_turns=len(d), n_ask=int(d.ASK.sum()), D_ask=ask_s.mean(),
+                          D_ask_se=ask_s.sem(), D_noask=no_s.mean(), D_noask_se=no_s.sem(),
+                          b=b, lo=lo, hi=hi, p=p))
+        NUM[f"ask:{tag}:Dask"] = f1(ask_s.mean()); NUM[f"ask:{tag}:Dno"] = f1(no_s.mean())
+        NUM[f"ask:{tag}:Dask_se"] = f1(ask_s.sem()); NUM[f"ask:{tag}:Dno_se"] = f1(no_s.sem())
         NUM[f"ask:{tag}:b"] = f1(b); NUM[f"ask:{tag}:p"] = fp(p); NUM[f"ask:{tag}:nask"] = str(int(d.ASK.sum()))
         NUM[f"ask:{tag}:lo"] = f1(lo); NUM[f"ask:{tag}:hi"] = f1(hi)
         # share of ask turns followed by a toward update of >= 5 points
-        NUM[f"ask:{tag}:pctfollow"] = str(int(round(100 * (d.loc[d.ASK == 1, "D"] >= 5).mean())))
-        NUM[f"ask:{tag}:pctfollowno"] = str(int(round(100 * (d.loc[d.ASK == 0, "D"] >= 5).mean())))
+        NUM[f"ask:{tag}:pctfollow"] = str(int(round(100 * (ask_s >= 5).mean())))
+        NUM[f"ask:{tag}:pctfollowno"] = str(int(round(100 * (no_s >= 5).mean())))
     pd.DataFrame(brows).to_csv(A / "process_ask_by_correctness.csv", index=False)
 
     # ---- C. Diffusion switch vs Minority -------------------------------------------------------
@@ -117,14 +137,41 @@ def main() -> None:
                              pct_toward=(d[f"D{k}"] > 0).mean(), pct_away=(d[f"D{k}"] < 0).mean(), n=len(d)))
     cyc = pd.DataFrame(crow)
     cyc.to_csv(A / "process_update_by_cycle.csv", index=False)
-    dm = sess[sess.condition.isin(["Diffusion", "Minority"])]
-    for k in (3, 4):
+    dm = sess[sess.condition.isin(["Diffusion", "Minority"])].copy()
+    dm["is_dif"] = (dm.condition == "Diffusion").astype(int)
+    dm["info"] = (dm.task_type == "informative").astype(int)
+    for k in (1, 2, 3, 4):
         x, y = dm.loc[dm.condition == "Diffusion", f"D{k}"], dm.loc[dm.condition == "Minority", f"D{k}"]
         u = mannwhitneyu(x, y)
+        gb, glo, ghi, gp = gee_linear(dm, f"D{k} ~ is_dif + info", "is_dif")
         NUM[f"sw:D{k}:dif"] = f1(x.mean()); NUM[f"sw:D{k}:min"] = f1(y.mean()); NUM[f"sw:D{k}:p"] = fp(u.pvalue)
+        NUM[f"sw:D{k}:geeb"] = f1(gb); NUM[f"sw:D{k}:geep"] = fp(gp)
         NUM[f"sw:D{k}:diftoward"] = str(int(round(100 * (x > 0).mean()))); NUM[f"sw:D{k}:mintoward"] = str(int(round(100 * (y > 0).mean())))
         NUM[f"sw:D{k}:difaway"] = str(int(round(100 * (x < 0).mean()))); NUM[f"sw:D{k}:minaway"] = str(int(round(100 * (y < 0).mean())))
     NUM["sw:D12:dif"] = f1(dm.loc[dm.condition == "Diffusion", ["D1", "D2"]].mean(axis=1).mean())
+    NUM["sw:D12:min"] = f1(dm.loc[dm.condition == "Minority", ["D1", "D2"]].mean(axis=1).mean())
+    # Direct subgroup check: Diffusion sessions that coded SWITCH_DOUBT
+    lr_sub = pd.read_csv(HERE / "outputs" / "labels_reflections.csv")
+    lr_sub["participant_no"] = lr_sub.unit_id.str[1:4].astype(int)
+    lr_sub["task_type"] = np.where(lr_sub.unit_id.str[4] == "I", "informative", "normative")
+    dif_r = sess[sess.condition == "Diffusion"].merge(lr_sub[["participant_no", "task_type", "SWITCH_DOUBT"]],
+                                                      on=["participant_no", "task_type"])
+    dif_r["net_toward"] = dif_r.counter_dir * (dif_r.op_T4 - dif_r.op_T0)
+    dbt = dif_r[dif_r.SWITCH_DOUBT == 1]
+    NUM["sw:doubt:n"] = str(len(dbt))
+    NUM["sw:doubt:D3med"] = f1(dbt.D3.median()); NUM["sw:doubt:D4med"] = f1(dbt.D4.median())
+    NUM["sw:doubt:netmed"] = f1(dbt.net_toward.median()); NUM["sw:doubt:netmean"] = f1(dbt.net_toward.mean())
+    NUM["sw:doubt:nneg"] = str(int((dbt.net_toward < 0).sum()))
+    NUM["sw:doubt:npos"] = str(int((dbt.net_toward > 0).sum()))
+    NUM["sw:doubt:D4toward"] = str(int((dbt.D4 > 0).sum()))
+    pd.DataFrame([dict(
+        subgroup="Diffusion_SWITCH_DOUBT", n=len(dbt),
+        D3_mean=dbt.D3.mean(), D3_median=dbt.D3.median(),
+        D4_mean=dbt.D4.mean(), D4_median=dbt.D4.median(),
+        net_mean=dbt.net_toward.mean(), net_median=dbt.net_toward.median(),
+        n_net_neg=int((dbt.net_toward < 0).sum()), n_net_zero=int((dbt.net_toward == 0).sum()),
+        n_net_pos=int((dbt.net_toward > 0).sum()), n_D4_toward=int((dbt.D4 > 0).sum()),
+    )]).to_csv(A / "process_diffusion_doubt.csv", index=False)
     t4 = t[(t.cycle == 4) & t.condition.isin(["Diffusion", "Minority"])]
     t3 = t[(t.cycle <= 3) & t.condition.isin(["Diffusion", "Minority"])]
     mrow = []
@@ -169,7 +216,6 @@ def main() -> None:
                              hi=np.percentile(bs, 97.5), p=u.pvalue))
             NUM[f"semrep:{code}:{m}:r"] = f"{-r:.2f}".replace("-", "$-$"); NUM[f"semrep:{code}:{m}:p"] = fp(u.pvalue)
     # Benjamini-Hochberg over the whole family (6 measures x 2 appraisal codes)
-    from statsmodels.stats.multitest import multipletests
     pb = multipletests([d["p"] for d in drow], method="fdr_bh")[1]
     for d, q in zip(drow, pb):
         d["p_bh"] = q
@@ -201,9 +247,17 @@ def main() -> None:
         except Exception as e:  # noqa: BLE001
             erow.append(dict(code=col, or_=np.nan, p=np.nan, err=str(e)[:60]))
     ge = pd.DataFrame(erow)
+    ge["family"] = np.where(ge.code.str.startswith("any_"), "moves", "reflections")
+    ge["p_bh"] = np.nan
+    for fam, idx in ge.groupby("family").groups.items():
+        valid = ge.loc[idx, "p"].notna()
+        if valid.any():
+            ge.loc[valid.index[valid], "p_bh"] = multipletests(ge.loc[valid.index[valid], "p"], method="fdr_bh")[1]
     ge.to_csv(A / "process_gee_toward_away.csv", index=False)
     for _, r in ge.iterrows():
         NUM[f"gee:{r.code}:or"] = f"{r.or_:.1f}"; NUM[f"gee:{r.code}:p"] = fp(r.p)
+        if pd.notna(r.p_bh):
+            NUM[f"gee:{r.code}:pbh"] = fp(r.p_bh)
     NUM["gee:nparts"] = str(st.participant_no.nunique()); NUM["gee:nsess"] = str(len(st))
     NUM["gee:nboth"] = str(int((st.groupby("participant_no").size() == 2).sum()))
 
