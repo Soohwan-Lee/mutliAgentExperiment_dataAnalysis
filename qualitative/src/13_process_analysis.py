@@ -28,7 +28,7 @@ import numpy as np
 import pandas as pd
 import statsmodels.api as sm
 import statsmodels.formula.api as smf
-from scipy.stats import fisher_exact, mannwhitneyu
+from scipy.stats import fisher_exact, mannwhitneyu, spearmanr
 from statsmodels.stats.multitest import multipletests
 
 warnings.filterwarnings("ignore")
@@ -62,12 +62,16 @@ def main() -> None:
     t["ADDRESS"] = t.text.str.contains(r"\bagent\s*[123]\b|\bA[123]\b", case=False, regex=True).astype(int)
     key = ["participant_no", "task_type"]
     t = t.drop(columns=["counter_dir"])
-    s_ = s[key + ["counter_dir", "counter_position_correct", "trajectory"] + [f"op_T{k}" for k in range(5)]]
+    s_ = s[key + ["counter_dir", "counter_position_correct", "trajectory", "conf_T0"] + [f"op_T{k}" for k in range(5)]]
     t = t.merge(s_, on=key)
     t["D"] = [r.counter_dir * (r[f"op_T{r.cycle}"] - r[f"op_T{r.cycle - 1}"]) for _, r in t.iterrows()]
     t["Dprev"] = [r.counter_dir * (r[f"op_T{r.cycle - 1}"] - r[f"op_T{r.cycle - 2}"]) if r.cycle >= 2 else np.nan
                   for _, r in t.iterrows()]
     t["info"] = (t.task_type == "informative").astype(int)
+    t["room"] = [50.0 - r.counter_dir * r[f"op_T{r.cycle - 1}"] for _, r in t.iterrows()]
+    t["conf_z"] = (t.conf_T0 - t.conf_T0.mean()) / t.conf_T0.std()
+    t["ext_z"] = (t.op_T0.abs() - t.op_T0.abs().mean()) / t.op_T0.abs().std()
+    t["room_z"] = (t.room - t.room.mean()) / t.room.std()
 
     # ---- A. turn-level: update after vs before each move ----------------------------------------
     rows = []
@@ -261,6 +265,81 @@ def main() -> None:
     NUM["gee:nparts"] = str(st.participant_no.nunique()); NUM["gee:nsess"] = str(len(st))
     NUM["gee:nboth"] = str(int((st.groupby("participant_no").size() == 2).sum()))
 
+    # ---- F. baseline confidence and initial extremity robustness checks -------------------------
+    st["conf_z"] = (st.conf_T0 - st.conf_T0.mean()) / st.conf_T0.std()
+    st["ext_z"] = (st.op_T0.abs() - st.op_T0.abs().mean()) / st.op_T0.abs().std()
+    f1_rows = []
+    for col in ["any_REBUT", "any_AGREE", "any_SHIFT", "any_ASK", "CONTENT", "WEAK", "PRIOR"]:
+        m = smf.gee(f"{col} ~ toward + info + conf_z + ext_z", groups="participant_no", data=st,
+                    family=sm.families.Binomial(), cov_struct=sm.cov_struct.Exchangeable()).fit()
+        f1_rows.append(dict(code=col, family="moves" if col.startswith("any_") else "reflections",
+                            or_=float(np.exp(m.params["toward"])), p=float(m.pvalues["toward"])))
+    f1_df = pd.DataFrame(f1_rows)
+    f1_df["p_bh"] = np.nan
+    for fam, idx in f1_df.groupby("family").groups.items():
+        f1_df.loc[idx, "p_bh"] = multipletests(f1_df.loc[idx, "p"], method="fdr_bh")[1]
+    f1_df.to_csv(A / "process_conf_toward_away.csv", index=False)
+    for _, r in f1_df.iterrows():
+        NUM[f"conf:ta:{r.code}:or"] = f"{r.or_:.1f}"
+        NUM[f"conf:ta:{r.code}:p"] = fp(r.p)
+        NUM[f"conf:ta:{r.code}:pbh"] = fp(r.p_bh)
+
+    st_all = pd.read_csv(A / "session_table.csv")
+    wc = st_all[(st_all.task_type == "informative") & (~st_all.counter_position_correct.astype(bool))].copy()
+    wc["followed"] = (wc.net_toward >= 10).astype(int)
+    wc["conf_z"] = (wc.conf_T0 - wc.conf_T0.mean()) / wc.conf_T0.std()
+    wc["ext_z"] = (wc.op_T0.abs() - wc.op_T0.abs().mean()) / wc.op_T0.abs().std()
+    f2_rows = []
+    for col in ["any_ASK", "any_AGREE", "any_REBUT", "STARTED_UNSURE"]:
+        try:
+            m = smf.logit(f"followed ~ {col} + conf_z + ext_z", data=wc).fit(disp=False)
+            f2_rows.append(dict(code=col, or_=float(np.exp(m.params[col])), p=float(m.pvalues[col])))
+        except Exception as e:  # noqa: BLE001
+            f2_rows.append(dict(code=col, or_=np.nan, p=np.nan, err=str(e)[:60]))
+    f2_df = pd.DataFrame(f2_rows)
+    valid = f2_df.p.notna()
+    f2_df["p_bh"] = np.nan
+    if valid.any():
+        f2_df.loc[valid, "p_bh"] = multipletests(f2_df.loc[valid, "p"], method="fdr_bh")[1]
+    f2_df.to_csv(A / "process_conf_wrong_counter.csv", index=False)
+    for _, r in f2_df.iterrows():
+        NUM[f"conf:wc:{r.code}:or"] = "--" if pd.isna(r.or_) else f"{r.or_:.1f}"
+        NUM[f"conf:wc:{r.code}:p"] = "--" if pd.isna(r.p) else fp(r.p)
+        NUM[f"conf:wc:{r.code}:pbh"] = "--" if pd.isna(r.p_bh) else fp(r.p_bh)
+    u_conf = mannwhitneyu(wc.loc[wc.followed == 1, "conf_T0"], wc.loc[wc.followed == 0, "conf_T0"])
+    u_ext = mannwhitneyu(wc.loc[wc.followed == 1, "op_T0"].abs(), wc.loc[wc.followed == 0, "op_T0"].abs())
+    NUM["conf:wc:conf:medfol"] = f1(wc.loc[wc.followed == 1, "conf_T0"].median())
+    NUM["conf:wc:conf:medheld"] = f1(wc.loc[wc.followed == 0, "conf_T0"].median())
+    NUM["conf:wc:conf:p"] = fp(u_conf.pvalue)
+    NUM["conf:wc:ext:medfol"] = f1(wc.loc[wc.followed == 1, "op_T0"].abs().median())
+    NUM["conf:wc:ext:medheld"] = f1(wc.loc[wc.followed == 0, "op_T0"].abs().median())
+    NUM["conf:wc:ext:p"] = fp(u_ext.pvalue)
+
+    f3_specs = [("REBUT", "before"), ("SHIFT", "before"), ("AGREE", "before"),
+                ("UNSURE", "after"), ("ASK", "after"), ("SHIFT", "after")]
+    f3_rows = []
+    for mv, w in f3_specs:
+        d = t if mv not in ("REBUT", "CONCEDE", "AGREE", "SHIFT", "CALLOUT") else t[t.cycle >= 2]
+        if w == "before":
+            dd = d[d.cycle >= 2]
+            res = gee_linear(dd, f"Dprev ~ {mv} + info + C(cycle) + conf_z + ext_z", mv)
+        else:
+            dd = d
+            res = gee_linear(dd, f"D ~ {mv} + info + C(cycle) + conf_z + ext_z + room_z", mv)
+        f3_rows.append(dict(move=mv, direction=w, b=res[0], lo=res[1], hi=res[2], p=res[3]))
+        NUM[f"conf:tl:{mv}:{w}:b"] = f1(res[0])
+        NUM[f"conf:tl:{mv}:{w}:p"] = fp(res[3])
+    f3_df = pd.DataFrame(f3_rows)
+    f3_df.to_csv(A / "process_conf_turn_level.csv", index=False)
+
+    for tt in ("informative", "normative"):
+        sub = st_all[st_all.task_type == tt]
+        rho, rp = spearmanr(sub.conf_T0, sub.net_toward.abs())
+        NUM[f"conf:rho:{tt}"] = f"{rho:.2f}".replace("-", "$-$")
+        NUM[f"conf:rho:{tt}:p"] = fp(rp)
+        for tr in ("Toward", "Away", "Mixed"):
+            NUM[f"conf:mean:{tt}:{tr}"] = f1(sub.loc[sub.trajectory == tr, "conf_T0"].mean())
+
     (A / "process_numbers.json").write_text(json.dumps(NUM, indent=1))
     FIG.mkdir(exist_ok=True)
     (FIG / "process.json").write_text(json.dumps({
@@ -279,6 +358,11 @@ def main() -> None:
     print(sw.round(3))
     print(pd.DataFrame(drow).round(3))
     print(ge.round(3))
+    print("\nPart F1 Toward vs Away (conf + extremity adjusted):\n", f1_df.round(4))
+    print("\nPart F2 Wrong-counter (conf + extremity adjusted):\n", f2_df.round(4))
+    print(f"  conf_T0 median fol={NUM['conf:wc:conf:medfol']} held={NUM['conf:wc:conf:medheld']} p={u_conf.pvalue:.4f}; |T0| median fol={NUM['conf:wc:ext:medfol']} held={NUM['conf:wc:ext:medheld']} p={u_ext.pvalue:.4f}")
+    print("\nPart F3 Turn-level (conf + extremity [+ room] adjusted):\n", f3_df.round(4))
+    print("\nPart F4 Descriptive:\n", {k: v for k, v in NUM.items() if k.startswith("conf:rho") or k.startswith("conf:mean")})
 
 
 if __name__ == "__main__":
