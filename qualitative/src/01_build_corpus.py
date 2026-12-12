@@ -10,6 +10,7 @@ Outputs (all keyed by participant_no only; no Prolific IDs or UUIDs):
 Run from qualitative/:  uv run python src/01_build_corpus.py
 """
 from __future__ import annotations
+import json
 
 from pathlib import Path
 
@@ -161,6 +162,16 @@ def main() -> None:
     cov = bg[["participant_no", "age", "gender", "country", "llm_usage", "multi_agent_experience", "sii", "nfc", "ai_acceptance"]]
 
     sessions.to_csv(OUT / "sessions.csv", index=False)
+    # Remove passages participants asked to keep private (see data/redactions.json).
+    red = json.loads((OUT / "redactions.json").read_text()) if (OUT / "redactions.json").exists() else {}
+    for uid, rd in red.items():
+        if uid.startswith("_"):
+            continue
+        m = refl.unit_id == uid
+        txt = refl.loc[m, rd["field"]].iloc[0]
+        i = txt.find(rd["start"])
+        if i >= 0:
+            refl.loc[m, rd["field"]] = txt[:i] + rd["replacement"]
     refl.to_csv(OUT / "reflections.csv", index=False)
     turns.to_csv(OUT / "turns.csv", index=False)
     cov.to_csv(OUT / "participants.csv", index=False)
