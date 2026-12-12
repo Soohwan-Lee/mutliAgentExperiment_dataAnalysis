@@ -39,7 +39,7 @@ reported only to qualify the broad Mixed group.
   All coding ran on 2026-12-12. Rendered system prompts: `prompts/`.
 - Only de-identified text is sent to the API.
 
-## Human validation (pre-registered rule)
+## Human validation (rule specified in advance)
 See `validation/INSTRUCTIONS.md`. One human coder codes the validation split blind; a code is adopted when
 human-LLM Cohen's kappa >= .60. A 20% re-code after >= 14 days gives intra-coder agreement. Until this is done,
 human agreement is reported as pending; no human values are ever estimated or imputed.

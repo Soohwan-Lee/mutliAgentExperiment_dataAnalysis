@@ -6,7 +6,7 @@ Inputs  validation/val_<codebook>_coding.xlsx   (human, first pass; blank = 0)
 Output  outputs/validation_<codebook>.csv  per code:
           n, human prevalence, LLM prevalence, percent agreement, Cohen's kappa with 95% bootstrap CI,
           PABAK, Gwet's AC1, intra-coder kappa (if re-coding is present), adopted (kappa >= .60)
-Decision rule (pre-registered in README): a code is adopted for LLM-coded analysis if
+Decision rule (specified in advance in README): a code is adopted for LLM-coded analysis if
   human-LLM kappa >= .60 (Choksi et al., 2024; McHugh, 2012). Codes below .60 are flagged and are
   either (a) reported only descriptively with a caveat, or (b) coded by the human for all units.
   When a code has fewer than 10 positives in the validation split, kappa is unstable; we report AC1
