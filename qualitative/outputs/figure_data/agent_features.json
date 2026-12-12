@@ -684,7 +684,7 @@
    "task_type": "normative",
    "self_repetition": 0.15158274336163624,
    "cross_similarity": 0.19435011082494538,
-   "REPETITIVE": 0
+   "REPETITIVE": 1
   },
   {
    "condition": "Minority",
@@ -1447,7 +1447,7 @@
    "task_type": "informative",
    "self_repetition": 0.31691757076059335,
    "cross_similarity": 0.23820677115341185,
-   "REPETITIVE": 0
+   "REPETITIVE": 1
   },
   {
    "condition": "Minority",
