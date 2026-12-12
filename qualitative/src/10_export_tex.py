@@ -219,12 +219,13 @@ def numbers() -> None:
     devex = pd.read_csv(A / "dev_excluded_check.csv")
     for _, r in devex.iterrows():
         k = r.code.replace("any_", "")
+        fam = "move" if r.family.startswith("moves") else ("refl" if r.family.startswith("reflection") else "wrong")
         if "cmh_p_bh" in r and pd.notna(r.cmh_p_bh):
-            put(f"devex:{k}:or", fmt_or(r.cmh_or))
-            put(f"devex:{k}:p", fmt_p(r.cmh_p_bh))
+            put(f"devex:{fam}:{k}:or", fmt_or(r.cmh_or))
+            put(f"devex:{fam}:{k}:p", fmt_p(r.cmh_p_bh))
         else:
-            put(f"devex:{k}:or", fmt_or(r.odds_ratio))
-            put(f"devex:{k}:p", fmt_p(r.p))
+            put(f"devex:{fam}:{k}:or", fmt_or(r.odds_ratio))
+            put(f"devex:{fam}:{k}:p", fmt_p(r.p))
 
     cc = json.loads((A / "corpus_checks.json").read_text())
     put("c1:CONCEDE:n", cc["c1_CONCEDE_n"])
