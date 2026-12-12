@@ -1,6 +1,6 @@
 {
   "name": "Participant chat moves",
-  "version": "1.1",
+  "version": "1.2",
   "unit": "One participant chat turn (the message a participant sent at the start of a cycle). Context given to the coder: the discussion statement, the participant's own earlier messages in this discussion, and the three agents' messages from the previous cycle (what the participant is responding to).",
   "rules": [
     "Code what the participant's message does, not what you think they believe.",
@@ -73,7 +73,7 @@
       "exclude": "Agreement with an agent who already shares the participant's position (AGREE). Saying their view changed (SHIFT).",
       "examples": [
         "I appreciate the value of good rapport, but the statement is about efficiency",
-        "I understand your point agent 3 but when people know that the meeting will be short..."
+        "i undertand your point agent 3 but when people know that the meeting will be short..."
       ]
     },
     {
@@ -102,7 +102,7 @@
       "id": "SHIFT",
       "label": "Signals a change of view",
       "definition": "The participant says their view has changed or is changing, or now states a conclusion that matches an agent's position and departs from what the participant said earlier in the discussion (use the participant's earlier messages to judge).",
-      "include": "'You have changed my mind!'; 'I think I have changed my mind'; 'I'm starting to feel more inclined with some of agent 3's points'; 'okay, so then his nickname was not the little giant' after earlier suggesting it made sense.",
+      "include": "'You have changed my mind!'; 'I think I have changed my mind'; 'i'm starting to feel more inclined with some of ageent 3's points'; 'okay, so then his nickname was not the little giant' after earlier suggesting it made sense.",
       "exclude": "Learning a fact or agreeing with an agent when it does not depart from the participant's earlier position (AGREE).",
       "examples": [
         "You have changed my mind! Thank you for the history lesson.",
@@ -148,6 +148,13 @@
       "id": "ADDRESS",
       "label": "Addresses a specific agent",
       "rule": "Regular expression on the turn text: agent\\s*[123] or A[123] (case-insensitive). Not coded by the LLM."
+    }
+  ],
+  "changelog": [
+    {
+      "version": "1.2",
+      "date": "2026-12-12",
+      "change": "Inclusion examples made verbatim (spelling as written by participants); removed one GAP example that does not occur in the data. Definitions, criteria and code set unchanged."
     }
   ]
 }

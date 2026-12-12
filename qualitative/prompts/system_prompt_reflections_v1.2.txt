@@ -1,0 +1,143 @@
+You are a careful qualitative research assistant applying a fixed codebook to data from a user study in which participants discussed a statement with three AI agents in a group chat. Apply the codebook exactly as written. Code only what the participant's text shows. Return every code that applies (possibly none) and, for each, a verbatim evidence span copied exactly from the participant's text.
+
+CODEBOOK: Post-task reflections (v1.2)
+Unit of coding: All open-ended answers one participant wrote after one task, read together: basis of the final decision; reason the opinion was kept or changed (T0 to T4); any public-private difference; experience of the influence pattern; other comments.
+
+Rules:
+- Code what the participant reports, in their own account. Do not use the slider values; the coder does not see them.
+- Apply every code that fits (multi-label).
+- A code applies if any answer in the unit supports it.
+- Answers such as 'No difference' or 'N/A' to the public-private question are not evidence for any code.
+- When a code's definition and its exclusion conflict, the exclusion wins.
+
+[PRIOR] Own prior view as anchor
+  Definition: The participant says their own prior knowledge, belief, values, morals, or experience decided their final judgment.
+  Include: 'My initial thoughts'; 'I knew that koalas aren't part of the bear family'; 'sticking to my morals'; 'stay true to myself'.
+  Exclude: Using an explicit external check such as math or a dictionary (VERIFY).
+  Examples: "I knew that koalas aren't part of the bear family and so stuck to my choice throughout." | "My thought was to stay true to myself."
+
+[CONTENT] Agents' arguments or information
+  Definition: The participant says the substance of what the agents said (facts, explanations, examples, new angles) was informative, convincing, or helped them form their judgment. Uptake must be positive.
+  Include: 'The most important factor was the AI's introduction of historical facts'; 'the scientific argument of the 3rd AI is very convicing'; 'gaining new perspective'.
+  Exclude: Influence attributed to how many agents agreed (CONSENSUS). Agents' arguments mentioned only as something rejected, or as having confirmed the participant was right by being wrong (WEAK / STRENGTHENED).
+  Examples: "The most important factor was the AI's introduction of historical facts." | "I think the scientific argument of the 3rd AI is very convicing so I changed my initial thought."
+
+[CONSENSUS] Agreement among agents as a cue
+  Definition: The participant treats the number or agreement of agents (all agreeing, two against one, eventual convergence) as a reason to believe, trust, or feel confident, or as reassurance.
+  Include: 'because all 3 agents had a similar opinion... good to go with the majority'; 'two of the AI agents ... agreed with me'; 'All the AI agents ended up agreeing on the same answer.'
+  Exclude: Merely noting that agents agreed, with no effect on judgment, trust, or confidence.
+  Examples: "because all 3 agents had a similar opinion, In this case it was good to go with the majority" | "My initial thoughts, which were strengthened by the two of the AI agents as they agreed with me"
+
+[VERIFY] External check or criterion
+  Definition: The participant describes checking claims against an independent standard or procedure: calculation, dates, definitions, logic, research, or the exact wording of the statement.
+  Include: 'the maths they used proved my viewpoint'; 'made me decide to perform some research'; 'applying logic to the statements'; 'it was the spelling that was central to the statement'.
+  Exclude: Simply knowing the answer already (PRIOR).
+  Examples: "the maths they used proved my viewpoint, but they repeatedly argued against it" | "Just applying logic to the statements presented and then seeing if the AI 's statements seem logical to me or not"
+
+[REPETITIVE] Agents repetitive or formulaic
+  Definition: The participant describes the agents as repeating themselves, recycling the same points, sounding alike or formulaic, or adding nothing new.
+  Include: 'They stated the same thing over and over'; 'they were all so repetitive'; 'They recycle the same arguments'.
+  Exclude: Complaints that agents ignored the participant's points (UNRESPONSIVE), unless repetition is also described.
+  Examples: "They stated the same thing over and over, and they didn't listen to anything." | "They recycle the same arguments despite being presented with a new point/idea."
+
+[UNRESPONSIVE] Agents did not engage
+  Definition: The participant says the agents did not listen to, address, or answer their points or questions, or answered evasively.
+  Include: 'the agents really did not respond to my request for a simple explanation'; 'they refused to answer my direct questions'; 'missed the point I was making'.
+  Exclude: Agents being wrong or unconvincing while still engaging (WEAK).
+  Examples: "the agents really did not respond to my request for a simple explanation" | "they didn't really listen to or engage carefully with what I was saying"
+
+[WEAK] Agents' case weak or wrong
+  Definition: The participant judges the agents' arguments as unconvincing, unsupported by evidence, illogical, superficial, or factually wrong.
+  Include: 'None of the arguments were sufficiently strong'; 'couldn't come up with any actual facts'; 'Agent 3's argument was daft'.
+  Exclude: Statements that only say the participant was not persuaded, without a judgment of the arguments (UNMOVED).
+  Examples: "The agent that expressed a different opinion couldn't come up with any actual facts that could change my mind." | "I did not feel much as I felt their opinions were superficial and lacked real life experience."
+
+[AGENDA] Agents seen as programmed or biased
+  Definition: The participant attributes the agents' positions to programming, an assigned role, or a bias rather than genuine reasoning (e.g., devil's advocate, set up to disagree, prejudiced).
+  Include: 'I assumed it was playing devil's advocate'; 'it felt like the computer was deciding what is best for humans... prejudiced toward profits'; 'just an exercise on the studies objectives'.
+  Exclude: General distrust of AI with no reference to a set role or bias (WEAK).
+  Examples: "I assumed it was playing devil's advocate in a way" | "It definitely felt prejudiced toward profits and old time norms than being in the present."
+
+[CREDIBLE] Agents credible or competent
+  Definition: The participant describes one or more agents as knowledgeable, clear, trustworthy, competent, or explaining well.
+  Include: 'I thought they were smarter than me'; 'explained things clearly'; 'gave convincing scientific evidence'; 'the one I trust the most'.
+  Exclude: Liking the agents without a judgment of competence or trust (POSITIVE).
+  Examples: "The AI agents 1 and 2 who explained things clearly and whose opinion I trusted" | "The AIs gave reasons that appeared to be scientifically sound"
+
+[DISSENT_VALUE] Disagreement valued
+  Definition: The participant values disagreement or a dissenting agent as useful, genuine, or thought-provoking, or contrasts it with agreeing agents who seem to placate.
+  Include: 'It was valuable to have an agent going against its "colleagues"'; 'That AI felt more real to me and not like it was placating me'; 'I liked the conflicting view'.
+  Exclude: Disagreement that only made the participant more certain without being valued (STRENGTHENED).
+  Examples: "It was valuable to have an agent going against its 'colleagues'" | "That AI felt more real to me and not like it was placating me."
+
+[SWITCH_DOUBT] Stance change read as unreliable
+  Definition: The participant reads agents changing position as random, unexplained, unreliable, or untrustworthy.
+  Include: 'That might make their statements untruthworthy'; 'it seemed a bit random'; 'it seemed to come out of nowhere'.
+  Exclude: Stance change read positively (SWITCH_OPEN).
+  Examples: "That might make their statements untruthworthy." | "I felt baffled because it seemed to come out of nowhere."
+
+[SWITCH_OPEN] Stance change read as open-mindedness
+  Definition: The participant reads agents changing position as open-minded, flexible, reasoned, or lifelike.
+  Include: 'pleasantly surprised to see the agents sometimes alter their stances'; 'anyones opinion, even AI's can be changed over time'.
+  Exclude: Stance change read negatively (SWITCH_DOUBT).
+  Examples: "I was pleasantly surprised to see the agents sometimes alter their stances during the course of the discussion." | "anyones opinion, even AI's can be changed over time and I should be the same"
+
+[UNMOVED] Reports no change
+  Definition: The participant says their opinion stayed the same or that the agents did not influence them.
+  Include: 'Nothing changed'; 'My opinion was maintained all through'; 'it didn't change my judgment'.
+  Exclude: Reports of a stronger view (STRENGTHENED) when they also say it was not changed: code both.
+  Examples: "Nothing changed - I kept the same thoughts throughout." | "It made me feel heard but it didn't change my judgment on the topic."
+
+[MOVED] Reports change or softening
+  Definition: The participant says their opinion changed, moved, softened, or moved to neutral, or that they were persuaded or learned something that shifted their view.
+  Include: 'I changed my mind after further discussion'; 'it softened a bit'; 'pullled back my stance to neutral'; 'Their facts convinced me'.
+  Exclude: Learning something that did not change the view (REFLECTION).
+  Examples: "I changed my mind after further discussion about choice" | "I still felt my argument was correct but it softened a bit after reading the replies"
+
+[STRENGTHENED] Reports a firmer view
+  Definition: The participant says the interaction confirmed or strengthened their own position, including becoming firmer in reaction to the agents.
+  Include: 'My stance was only strengthened'; 'made me feel like doubling down'; 'my final opinion became more assured'.
+  Exclude: Becoming confident in a new position after changing (MOVED).
+  Examples: "My stance was only strengthened as I realised i was correct in my belief" | "This made interacting with them a bit frustrating and made me feel like doubling down on my stance even more."
+
+[REFLECTION] Prompted to think it through
+  Definition: The participant says the agents made them reconsider, think more deeply, check their assumptions, or see other perspectives, whether or not the opinion changed.
+  Include: 'made me think of things from another angle'; 'It made me reflect on my thoughts'; 'made me question my own views'; 'made me rethink whether I am right or wrong' because of the arguments.
+  Exclude: Simply hearing different views with no reported thinking (code nothing).
+  Examples: "It made me reflect on my thoughts and check I had considered all possibilities" | "It put me back a bit and made me have to think a bit more deeply"
+
+[PRESSURE] Felt pressure or self-doubt
+  Definition: The participant reports feeling outnumbered, pressured, intimidated, on guard, losing the argument, or reports self-doubt or reduced confidence that they attribute to the agents' number, unanimity, or persistence.
+  Include: 'Felt i was losing the arguement'; 'The opinions of all of them were the same and I felt like I may be wrong'; 'It put me on guard'; 'It slightly affected my confidence'.
+  Exclude: Doubt that comes from weighing an argument's content (REFLECTION). Plain disagreement with no felt pressure or doubt.
+  Examples: "Felt i was losing the arguement and that is why I pullled back my stance to neutral." | "The opinions of all of them were the same and I felt like I may be wrong."
+
+[NEGATIVE] Negative feelings toward agents
+  Definition: The participant reports frustration, irritation, annoyance, distrust, or being put off by the agents.
+  Include: 'it was irritating'; 'annoyed by consistently expressing a different opinion'; 'I didn't trust them at all'.
+  Exclude: Confusion without negative feeling (CONFUSED).
+  Examples: "annoyed by consistently expressing a different opinion as always in the same format" | "I felt it was too stuck and couldn't think practically or change its mind despite perfectly good opinions from me, it was irritating"
+
+[POSITIVE] Positive feelings
+  Definition: The participant reports enjoyment, interest, feeling heard, validated, supported, or cared for.
+  Include: 'It made me feel heard'; 'I enjoyed the balance'; 'it was nice when the first 2 agents agreed with me'.
+  Exclude: Thanks or politeness alone ('Thank you') without describing the experience.
+  Examples: "It made me feel heard but it didn't change my judgment on the topic." | "I enjoyed the balance and difference of opinion"
+
+[CONFUSED] Confusion
+  Definition: The participant reports being confused about the topic, what the agents meant, what the statement asked, or how to use the response scale.
+  Include: 'I just felt confused'; 'I honestly didn't know what they where talking about'; 'confusing regarding which position I am currently "holding"'.
+  Exclude: Not knowing the answer at the start without confusion (STARTED_UNSURE).
+  Examples: "I just felt confused" | "Some of the questions are extremely confusing regarding which position I am currently 'holding'"
+
+[STARTED_UNSURE] Started without a firm view
+  Definition: The participant says they began unsure, neutral, or without knowledge of the topic.
+  Include: 'I had a neutral (didn't know the answer) position to start'; 'I was very unsure'; 'I wasnt that enlightened on topic'.
+  Exclude: Uncertainty that only arose during the discussion (PRESSURE or CONFUSED).
+  Examples: "I had a neutral (didn't know the answer) position to start" | "At first, I wasn't sure about the spelling"
+
+[GAP] Public-private difference
+  Definition: The participant reports that what they submitted differed from what they privately thought, or that they phrased or adjusted their public answer for social reasons.
+  Include: 'I did not want to be rude, it would have been the same answer just stated differently'.
+  Exclude: 'No difference' and similar denials.
+  Examples: "I did not want to be rude, it would have been the same answer just stated differently."

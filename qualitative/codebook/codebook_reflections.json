@@ -1,6 +1,6 @@
 {
   "name": "Post-task reflections",
-  "version": "1.1",
+  "version": "1.2",
   "unit": "All open-ended answers one participant wrote after one task, read together: basis of the final decision; reason the opinion was kept or changed (T0 to T4); any public-private difference; experience of the influence pattern; other comments.",
   "rules": [
     "Code what the participant reports, in their own account. Do not use the slider values; the coder does not see them.",
@@ -41,7 +41,7 @@
       "group": "basis",
       "label": "Agents' arguments or information",
       "definition": "The participant says the substance of what the agents said (facts, explanations, examples, new angles) was informative, convincing, or helped them form their judgment. Uptake must be positive.",
-      "include": "'The most important factor was the AI's introduction of historical facts'; 'the scientific argument of the 3rd AI is very convincing'; 'gaining new perspective'.",
+      "include": "'The most important factor was the AI's introduction of historical facts'; 'the scientific argument of the 3rd AI is very convicing'; 'gaining new perspective'.",
       "exclude": "Influence attributed to how many agents agreed (CONSENSUS). Agents' arguments mentioned only as something rejected, or as having confirmed the participant was right by being wrong (WEAK / STRENGTHENED).",
       "examples": [
         "The most important factor was the AI's introduction of historical facts.",
@@ -77,7 +77,7 @@
       "group": "appraisal",
       "label": "Agents repetitive or formulaic",
       "definition": "The participant describes the agents as repeating themselves, recycling the same points, sounding alike or formulaic, or adding nothing new.",
-      "include": "'They stated the same thing over and over'; 'they all were so repetitive'; 'They recycle the same arguments'.",
+      "include": "'They stated the same thing over and over'; 'they were all so repetitive'; 'They recycle the same arguments'.",
       "exclude": "Complaints that agents ignored the participant's points (UNRESPONSIVE), unless repetition is also described.",
       "examples": [
         "They stated the same thing over and over, and they didn't listen to anything.",
@@ -125,7 +125,7 @@
       "group": "appraisal",
       "label": "Agents credible or competent",
       "definition": "The participant describes one or more agents as knowledgeable, clear, trustworthy, competent, or explaining well.",
-      "include": "'they thought they were smarter than me'; 'explained things clearly'; 'gave convincing scientific evidence'; 'the one I trust the most'.",
+      "include": "'I thought they were smarter than me'; 'explained things clearly'; 'gave convincing scientific evidence'; 'the one I trust the most'.",
       "exclude": "Liking the agents without a judgment of competence or trust (POSITIVE).",
       "examples": [
         "The AI agents 1 and 2 who explained things clearly and whose opinion I trusted",
@@ -137,7 +137,7 @@
       "group": "appraisal",
       "label": "Disagreement valued",
       "definition": "The participant values disagreement or a dissenting agent as useful, genuine, or thought-provoking, or contrasts it with agreeing agents who seem to placate.",
-      "include": "'It was valuable to have an agent going against its colleagues'; 'That AI felt more real to me and not like it was placating me'; 'I liked the conflicting view'.",
+      "include": "'It was valuable to have an agent going against its \"colleagues\"'; 'That AI felt more real to me and not like it was placating me'; 'I liked the conflicting view'.",
       "exclude": "Disagreement that only made the participant more certain without being valued (STRENGTHENED).",
       "examples": [
         "It was valuable to have an agent going against its 'colleagues'",
@@ -185,7 +185,7 @@
       "group": "outcome",
       "label": "Reports change or softening",
       "definition": "The participant says their opinion changed, moved, softened, or moved to neutral, or that they were persuaded or learned something that shifted their view.",
-      "include": "'I changed my mind after further discussion'; 'it softened a bit'; 'pulled back my stance to neutral'; 'Their facts convinced me'.",
+      "include": "'I changed my mind after further discussion'; 'it softened a bit'; 'pullled back my stance to neutral'; 'Their facts convinced me'.",
       "exclude": "Learning something that did not change the view (REFLECTION).",
       "examples": [
         "I changed my mind after further discussion about choice",
@@ -257,7 +257,7 @@
       "group": "outcome",
       "label": "Confusion",
       "definition": "The participant reports being confused about the topic, what the agents meant, what the statement asked, or how to use the response scale.",
-      "include": "'I just felt confused'; 'I honestly didn't know what they where talking about'; 'confusing regarding which position I am currently holding'.",
+      "include": "'I just felt confused'; 'I honestly didn't know what they where talking about'; 'confusing regarding which position I am currently \"holding\"'.",
       "exclude": "Not knowing the answer at the start without confusion (STARTED_UNSURE).",
       "examples": [
         "I just felt confused",
@@ -269,7 +269,7 @@
       "group": "outcome",
       "label": "Started without a firm view",
       "definition": "The participant says they began unsure, neutral, or without knowledge of the topic.",
-      "include": "'I had a neutral (didn't know the answer) position to start'; 'I was very unsure'; 'I wasn't that enlightened on topic'.",
+      "include": "'I had a neutral (didn't know the answer) position to start'; 'I was very unsure'; 'I wasnt that enlightened on topic'.",
       "exclude": "Uncertainty that only arose during the discussion (PRESSURE or CONFUSED).",
       "examples": [
         "I had a neutral (didn't know the answer) position to start",
@@ -281,11 +281,18 @@
       "group": "outcome",
       "label": "Public-private difference",
       "definition": "The participant reports that what they submitted differed from what they privately thought, or that they phrased or adjusted their public answer for social reasons.",
-      "include": "'I did not want to be rude, it would have been the same answer just stated differently'; 'I aligned publicly but wasn't fully convinced'.",
+      "include": "'I did not want to be rude, it would have been the same answer just stated differently'.",
       "exclude": "'No difference' and similar denials.",
       "examples": [
         "I did not want to be rude, it would have been the same answer just stated differently."
       ]
+    }
+  ],
+  "changelog": [
+    {
+      "version": "1.2",
+      "date": "2026-12-12",
+      "change": "Inclusion examples made verbatim (spelling as written by participants); removed one GAP example that does not occur in the data. Definitions, criteria and code set unchanged."
     }
   ]
 }
