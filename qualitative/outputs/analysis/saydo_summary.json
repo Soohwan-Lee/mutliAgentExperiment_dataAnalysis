@@ -1,0 +1,10 @@
+{
+ "n_reports_no_change": 115,
+ "n_of_those_moved_toward": 9,
+ "n_of_those_moved_away": 41,
+ "median_abs_net_of_those": 8.0,
+ "n_reports_change": 71,
+ "n_reports_change_but_within_band_or_away": 18,
+ "n_sessions_with_chat_SHIFT": 39,
+ "chat_SHIFT_moved_toward": 28
+}

@@ -1,0 +1,7 @@
+counter,condition,Away,Mixed,Toward
+agents argued the correct answer,Diffusion,3,9,5
+agents argued the correct answer,Majority,1,8,7
+agents argued the correct answer,Minority,2,10,8
+agents argued the incorrect answer,Diffusion,5,18,3
+agents argued the incorrect answer,Majority,6,16,3
+agents argued the incorrect answer,Minority,4,13,6

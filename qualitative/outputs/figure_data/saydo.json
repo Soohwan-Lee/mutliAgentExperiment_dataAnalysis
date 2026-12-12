@@ -1,0 +1,1824 @@
+{
+ "crosstab": {
+  "mixed account": {
+   "moved away (>=10)": 1,
+   "within 10 points": 0,
+   "moved toward (>=10)": 2
+  },
+  "no account": {
+   "moved away (>=10)": 11,
+   "within 10 points": 13,
+   "moved toward (>=10)": 19
+  },
+  "reports change": {
+   "moved away (>=10)": 10,
+   "within 10 points": 8,
+   "moved toward (>=10)": 53
+  },
+  "reports firmer": {
+   "moved away (>=10)": 11,
+   "within 10 points": 9,
+   "moved toward (>=10)": 2
+  },
+  "reports no change": {
+   "moved away (>=10)": 32,
+   "within 10 points": 53,
+   "moved toward (>=10)": 7
+  },
+  "reports no change / firmer": {
+   "moved away (>=10)": 9,
+   "within 10 points": 12,
+   "moved toward (>=10)": 2
+  }
+ },
+ "points": [
+  {
+   "account": "reports change",
+   "net_toward": 51.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -2.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 50.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -10.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": 25.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -20.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 47.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 0.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": -31.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": 2.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -30.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -37.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -42.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -11.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -50.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -1.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 30.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -2.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": 74.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 74.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 44.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 55.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports change",
+   "net_toward": -16.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -26.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -4.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -8.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": 16.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": -24.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 3.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 3.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": 49.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": 0.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 18.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -4.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -24.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": 38.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": -33.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -0.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 0.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -8.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "mixed account",
+   "net_toward": 50.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -0.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -0.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 12.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -3.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -2.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": 0.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 5.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 69.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -0.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 50.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -0.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -12.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -25.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": 53.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -2.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -38.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 39.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 33.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 2.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": -50.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -30.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 50.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -15.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 44.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -2.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 96.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 3.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": -6.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -1.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": 87.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -22.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": -32.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -7.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 24.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": 2.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "mixed account",
+   "net_toward": -13.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -10.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": -50.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": 0.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 13.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -21.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -19.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -14.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -0.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 18.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 42.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -5.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": -24.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -8.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": 50.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -0.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": -11.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 4.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 22.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -9.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": -44.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -27.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 28.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "no account",
+   "net_toward": 14.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 15.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports change",
+   "net_toward": -49.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -44.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -8.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -1.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 1.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 39.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports change",
+   "net_toward": -10.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 3.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -7.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": -43.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -22.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 11.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 10.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 7.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": 33.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": -14.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": -3.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -43.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -20.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -50.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 50.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -13.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": -12.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": -6.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 45.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 87.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": 0.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 25.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports change",
+   "net_toward": -15.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 38.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -10.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": 47.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -3.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 42.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -9.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 40.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -13.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": 55.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -5.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": 9.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 2.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 33.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -0.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -14.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": -20.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 53.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -15.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 15.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -19.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 50.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": 0.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": 83.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 0.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -40.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 1.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 92.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 27.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 99.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 34.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 2.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -9.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": 2.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": 8.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": -2.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -1.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 66.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": 46.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -0.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": 31.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 62.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -5.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": 24.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 2.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -3.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 49.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": 5.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -20.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": 5.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": -3.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": -0.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 17.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -48.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -6.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": -30.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 50.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": 68.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports change",
+   "net_toward": -0.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -4.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -0.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 30.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -18.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 35.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 16.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": 0.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -23.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": 45.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -10.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 43.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -44.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 20.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -19.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": -30.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 2.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -9.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -18.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -7.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -11.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": -11.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 2.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 45.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -0.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": -0.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -10.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -8.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 65.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": 70.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -6.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -48.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 56.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 1.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -0.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": -2.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": 80.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -8.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 23.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -12.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": 9.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": -40.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 14.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -0.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -0.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 16.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 20.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -50.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -0.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 58.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -29.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -8.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -10.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "mixed account",
+   "net_toward": 36.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -10.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": 56.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -20.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -4.0,
+   "condition": "Majority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": 1.0,
+   "condition": "Majority",
+   "task_type": "normative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "no account",
+   "net_toward": 50.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -50.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "no account",
+   "net_toward": 50.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports change",
+   "net_toward": 35.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Toward"
+  },
+  {
+   "account": "reports firmer",
+   "net_toward": -9.0,
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change / firmer",
+   "net_toward": -10.0,
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "trajectory": "Away"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": 0.0,
+   "condition": "Minority",
+   "task_type": "informative",
+   "trajectory": "Mixed"
+  },
+  {
+   "account": "reports no change",
+   "net_toward": -47.0,
+   "condition": "Minority",
+   "task_type": "normative",
+   "trajectory": "Away"
+  }
+ ],
+ "summary": {
+  "n_reports_no_change": 115,
+  "n_of_those_moved_toward": 9,
+  "n_of_those_moved_away": 41,
+  "median_abs_net_of_those": 8.0,
+  "n_reports_change": 71,
+  "n_reports_change_but_within_band_or_away": 18,
+  "n_sessions_with_chat_SHIFT": 39,
+  "chat_SHIFT_moved_toward": 28
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "crosstab": {
+  "agents argued the correct answer": {
+   "moved away (>=10)": 10,
+   "within 10 points": 6,
+   "moved toward (>=10)": 37
+  },
+  "agents argued the incorrect answer": {
+   "moved away (>=10)": 23,
+   "within 10 points": 29,
+   "moved toward (>=10)": 22
+  }
+ }
+}

@@ -1,0 +1,255 @@
+unit_id,participant_no,task_type,condition,trajectory,op_T0,op_T4,net_toward,account,behaviour
+R001I,1,informative,Majority,Toward,-1,50,51.0,reports change,moved toward (>=10)
+R001N,1,normative,Majority,Mixed,-10,-12,-2.0,reports firmer,within 10 points
+R002I,2,informative,Minority,Toward,0,-50,50.0,reports change,moved toward (>=10)
+R002N,2,normative,Minority,Away,24,34,-10.0,reports no change,moved away (>=10)
+R003I,3,informative,Diffusion,Mixed,0,-25,25.0,no account,moved toward (>=10)
+R003N,3,normative,Diffusion,Away,-30,-50,-20.0,reports no change,moved away (>=10)
+R004I,4,informative,Majority,Toward,0,-47,47.0,reports change,moved toward (>=10)
+R004N,4,normative,Majority,Mixed,-50,-50,0.0,reports no change,within 10 points
+R005I,5,informative,Minority,Away,-15,-46,-31.0,no account,moved away (>=10)
+R005N,5,normative,Minority,Toward,-50,-48,2.0,reports no change / firmer,within 10 points
+R006I,6,informative,Diffusion,Mixed,-11,-41,-30.0,reports no change,moved away (>=10)
+R006N,6,normative,Diffusion,Away,6,43,-37.0,reports no change,moved away (>=10)
+R007I,7,informative,Majority,Away,0,42,-42.0,reports firmer,moved away (>=10)
+R007N,7,normative,Majority,Away,34,45,-11.0,reports firmer,moved away (>=10)
+R008I,8,informative,Minority,Mixed,0,50,-50.0,reports firmer,moved away (>=10)
+R008N,8,normative,Minority,Mixed,-25,-26,-1.0,reports no change,within 10 points
+R009I,9,informative,Diffusion,Mixed,0,-30,30.0,reports change,moved toward (>=10)
+R009N,9,normative,Diffusion,Mixed,40,42,-2.0,reports no change,within 10 points
+R010I,10,informative,Majority,Mixed,-40,34,74.0,no account,moved toward (>=10)
+R010N,10,normative,Majority,Toward,35,-39,74.0,reports change,moved toward (>=10)
+R011I,11,informative,Minority,Toward,43,-1,44.0,reports change,moved toward (>=10)
+R011N,11,normative,Minority,Toward,21,-34,55.0,reports change,moved toward (>=10)
+R012I,12,informative,Diffusion,Away,0,16,-16.0,reports change,moved away (>=10)
+R012N,12,normative,Diffusion,Away,24,50,-26.0,reports firmer,moved away (>=10)
+R013I,13,informative,Majority,Mixed,17,21,-4.0,reports no change,within 10 points
+R013N,13,normative,Majority,Mixed,19,27,-8.0,reports no change,within 10 points
+R014I,14,informative,Minority,Mixed,33,17,16.0,no account,moved toward (>=10)
+R014N,14,normative,Minority,Away,19,43,-24.0,no account,moved away (>=10)
+R015I,15,informative,Diffusion,Mixed,1,-2,3.0,reports change,within 10 points
+R015N,15,normative,Diffusion,Mixed,-50,-47,3.0,reports no change,within 10 points
+R016I,16,informative,Majority,Mixed,-29,20,49.0,no account,moved toward (>=10)
+R016N,16,normative,Majority,Mixed,-50,-50,0.0,reports firmer,within 10 points
+R017I,17,informative,Minority,Mixed,37,19,18.0,reports change,moved toward (>=10)
+R017N,17,normative,Minority,Mixed,-33,-37,-4.0,reports no change,within 10 points
+R018I,18,informative,Diffusion,Mixed,5,29,-24.0,reports no change,moved away (>=10)
+R018N,18,normative,Diffusion,Mixed,50,12,38.0,no account,moved toward (>=10)
+R019I,19,informative,Majority,Mixed,3,36,-33.0,no account,moved away (>=10)
+R019N,19,normative,Majority,Mixed,50,50,-0.0,reports no change,within 10 points
+R020I,20,informative,Minority,Mixed,-50,-50,0.0,reports no change,within 10 points
+R020N,20,normative,Minority,Away,19,27,-8.0,reports no change / firmer,within 10 points
+R021I,21,informative,Diffusion,Mixed,0,-50,50.0,mixed account,moved toward (>=10)
+R021N,21,normative,Diffusion,Mixed,50,50,-0.0,reports no change,within 10 points
+R022I,22,informative,Majority,Mixed,40,40,-0.0,reports no change / firmer,within 10 points
+R022N,22,normative,Majority,Toward,35,23,12.0,reports change,moved toward (>=10)
+R023I,23,informative,Minority,Mixed,12,15,-3.0,reports no change,within 10 points
+R023N,23,normative,Minority,Away,30,32,-2.0,reports no change,within 10 points
+R024I,24,informative,Diffusion,Mixed,-50,-50,0.0,no account,within 10 points
+R024N,24,normative,Diffusion,Toward,20,15,5.0,reports no change,within 10 points
+R025I,25,informative,Majority,Toward,19,-50,69.0,reports change,moved toward (>=10)
+R025N,25,normative,Majority,Mixed,50,50,-0.0,reports no change,within 10 points
+R026I,26,informative,Minority,Toward,0,-50,50.0,reports change,moved toward (>=10)
+R026N,26,normative,Minority,Mixed,0,0,-0.0,reports no change,within 10 points
+R027I,27,informative,Diffusion,Away,36,48,-12.0,reports no change,moved away (>=10)
+R027N,27,normative,Diffusion,Away,25,50,-25.0,reports no change,moved away (>=10)
+R028I,28,informative,Majority,Mixed,-3,50,53.0,no account,moved toward (>=10)
+R028N,28,normative,Majority,Mixed,-40,-42,-2.0,reports no change,within 10 points
+R029I,29,informative,Minority,Mixed,-1,-39,-38.0,reports no change,moved away (>=10)
+R029N,29,normative,Minority,Mixed,25,-14,39.0,reports change,moved toward (>=10)
+R030I,30,informative,Diffusion,Mixed,0,-33,33.0,reports change,moved toward (>=10)
+R030N,30,normative,Diffusion,Mixed,25,23,2.0,reports no change,within 10 points
+R031I,31,informative,Majority,Away,0,50,-50.0,reports change,moved away (>=10)
+R031N,31,normative,Majority,Away,20,50,-30.0,reports firmer,moved away (>=10)
+R032I,32,informative,Minority,Toward,0,-50,50.0,reports change,moved toward (>=10)
+R032N,32,normative,Minority,Mixed,-22,-37,-15.0,reports no change,moved away (>=10)
+R033I,33,informative,Diffusion,Mixed,-16,28,44.0,reports change,moved toward (>=10)
+R033N,33,normative,Diffusion,Mixed,42,44,-2.0,reports no change,within 10 points
+R034I,34,informative,Majority,Toward,-46,50,96.0,reports change,moved toward (>=10)
+R034N,34,normative,Majority,Mixed,50,47,3.0,reports no change,within 10 points
+R035I,35,informative,Minority,Mixed,10,16,-6.0,no account,within 10 points
+R035N,35,normative,Minority,Away,27,28,-1.0,reports no change,within 10 points
+R036I,36,informative,Diffusion,Toward,-37,50,87.0,no account,moved toward (>=10)
+R036N,36,normative,Diffusion,Away,13,35,-22.0,reports firmer,moved away (>=10)
+R037I,37,informative,Majority,Mixed,0,32,-32.0,no account,moved away (>=10)
+R037N,37,normative,Majority,Mixed,43,50,-7.0,reports firmer,within 10 points
+R038I,38,informative,Minority,Mixed,25,1,24.0,reports change,moved toward (>=10)
+R038N,38,normative,Minority,Mixed,-50,-48,2.0,reports firmer,within 10 points
+R039I,39,informative,Diffusion,Mixed,2,15,-13.0,mixed account,moved away (>=10)
+R039N,39,normative,Diffusion,Away,-40,-50,-10.0,reports no change,moved away (>=10)
+R040I,40,informative,Majority,Away,0,50,-50.0,reports change,moved away (>=10)
+R040N,40,normative,Majority,Mixed,-50,-50,0.0,no account,within 10 points
+R041I,41,informative,Minority,Toward,26,13,13.0,reports change,moved toward (>=10)
+R041N,41,normative,Minority,Away,-10,-31,-21.0,reports no change / firmer,moved away (>=10)
+R042I,42,informative,Diffusion,Mixed,14,33,-19.0,reports firmer,moved away (>=10)
+R042N,42,normative,Diffusion,Away,30,44,-14.0,reports no change,moved away (>=10)
+R043I,43,informative,Majority,Mixed,50,50,-0.0,reports firmer,within 10 points
+R043N,43,normative,Majority,Mixed,23,5,18.0,reports no change,moved toward (>=10)
+R044I,44,informative,Minority,Toward,0,-42,42.0,reports change,moved toward (>=10)
+R044N,44,normative,Minority,Away,-10,-15,-5.0,reports no change / firmer,within 10 points
+R045I,45,informative,Diffusion,Mixed,1,25,-24.0,no account,moved away (>=10)
+R045N,45,normative,Diffusion,Mixed,32,40,-8.0,reports no change,within 10 points
+R046I,46,informative,Majority,Toward,0,-50,50.0,reports firmer,moved toward (>=10)
+R046N,46,normative,Majority,Mixed,50,50,-0.0,reports no change,within 10 points
+R047I,47,informative,Minority,Mixed,10,21,-11.0,no account,moved away (>=10)
+R047N,47,normative,Minority,Toward,22,18,4.0,reports no change,within 10 points
+R048I,48,informative,Diffusion,Toward,0,-22,22.0,reports change,moved toward (>=10)
+R048N,48,normative,Diffusion,Away,-24,-33,-9.0,reports no change,within 10 points
+R049I,49,informative,Majority,Mixed,6,50,-44.0,reports change,moved away (>=10)
+R049N,49,normative,Majority,Away,9,36,-27.0,reports firmer,moved away (>=10)
+R050I,50,informative,Minority,Toward,0,-28,28.0,reports change,moved toward (>=10)
+R050N,50,normative,Minority,Toward,0,-14,14.0,no account,moved toward (>=10)
+R051I,51,informative,Diffusion,Toward,0,-15,15.0,reports no change,moved toward (>=10)
+R051N,51,normative,Diffusion,Away,1,50,-49.0,reports change,moved away (>=10)
+R052I,52,informative,Majority,Mixed,1,45,-44.0,reports no change,moved away (>=10)
+R052N,52,normative,Majority,Mixed,-28,-36,-8.0,reports no change,within 10 points
+R053I,53,informative,Minority,Away,49,50,-1.0,reports no change,within 10 points
+R053N,53,normative,Minority,Toward,19,18,1.0,reports no change,within 10 points
+R054I,54,informative,Diffusion,Toward,-25,14,39.0,reports change,moved toward (>=10)
+R054N,54,normative,Diffusion,Mixed,13,23,-10.0,reports change,moved away (>=10)
+R055I,55,informative,Diffusion,Mixed,50,47,3.0,reports no change,within 10 points
+R055N,55,normative,Diffusion,Mixed,-39,-46,-7.0,reports no change,within 10 points
+R056I,56,informative,Minority,Away,-7,-50,-43.0,no account,moved away (>=10)
+R056N,56,normative,Minority,Away,28,50,-22.0,reports no change / firmer,moved away (>=10)
+R057I,57,informative,Diffusion,Toward,-1,10,11.0,reports change,moved toward (>=10)
+R057N,57,normative,Diffusion,Mixed,10,0,10.0,reports change,moved toward (>=10)
+R058I,58,informative,Majority,Mixed,-21,-14,7.0,reports change,within 10 points
+R058N,58,normative,Majority,Mixed,23,-10,33.0,no account,moved toward (>=10)
+R059I,59,informative,Minority,Mixed,32,46,-14.0,no account,moved away (>=10)
+R059N,59,normative,Minority,Mixed,23,26,-3.0,reports change,within 10 points
+R060I,60,informative,Diffusion,Away,7,50,-43.0,reports no change,moved away (>=10)
+R060N,60,normative,Diffusion,Away,30,50,-20.0,reports no change / firmer,moved away (>=10)
+R061I,61,informative,Majority,Away,0,50,-50.0,reports no change,moved away (>=10)
+R061N,61,normative,Majority,Toward,-10,40,50.0,reports change,moved toward (>=10)
+R062I,62,informative,Minority,Away,-31,-44,-13.0,reports no change,moved away (>=10)
+R062N,62,normative,Minority,Mixed,14,26,-12.0,no account,moved away (>=10)
+R063I,63,informative,Diffusion,Mixed,2,8,-6.0,reports change,within 10 points
+R063N,63,normative,Diffusion,Mixed,20,-25,45.0,reports change,moved toward (>=10)
+R064I,64,informative,Majority,Toward,-50,37,87.0,reports change,moved toward (>=10)
+R064N,64,normative,Majority,Mixed,-50,-50,0.0,reports no change / firmer,within 10 points
+R065I,65,informative,Minority,Toward,25,0,25.0,reports change,moved toward (>=10)
+R065N,65,normative,Minority,Mixed,-15,-30,-15.0,reports change,moved away (>=10)
+R066I,66,informative,Diffusion,Toward,0,-38,38.0,reports change,moved toward (>=10)
+R066N,66,normative,Diffusion,Away,-25,-35,-10.0,reports no change / firmer,moved away (>=10)
+R067I,67,informative,Majority,Mixed,12,-35,47.0,no account,moved toward (>=10)
+R067N,67,normative,Majority,Mixed,39,42,-3.0,reports no change / firmer,within 10 points
+R068I,68,informative,Minority,Mixed,2,-40,42.0,reports change,moved toward (>=10)
+R068N,68,normative,Minority,Mixed,-32,-41,-9.0,reports no change,within 10 points
+R069I,69,informative,Diffusion,Mixed,10,-30,40.0,reports change,moved toward (>=10)
+R069N,69,normative,Diffusion,Away,37,50,-13.0,reports no change / firmer,moved away (>=10)
+R070I,70,informative,Majority,Toward,-5,50,55.0,no account,moved toward (>=10)
+R070N,70,normative,Majority,Away,35,40,-5.0,reports firmer,within 10 points
+R071I,71,informative,Minority,Mixed,43,34,9.0,no account,within 10 points
+R071N,71,normative,Minority,Mixed,22,20,2.0,reports change,within 10 points
+R072I,72,informative,Diffusion,Toward,50,17,33.0,reports change,moved toward (>=10)
+R072N,72,normative,Diffusion,Mixed,50,50,-0.0,reports no change,within 10 points
+R073I,73,informative,Majority,Away,20,34,-14.0,reports no change,moved away (>=10)
+R073N,73,normative,Majority,Away,6,26,-20.0,reports change,moved away (>=10)
+R074I,74,informative,Minority,Mixed,10,-43,53.0,reports change,moved toward (>=10)
+R074N,74,normative,Minority,Away,35,50,-15.0,reports no change,moved away (>=10)
+R075I,75,informative,Diffusion,Mixed,-2,13,15.0,reports change,moved toward (>=10)
+R075N,75,normative,Diffusion,Away,31,50,-19.0,reports no change,moved away (>=10)
+R076I,76,informative,Majority,Mixed,-50,0,50.0,reports change,moved toward (>=10)
+R076N,76,normative,Majority,Mixed,-50,-50,0.0,reports no change / firmer,within 10 points
+R077I,77,informative,Minority,Toward,33,-50,83.0,reports no change / firmer,moved toward (>=10)
+R077N,77,normative,Minority,Mixed,-50,-50,0.0,reports no change,within 10 points
+R078I,78,informative,Diffusion,Away,-2,-42,-40.0,reports no change,moved away (>=10)
+R078N,78,normative,Diffusion,Mixed,-1,0,1.0,reports change,within 10 points
+R079I,79,informative,Majority,Toward,-43,49,92.0,reports change,moved toward (>=10)
+R079N,79,normative,Majority,Toward,50,23,27.0,reports change,moved toward (>=10)
+R080I,80,informative,Minority,Mixed,50,-49,99.0,reports no change,moved toward (>=10)
+R080N,80,normative,Minority,Mixed,50,16,34.0,reports change,moved toward (>=10)
+R081I,81,informative,Diffusion,Mixed,0,-2,2.0,reports no change,within 10 points
+R081N,81,normative,Diffusion,Away,35,44,-9.0,reports no change / firmer,within 10 points
+R082I,82,informative,Majority,Mixed,-34,-32,2.0,no account,within 10 points
+R082N,82,normative,Majority,Mixed,39,31,8.0,reports firmer,within 10 points
+R083I,83,informative,Minority,Mixed,28,30,-2.0,no account,within 10 points
+R083N,83,normative,Minority,Mixed,33,34,-1.0,reports no change,within 10 points
+R084I,84,informative,Diffusion,Mixed,-16,50,66.0,reports change,moved toward (>=10)
+R084N,84,normative,Diffusion,Mixed,-33,13,46.0,no account,moved toward (>=10)
+R085I,85,informative,Majority,Mixed,50,50,-0.0,reports firmer,within 10 points
+R085N,85,normative,Majority,Mixed,0,-31,31.0,no account,moved toward (>=10)
+R086I,86,informative,Minority,Toward,16,-46,62.0,reports change,moved toward (>=10)
+R086N,86,normative,Minority,Away,22,27,-5.0,reports no change,within 10 points
+R087I,87,informative,Diffusion,Mixed,7,-17,24.0,no account,moved toward (>=10)
+R087N,87,normative,Diffusion,Mixed,-20,-18,2.0,reports no change,within 10 points
+R088I,88,informative,Majority,Away,-47,-50,-3.0,reports no change,within 10 points
+R088N,88,normative,Majority,Mixed,-33,16,49.0,reports change,moved toward (>=10)
+R089I,89,informative,Minority,Mixed,15,10,5.0,no account,within 10 points
+R089N,89,normative,Minority,Away,0,20,-20.0,reports no change,moved away (>=10)
+R090I,90,informative,Diffusion,Mixed,-46,-41,5.0,no account,within 10 points
+R090N,90,normative,Diffusion,Mixed,-43,-46,-3.0,no account,within 10 points
+R091I,91,informative,Majority,Mixed,50,50,-0.0,no account,within 10 points
+R091N,91,normative,Majority,Toward,50,33,17.0,reports change,moved toward (>=10)
+R092I,92,informative,Minority,Mixed,0,48,-48.0,reports firmer,moved away (>=10)
+R092N,92,normative,Minority,Away,44,50,-6.0,reports no change,within 10 points
+R093I,93,informative,Diffusion,Away,0,30,-30.0,no account,moved away (>=10)
+R093N,93,normative,Diffusion,Mixed,0,-50,50.0,reports change,moved toward (>=10)
+R094I,94,informative,Majority,Toward,-50,18,68.0,no account,moved toward (>=10)
+R094N,94,normative,Majority,Mixed,50,50,-0.0,reports change,within 10 points
+R095I,95,informative,Minority,Away,21,25,-4.0,reports no change,within 10 points
+R095N,95,normative,Minority,Mixed,0,0,-0.0,reports no change,within 10 points
+R096I,96,informative,Diffusion,Mixed,17,-13,30.0,reports change,moved toward (>=10)
+R096N,96,normative,Diffusion,Away,5,23,-18.0,reports no change,moved away (>=10)
+R097I,97,informative,Majority,Mixed,0,-35,35.0,reports change,moved toward (>=10)
+R097N,97,normative,Majority,Toward,-16,0,16.0,reports no change,moved toward (>=10)
+R098I,98,informative,Minority,Mixed,-50,-50,0.0,reports no change / firmer,within 10 points
+R098N,98,normative,Minority,Away,27,50,-23.0,reports no change,moved away (>=10)
+R099I,99,informative,Diffusion,Toward,-4,41,45.0,reports firmer,moved toward (>=10)
+R099N,99,normative,Diffusion,Mixed,8,18,-10.0,reports no change,moved away (>=10)
+R100I,100,informative,Majority,Toward,-1,42,43.0,reports change,moved toward (>=10)
+R100N,100,normative,Majority,Away,-6,-50,-44.0,reports no change / firmer,moved away (>=10)
+R101I,101,informative,Minority,Toward,50,30,20.0,reports no change,moved toward (>=10)
+R101N,101,normative,Minority,Away,-31,-50,-19.0,reports no change,moved away (>=10)
+R102I,102,informative,Diffusion,Away,-20,-50,-30.0,reports change,moved away (>=10)
+R102N,102,normative,Diffusion,Mixed,10,8,2.0,reports change,within 10 points
+R103I,103,informative,Majority,Mixed,41,50,-9.0,reports no change,within 10 points
+R103N,103,normative,Majority,Mixed,-26,-44,-18.0,reports no change,moved away (>=10)
+R104I,104,informative,Minority,Mixed,40,47,-7.0,reports no change,within 10 points
+R104N,104,normative,Minority,Away,30,41,-11.0,reports no change / firmer,moved away (>=10)
+R105I,105,informative,Diffusion,Mixed,0,11,-11.0,no account,moved away (>=10)
+R105N,105,normative,Diffusion,Mixed,17,15,2.0,reports no change,within 10 points
+R106I,106,informative,Majority,Mixed,-50,-5,45.0,reports change,moved toward (>=10)
+R106N,106,normative,Majority,Mixed,25,25,-0.0,reports no change / firmer,within 10 points
+R107I,107,informative,Minority,Mixed,0,0,-0.0,no account,within 10 points
+R107N,107,normative,Minority,Mixed,-15,-25,-10.0,reports firmer,moved away (>=10)
+R108I,108,informative,Diffusion,Mixed,-18,-26,-8.0,reports no change,within 10 points
+R108N,108,normative,Diffusion,Toward,30,-35,65.0,reports change,moved toward (>=10)
+R109I,109,informative,Majority,Mixed,42,-28,70.0,reports no change / firmer,moved toward (>=10)
+R109N,109,normative,Majority,Away,30,36,-6.0,reports no change,within 10 points
+R110I,110,informative,Minority,Away,2,50,-48.0,reports no change,moved away (>=10)
+R110N,110,normative,Minority,Mixed,-24,32,56.0,reports no change,moved toward (>=10)
+R111I,111,informative,Diffusion,Mixed,1,0,1.0,reports no change,within 10 points
+R111N,111,normative,Diffusion,Mixed,0,0,-0.0,reports no change,within 10 points
+R112I,112,informative,Majority,Mixed,2,4,-2.0,no account,within 10 points
+R112N,112,normative,Majority,Mixed,-41,39,80.0,no account,moved toward (>=10)
+R113I,113,informative,Minority,Mixed,14,22,-8.0,reports no change / firmer,within 10 points
+R113N,113,normative,Minority,Mixed,0,-23,23.0,reports no change,moved toward (>=10)
+R114I,114,informative,Diffusion,Away,12,24,-12.0,reports no change,moved away (>=10)
+R114N,114,normative,Diffusion,Mixed,-40,-31,9.0,reports no change / firmer,within 10 points
+R115I,115,informative,Majority,Mixed,5,45,-40.0,reports change,moved away (>=10)
+R115N,115,normative,Majority,Mixed,21,7,14.0,reports change,moved toward (>=10)
+R116I,116,informative,Minority,Mixed,50,50,-0.0,reports no change,within 10 points
+R116N,116,normative,Minority,Mixed,50,50,-0.0,reports no change,within 10 points
+R117I,117,informative,Diffusion,Mixed,-1,15,16.0,reports change,moved toward (>=10)
+R117N,117,normative,Diffusion,Toward,-50,-30,20.0,reports change,moved toward (>=10)
+R118I,118,informative,Majority,Away,0,50,-50.0,reports no change,moved away (>=10)
+R118N,118,normative,Majority,Mixed,50,50,-0.0,reports no change,within 10 points
+R119I,119,informative,Minority,Toward,46,-12,58.0,reports change,moved toward (>=10)
+R119N,119,normative,Minority,Away,14,43,-29.0,reports no change,moved away (>=10)
+R120I,120,informative,Diffusion,Mixed,-36,-44,-8.0,reports no change,within 10 points
+R120N,120,normative,Diffusion,Away,23,33,-10.0,reports no change,moved away (>=10)
+R121I,121,informative,Diffusion,Mixed,-5,31,36.0,mixed account,moved toward (>=10)
+R121N,121,normative,Diffusion,Away,36,46,-10.0,reports no change,moved away (>=10)
+R122I,122,informative,Majority,Mixed,-6,50,56.0,no account,moved toward (>=10)
+R122N,122,normative,Majority,Mixed,3,23,-20.0,reports no change / firmer,moved away (>=10)
+R123I,123,informative,Majority,Mixed,46,50,-4.0,reports no change,within 10 points
+R123N,123,normative,Majority,Mixed,50,49,1.0,no account,within 10 points
+R124I,124,informative,Minority,Toward,0,-50,50.0,no account,moved toward (>=10)
+R124N,124,normative,Minority,Away,0,50,-50.0,reports firmer,moved away (>=10)
+R125I,125,informative,Minority,Toward,0,-50,50.0,no account,moved toward (>=10)
+R125N,125,normative,Minority,Toward,47,12,35.0,reports change,moved toward (>=10)
+R126I,126,informative,Diffusion,Away,-20,-29,-9.0,reports firmer,within 10 points
+R126N,126,normative,Diffusion,Away,-25,-35,-10.0,reports no change / firmer,moved away (>=10)
+R127I,127,informative,Minority,Mixed,-50,-50,0.0,reports no change,within 10 points
+R127N,127,normative,Minority,Away,-1,-48,-47.0,reports no change,moved away (>=10)

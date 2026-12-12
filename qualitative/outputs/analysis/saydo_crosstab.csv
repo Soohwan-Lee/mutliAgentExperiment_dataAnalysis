@@ -1,0 +1,7 @@
+account,moved away (>=10),moved toward (>=10),within 10 points
+mixed account,1,2,0
+no account,11,19,13
+reports change,10,53,8
+reports firmer,11,2,9
+reports no change,32,7,53
+reports no change / firmer,9,2,12

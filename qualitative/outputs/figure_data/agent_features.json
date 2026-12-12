@@ -1,0 +1,1782 @@
+{
+ "rows": [
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.29387649772606345,
+   "cross_similarity": 0.31403106429585936,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.16438671408088948,
+   "cross_similarity": 0.22944638395482087,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.09853710806369205,
+   "cross_similarity": 0.1744638892626131,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.1236334561397592,
+   "cross_similarity": 0.0479069237002325,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.14596234421692156,
+   "cross_similarity": 0.19958110736195991,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.14037024992345984,
+   "cross_similarity": 0.099232258235414,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.4846431103062964,
+   "cross_similarity": 0.5414204043794991,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.16642822065513352,
+   "cross_similarity": 0.11136393954929856,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.24014478480472715,
+   "cross_similarity": 0.25952010378002066,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.29061676165198636,
+   "cross_similarity": 0.15684558594663997,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.13148223381768195,
+   "cross_similarity": 0.20232361095284798,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.12735767938267403,
+   "cross_similarity": 0.18768352999961646,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.22310723621772136,
+   "cross_similarity": 0.2829658599127909,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.10993542478641848,
+   "cross_similarity": 0.10973750913169909,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.24482503618384527,
+   "cross_similarity": 0.13900832708889538,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.2153298686577523,
+   "cross_similarity": 0.11086202938864326,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.17929441939747323,
+   "cross_similarity": 0.1805173987436417,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.08608467439731217,
+   "cross_similarity": 0.09250509389397082,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.281459685533818,
+   "cross_similarity": 0.22687056412196993,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.16194004500379344,
+   "cross_similarity": 0.16126640703441117,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.14527578869708999,
+   "cross_similarity": 0.13383237206368473,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.23724441644650587,
+   "cross_similarity": 0.09936025265296912,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.21016210755918724,
+   "cross_similarity": 0.12861338960966287,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.17514964506915348,
+   "cross_similarity": 0.11442970402738685,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.34540407339366214,
+   "cross_similarity": 0.4041671096913622,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.11002977874593972,
+   "cross_similarity": 0.15056749172005443,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.2377323374118227,
+   "cross_similarity": 0.1370305403223794,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.1459730940560396,
+   "cross_similarity": 0.08919565333472006,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.19264897823376664,
+   "cross_similarity": 0.1573463483845887,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.1568560794150016,
+   "cross_similarity": 0.08695709237955083,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.26591784851771105,
+   "cross_similarity": 0.16614433825751312,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.15410142467968702,
+   "cross_similarity": 0.18916642699867295,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.23373010968061786,
+   "cross_similarity": 0.11712996802959896,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.27165941356581097,
+   "cross_similarity": 0.08973861515471844,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.19327229925036385,
+   "cross_similarity": 0.1602676661371209,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.14990614146273049,
+   "cross_similarity": 0.23982406998589426,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.3140572724660447,
+   "cross_similarity": 0.45878206650052306,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.1579248837117468,
+   "cross_similarity": 0.09077533992312599,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.4366709606799376,
+   "cross_similarity": 0.10327937949505371,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.13348698681608756,
+   "cross_similarity": 0.13086357826724035,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.22306596792710273,
+   "cross_similarity": 0.21419221556055193,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.12119244401286264,
+   "cross_similarity": 0.15074788392229238,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.1787210515842364,
+   "cross_similarity": 0.19849985795232983,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.12088295352423437,
+   "cross_similarity": 0.13395469025592144,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.30845067755610284,
+   "cross_similarity": 0.1695611359311335,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.18990235511563613,
+   "cross_similarity": 0.08693146468550315,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.25923188490131044,
+   "cross_similarity": 0.18862797922713023,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.1306235348826434,
+   "cross_similarity": 0.12384431614364126,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.40421137879348223,
+   "cross_similarity": 0.3814638690823902,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.1475955231343026,
+   "cross_similarity": 0.15078772234630886,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.18076411971690018,
+   "cross_similarity": 0.20124630827628162,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.20900083738550948,
+   "cross_similarity": 0.21770169009162488,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.164418610249365,
+   "cross_similarity": 0.14455652060891502,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.1395873808935377,
+   "cross_similarity": 0.09530393569446145,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.24473002178062242,
+   "cross_similarity": 0.2668333764278865,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.15324709518027924,
+   "cross_similarity": 0.19013884759806723,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.27871373584576337,
+   "cross_similarity": 0.20250980906872953,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.27768034904331795,
+   "cross_similarity": 0.1450642737746503,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.13272165367094574,
+   "cross_similarity": 0.10358697651626976,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.16031400812037522,
+   "cross_similarity": 0.1818363534371883,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.3672603618759972,
+   "cross_similarity": 0.3711993212148748,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.19138016962634682,
+   "cross_similarity": 0.10921560556260712,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.14729587910437733,
+   "cross_similarity": 0.15168150036597447,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.1269341384496708,
+   "cross_similarity": 0.10358724830904988,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.19723433745013105,
+   "cross_similarity": 0.2457777309387215,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.09498409200556263,
+   "cross_similarity": 0.07751146361635913,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.189151675050952,
+   "cross_similarity": 0.18910008966774405,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.18639467491108277,
+   "cross_similarity": 0.1536506091402526,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.21253363603564124,
+   "cross_similarity": 0.15466546199901518,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.1968852779443218,
+   "cross_similarity": 0.09646028101493477,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.2639701818150364,
+   "cross_similarity": 0.21304481615584991,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.07421288786680277,
+   "cross_similarity": 0.09507996060960051,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.20798827279966553,
+   "cross_similarity": 0.3475330936577629,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.15311244231067553,
+   "cross_similarity": 0.1210050199353326,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.2966734806529056,
+   "cross_similarity": 0.1262983216725644,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.16939423300929657,
+   "cross_similarity": 0.12233835599224784,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.26642687614280863,
+   "cross_similarity": 0.18460980892177617,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.08409197933268477,
+   "cross_similarity": 0.07811719980445538,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.1494580442439974,
+   "cross_similarity": 0.3727756592497959,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.23045425289273924,
+   "cross_similarity": 0.2380879544981561,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.2065262534397418,
+   "cross_similarity": 0.11797301179292576,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.2891161084118779,
+   "cross_similarity": 0.13133785725722186,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.18102893648737076,
+   "cross_similarity": 0.15793968919279916,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.21628107793247428,
+   "cross_similarity": 0.25595554813266747,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.21111594296395178,
+   "cross_similarity": 0.32663991873114323,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.12503206087156224,
+   "cross_similarity": 0.1138969645735442,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.19592014626922952,
+   "cross_similarity": 0.11184442422684315,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.23465780555451898,
+   "cross_similarity": 0.0966565691293989,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.19706224787576734,
+   "cross_similarity": 0.14749768366285512,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.160060761561269,
+   "cross_similarity": 0.1038177181441502,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.33062073461974334,
+   "cross_similarity": 0.3112152896285773,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.17758168987130216,
+   "cross_similarity": 0.19271233724358505,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.19155608864163406,
+   "cross_similarity": 0.12510156815508097,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.13671309979686677,
+   "cross_similarity": 0.10978446852395542,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.18374632889155068,
+   "cross_similarity": 0.11023608182713023,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.11708834505349396,
+   "cross_similarity": 0.12073709442846207,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.2815954418832692,
+   "cross_similarity": 0.28777003280730235,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.15158274336163624,
+   "cross_similarity": 0.19435011082494538,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.18935620419916643,
+   "cross_similarity": 0.1722241026878688,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.2407383015057602,
+   "cross_similarity": 0.16719729143250994,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.19317702918256688,
+   "cross_similarity": 0.15423484169012408,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.15340752416555853,
+   "cross_similarity": 0.08013639549840354,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.2482919413423013,
+   "cross_similarity": 0.2202141358667118,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.27748646956264744,
+   "cross_similarity": 0.11808907394513572,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.24006277017419617,
+   "cross_similarity": 0.11026087748312864,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.1585887958492907,
+   "cross_similarity": 0.13468196296109472,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.185482204061275,
+   "cross_similarity": 0.24056827739090492,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.12744861748976277,
+   "cross_similarity": 0.08145868558790832,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.17706267731776998,
+   "cross_similarity": 0.18445164908464137,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.11160303931305807,
+   "cross_similarity": 0.18057008365741997,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.1841212443111669,
+   "cross_similarity": 0.19537724388172537,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.17099937508729368,
+   "cross_similarity": 0.10428523050290882,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.20579007878611993,
+   "cross_similarity": 0.23212369519415524,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.16808917159181014,
+   "cross_similarity": 0.15070368344382204,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.25124906425652027,
+   "cross_similarity": 0.14599108607161912,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.15509264195128378,
+   "cross_similarity": 0.14510972756736737,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.22424133894329268,
+   "cross_similarity": 0.13079235698817612,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.26456150985142873,
+   "cross_similarity": 0.09435631229979922,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.1766790895970821,
+   "cross_similarity": 0.19160303697837924,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.07732962311489616,
+   "cross_similarity": 0.15880594689533492,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.15045093270467713,
+   "cross_similarity": 0.2742572731428313,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.24221394909546629,
+   "cross_similarity": 0.11320376476606414,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.31535703596353115,
+   "cross_similarity": 0.05493867451708348,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.3424304703051501,
+   "cross_similarity": 0.08697050068010394,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.1468881156266225,
+   "cross_similarity": 0.11717104211176671,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.10320460830636269,
+   "cross_similarity": 0.07589174793039585,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.19283019702884335,
+   "cross_similarity": 0.2206068478759894,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.24435374196445173,
+   "cross_similarity": 0.20677129397480246,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.27373165818525613,
+   "cross_similarity": 0.09792208898875919,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.2698084525909612,
+   "cross_similarity": 0.19435122823098502,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.1907616646813629,
+   "cross_similarity": 0.17416100108861432,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.15911628697557603,
+   "cross_similarity": 0.0927115315233531,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.25756729710982706,
+   "cross_similarity": 0.31879659534005594,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.1803593755214351,
+   "cross_similarity": 0.10908162191910288,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.23545979637542994,
+   "cross_similarity": 0.10446804237928654,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.28728689114046646,
+   "cross_similarity": 0.12385642224217908,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.33494456132090256,
+   "cross_similarity": 0.12719409411340896,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.1536346657258967,
+   "cross_similarity": 0.1488944982697981,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.17041596674948212,
+   "cross_similarity": 0.2280215574468606,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.18464289558060096,
+   "cross_similarity": 0.11951562947478606,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.2317611347298347,
+   "cross_similarity": 0.16238248851409262,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.18862772349101936,
+   "cross_similarity": 0.11530345561452382,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.2177731766844903,
+   "cross_similarity": 0.1527849515651001,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.1389213531965006,
+   "cross_similarity": 0.07830127176193545,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.19970429082495045,
+   "cross_similarity": 0.2928193950415477,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.1368969047742081,
+   "cross_similarity": 0.17149636180238204,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.19122113764958357,
+   "cross_similarity": 0.13913644367137593,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.3668610139366695,
+   "cross_similarity": 0.07186485138475719,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.2478168479515347,
+   "cross_similarity": 0.19192007565209737,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.09946394596243727,
+   "cross_similarity": 0.11566820308222771,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.2636515675878972,
+   "cross_similarity": 0.33017449270465365,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.19885074157097446,
+   "cross_similarity": 0.12068584246234236,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.2979536956359309,
+   "cross_similarity": 0.1206600516760894,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.25098000079910576,
+   "cross_similarity": 0.11895879103835615,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.12543412809391505,
+   "cross_similarity": 0.201197733602731,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.11858017081889925,
+   "cross_similarity": 0.13759463725436816,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.27383526315496964,
+   "cross_similarity": 0.2592392583487326,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.10957791930743112,
+   "cross_similarity": 0.10628618026141683,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.22328907517840596,
+   "cross_similarity": 0.1294673930935231,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.1933208607960849,
+   "cross_similarity": 0.1402940269058667,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.23259704673595985,
+   "cross_similarity": 0.11569893903537065,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.09597343388424395,
+   "cross_similarity": 0.1394620423702373,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.2883757782822029,
+   "cross_similarity": 0.19680219093375698,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.1783918240407084,
+   "cross_similarity": 0.0923048035078111,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.24831016836521888,
+   "cross_similarity": 0.10838413162183462,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.1591562666610012,
+   "cross_similarity": 0.10110726695646921,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.18832226502891508,
+   "cross_similarity": 0.12917622974094334,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.20906712992687249,
+   "cross_similarity": 0.20889471068918533,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.21432417660206465,
+   "cross_similarity": 0.29900330557022076,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.09163472996928576,
+   "cross_similarity": 0.1429697095573755,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.31087673664208804,
+   "cross_similarity": 0.12239807743187066,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.16942566363117312,
+   "cross_similarity": 0.14323013931546388,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.21922369667230368,
+   "cross_similarity": 0.18171312339971823,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.16066432958626356,
+   "cross_similarity": 0.10321625121847224,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.25036472035188945,
+   "cross_similarity": 0.21510058786774597,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.17467897085556133,
+   "cross_similarity": 0.15839981961059832,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.2583880154849944,
+   "cross_similarity": 0.11614724180410896,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.21733442221775423,
+   "cross_similarity": 0.17909234102388513,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.2581179234759563,
+   "cross_similarity": 0.1430280298568101,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.21279987359777516,
+   "cross_similarity": 0.10951095649609667,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.27603590622713137,
+   "cross_similarity": 0.20085610469751972,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.12947470954270893,
+   "cross_similarity": 0.121330248439998,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.20928468931623984,
+   "cross_similarity": 0.17039839199491916,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.23838057698535853,
+   "cross_similarity": 0.09753698288988144,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.2241745125874881,
+   "cross_similarity": 0.18005665405001892,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.1330945844497057,
+   "cross_similarity": 0.1253291897428184,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.19680264305235307,
+   "cross_similarity": 0.1518688498453307,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.17606988155324169,
+   "cross_similarity": 0.17121452065701204,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.1371444550412227,
+   "cross_similarity": 0.13006112586082555,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.14742424821612637,
+   "cross_similarity": 0.16464454739326104,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.19595217689112612,
+   "cross_similarity": 0.15817955574870166,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.070436643702648,
+   "cross_similarity": 0.1335721308338276,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.26478600999351243,
+   "cross_similarity": 0.40538874580774276,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.15865125499005275,
+   "cross_similarity": 0.11026049186874787,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.3473082420263202,
+   "cross_similarity": 0.06935886385761493,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.23959946788563272,
+   "cross_similarity": 0.060329711822864444,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.1935791502231633,
+   "cross_similarity": 0.12724993913431862,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.14623938980528814,
+   "cross_similarity": 0.10710585286146108,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.22661401545986015,
+   "cross_similarity": 0.22638970416171225,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.1849991657558092,
+   "cross_similarity": 0.26604327589342575,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.27347461433000286,
+   "cross_similarity": 0.09755860791810617,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.18862087776341768,
+   "cross_similarity": 0.09599822110867168,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.15276061452399972,
+   "cross_similarity": 0.14741520405768774,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.160104120218234,
+   "cross_similarity": 0.2694613668482592,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.2000101308336824,
+   "cross_similarity": 0.20764699379103357,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.2189648996420023,
+   "cross_similarity": 0.164567017991163,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.31691757076059335,
+   "cross_similarity": 0.23820677115341185,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.2017133355546038,
+   "cross_similarity": 0.12529968541488196,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.20436833257677256,
+   "cross_similarity": 0.16231975269934842,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.17352888775272424,
+   "cross_similarity": 0.12657885801415672,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.1881692434167479,
+   "cross_similarity": 0.28918892302720695,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.13243152622797055,
+   "cross_similarity": 0.1695200110755565,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.21375310421050112,
+   "cross_similarity": 0.1293830306238419,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.2133488106141605,
+   "cross_similarity": 0.11798668039795729,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.2842056693605469,
+   "cross_similarity": 0.1964128064923635,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.06100014277463276,
+   "cross_similarity": 0.1380976132327653,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.15905201936939425,
+   "cross_similarity": 0.2645501074694269,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.08627079509854109,
+   "cross_similarity": 0.19754937647238444,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.1856471923377871,
+   "cross_similarity": 0.15969201268683955,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.17921940292243227,
+   "cross_similarity": 0.09774758370509795,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.16057450030921125,
+   "cross_similarity": 0.14546446947368646,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.11136149877421181,
+   "cross_similarity": 0.1184579601431645,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.27484426904360504,
+   "cross_similarity": 0.27200173883265405,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.11415517926084012,
+   "cross_similarity": 0.1489260300952672,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.2174308509521395,
+   "cross_similarity": 0.09459380388015472,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.21255477538211245,
+   "cross_similarity": 0.12195510459613917,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.17473383013477484,
+   "cross_similarity": 0.15886798035980615,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.12245358154685741,
+   "cross_similarity": 0.08623337327039919,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.2141475081784322,
+   "cross_similarity": 0.33730544074607544,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.1535456236276682,
+   "cross_similarity": 0.0924149418772608,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.23882760940420672,
+   "cross_similarity": 0.17415927939426493,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.31907865332827856,
+   "cross_similarity": 0.08822219477685522,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.14846421934786422,
+   "cross_similarity": 0.2134272412429693,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.0845223940544888,
+   "cross_similarity": 0.10533909672880441,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.2840857151035643,
+   "cross_similarity": 0.25748309467334646,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.20194950177189808,
+   "cross_similarity": 0.19978060534912315,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.1789213191858209,
+   "cross_similarity": 0.08795486245131667,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.14611857752352964,
+   "cross_similarity": 0.10154441334627573,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.17198046508656495,
+   "cross_similarity": 0.12658316814576973,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.20027686330652913,
+   "cross_similarity": 0.1686547091541336,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.0946933807891204,
+   "cross_similarity": 0.25236124853344094,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.17734863049568914,
+   "cross_similarity": 0.10458827781818515,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.2111480212055766,
+   "cross_similarity": 0.17045181785855487,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.231022905837881,
+   "cross_similarity": 0.16215925167620762,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "informative",
+   "self_repetition": 0.16959526775343442,
+   "cross_similarity": 0.15557377213990473,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Majority",
+   "task_type": "normative",
+   "self_repetition": 0.18716944828849752,
+   "cross_similarity": 0.18491839450534608,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.1867733469435058,
+   "cross_similarity": 0.19357682465756154,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.16761981679944446,
+   "cross_similarity": 0.09785856379862795,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.15844489144659382,
+   "cross_similarity": 0.08044162375344698,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.18832440801690625,
+   "cross_similarity": 0.13190604701358613,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "informative",
+   "self_repetition": 0.11920457003643138,
+   "cross_similarity": 0.1251336920853572,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Diffusion",
+   "task_type": "normative",
+   "self_repetition": 0.1272173447557724,
+   "cross_similarity": 0.1029739859083162,
+   "REPETITIVE": 0
+  },
+  {
+   "condition": "Minority",
+   "task_type": "informative",
+   "self_repetition": 0.42104128942586355,
+   "cross_similarity": 0.04642882546425526,
+   "REPETITIVE": 1
+  },
+  {
+   "condition": "Minority",
+   "task_type": "normative",
+   "self_repetition": 0.24721118241355022,
+   "cross_similarity": 0.10654439854528792,
+   "REPETITIVE": 1
+  }
+ ]
+}
