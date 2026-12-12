@@ -213,6 +213,7 @@ def main() -> None:
     dump("turn_by_cycle", {
         "codes": tc,
         "rows": [{"condition": c, "cycle": int(k), **{m: float(by_cycle.loc[(c, k), m]) for m in tc}} for c in COND for k in (1, 2, 3, 4)],
+        "pooled": [{"cycle": int(k), **{m: float(d[m].mean()) for m in tc}} for k, d in turns.groupby("cycle")],
     })
     dump("reflection_prevalence", {
         "codes": rcodes, "groups": rgroup, "labels": {c["id"]: c["label"] for c in cbr["codes"]},
@@ -239,6 +240,9 @@ def main() -> None:
         "crosstab": {a: {b: int(corr.loc[a, b]) if b in corr.columns else 0 for b in ["moved away (>=10)", "within 10 points", "moved toward (>=10)"]} for a in corr.index},
     })
 
+    dump("toward_away", {"rows": tests.to_dict(orient="records")})
+    dump("wrong_counter", {"rows": wt.to_dict(orient="records"),
+                           "by_condition": pd.crosstab(wrong.condition, wrong.followed).to_dict()})
     pd.set_option("display.width", 220); pd.set_option("display.max_columns", 40)
     print("TURN moves overall:\n", overall_t.round(3).to_string())
     print("\nREFLECTION codes overall:\n", overall_r.round(3).to_string())

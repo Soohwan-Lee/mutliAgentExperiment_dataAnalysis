@@ -194,9 +194,10 @@ def numbers() -> None:
 
 
 def fmt_p(p: float) -> str:
+    # includes the relation sign, so the text writes $p$\,\val{...}
     if p < 0.001:
-        return "$<$.001"
-    return f"{p:.3f}".lstrip("0")
+        return "$<$\\,.001"
+    return "$=$\\," + f"{p:.3f}".lstrip("0")
 
 
 def codebook_tables() -> None:
