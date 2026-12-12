@@ -1,0 +1,7 @@
+condition,task_type,Away,Mixed-minor,Mixed-still,Mixed-swing,Toward
+Diffusion,informative,8,5,1,21,8
+Diffusion,normative,18,10,3,9,3
+Majority,informative,7,5,4,15,10
+Majority,normative,7,8,9,11,6
+Minority,informative,6,5,3,15,14
+Minority,normative,18,7,4,8,6

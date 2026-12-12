@@ -1,0 +1,7 @@
+condition,task_type,Away,Toward,Mixed
+Diffusion,informative,8,8,27
+Diffusion,normative,18,3,22
+Majority,informative,7,10,24
+Majority,normative,7,6,28
+Minority,informative,6,14,23
+Minority,normative,18,6,19
