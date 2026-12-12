@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import shutil
 from pathlib import Path
 
@@ -35,7 +36,14 @@ def put(key: str, value) -> None:
 
 
 def pct(x: float) -> int:
-    return int(round(100 * float(x)))
+    # Half-up rounding so LaTeX integers match JS Math.round(100 * x) in all figures.
+    return int(math.floor(100 * float(x) + 0.5 + 1e-12))
+
+
+def fmt_or(x: float) -> str:
+    if pd.isna(x):
+        return "--"
+    return f"{x:.1f}" if x < 100 else "$>$\\,100"
 
 
 def esc(s: str) -> str:
@@ -62,9 +70,18 @@ def numbers() -> None:
     put("nTzero", int((s.op_T0 == 0).sum()))
     for sp, n in s.split.value_counts().items():
         put(f"split:{sp}", int(n))
+    turns_with_split = turns.merge(s[["participant_no", "task_type", "split"]], on=["participant_no", "task_type"])
+    for sp, n in turns_with_split.split.value_counts().items():
+        put(f"split:{sp}:turns", int(n))
     inf = s[s.task_type == "informative"]
+    put("nInfSessions", len(inf))
     put("nInfWrongCounter", int((~inf.counter_position_correct.astype(bool)).sum()))
     put("nInfRightCounter", int(inf.counter_position_correct.astype(bool).sum()))
+    tz = json.loads((A / "inf_tzero_summary.json").read_text())
+    put("nInfTzero", tz["n_inf_tzero"])
+    put("nInfWrongTzero", tz["n_wrong_tzero"])
+    put("nInfWrongTzeroFol", tz["n_wrong_tzero_followed"])
+    put("nInfRightTzero", tz["n_right_tzero"])
 
     # Prevalence tables.
     sess = pd.read_csv(A / "session_table.csv")
@@ -98,24 +115,54 @@ def numbers() -> None:
             put(f"refltraj:{c}:{g}", pct(d[c].mean())); put(f"reflntraj:{c}:{g}", int(d[c].sum()))
     for g, d in sess.groupby("trajectory"):
         put(f"ntraj:{g}", len(d))
+    for (t, g), d in sess.groupby(["task_type", "trajectory"]):
+        put(f"ntrajtask:{t}:{g}", len(d))
+        for c in tcodes:
+            put(f"movetrajtask:{c}:{t}:{g}", pct(d[f"any_{c}"].mean()))
+            put(f"movetrajtaskn:{c}:{t}:{g}", int(d[f"any_{c}"].sum()))
+        for c in rcodes:
+            put(f"refltrajtask:{c}:{t}:{g}", pct(d[c].mean()))
+            put(f"refltrajtaskn:{c}:{t}:{g}", int(d[c].sum()))
 
-    # Tests Toward vs Away.
+    # Tests Toward vs Away (pooled Fisher and task-stratified CMH).
     tests = pd.read_csv(A / "tests_toward_vs_away.csv")
     for _, r in tests.iterrows():
         k = r.code.replace("any_", "")
         fam = "move" if r.family.startswith("moves") else "refl"
-        put(f"test:{fam}:{k}:or", f"{r.odds_ratio:.1f}" if r.odds_ratio < 100 else ">100")
+        put(f"test:{fam}:{k}:or", fmt_or(r.odds_ratio))
         put(f"test:{fam}:{k}:p", fmt_p(r.p_bh))
+        if "cmh_or" in r:
+            put(f"cmh:{fam}:{k}:or", fmt_or(r.cmh_or))
+            put(f"cmh:{fam}:{k}:p", fmt_p(r.cmh_p_bh))
+            put(f"cmhraw:{fam}:{k}:p", fmt_p(r.cmh_p))
+
+    tbt = pd.read_csv(A / "tests_toward_vs_away_by_task.csv")
+    for _, r in tbt.iterrows():
+        k = r.code.replace("any_", "")
+        fam = "move" if r.family.startswith("moves") else "refl"
+        put(f"tasktest:{fam}:{k}:{r.task}:or", fmt_or(r.odds_ratio))
+        put(f"tasktest:{fam}:{k}:{r.task}:p", fmt_p(r.p))
+        put(f"tasktest:{fam}:{k}:{r.task}:pbh", fmt_p(r.p_bh))
 
     # Say-do.
     sd = json.loads((A / "saydo_summary.json").read_text())
     for k, v in sd.items():
-        put(f"saydo:{k}", v if not isinstance(v, float) else f"{v:.0f}")
+        if k == "pct_no_change_moved_away":
+            put(f"saydo:{k}", pct(v))
+        else:
+            put(f"saydo:{k}", v if not isinstance(v, float) else f"{v:.0f}")
     ct = pd.read_csv(A / "saydo_crosstab.csv", index_col=0)
     for a in ct.index:
         for b in ct.columns:
             put(f"saydoct:{a}:{b}", int(ct.loc[a, b]))
         put(f"saydorow:{a}", int(ct.loc[a].sum()))
+
+    # Case displacements for quoted sessions (never hand-type numbers).
+    for _, r in sess.iterrows():
+        put(f"case:{r.unit_id}:toward", int(round(r.net_toward)))
+        put(f"case:{r.unit_id}:away", int(round(-r.net_toward)))
+        put(f"case:{r.unit_id}:T0", int(r.op_T0))
+        put(f"case:{r.unit_id}:T4", int(r.op_T4))
 
     # Informational correctness.
     ic = pd.read_csv(A / "informative_correctness_behaviour.csv", index_col=0)
@@ -138,18 +185,52 @@ def numbers() -> None:
     wt = pd.read_csv(A / "tests_wrong_counter_followed.csv")
     for _, r in wt.iterrows():
         k = r.code.replace("any_", "")
-        put(f"wtest:{k}:or", f"{r.odds_ratio:.1f}" if r.odds_ratio < 100 else ">100"); put(f"wtest:{k}:p", fmt_p(r.p_bh))
+        put(f"wtest:{k}:or", fmt_or(r.odds_ratio)); put(f"wtest:{k}:p", fmt_p(r.p_bh))
+        put(f"wtest:{k}:praw", fmt_p(r.p))
         put(f"wtest:{k}:n1", int(r.n1)); put(f"wtest:{k}:n2", int(r.n2))
-    rb = pd.read_csv(A / "robust_wrong_counter_no_cohesion.csv")
-    for _, r in rb.iterrows():
+    put("wtest:N1", int(wt.N1.iloc[0])); put("wtest:N2", int(wt.N2.iloc[0]))
+
+    rt = pd.read_csv(A / "tests_right_counter_followed.csv")
+    for _, r in rt.iterrows():
         k = r.code.replace("any_", "")
-        for f in ["n1", "N1", "n2", "N2"]:
-            put(f"robust:{k}:{f}", int(r[f]))
-        if k != "N":
-            put(f"robust:{k}:p", fmt_p(r.p))
+        put(f"rtest:{k}:n1", int(r.n1)); put(f"rtest:{k}:N1", int(r.N1))
+        put(f"rtest:{k}:n2", int(r.n2)); put(f"rtest:{k}:N2", int(r.N2))
+        put(f"rtest:{k}:pct1", pct(r.n1 / r.N1)); put(f"rtest:{k}:pct2", pct(r.n2 / r.N2))
+        put(f"rtest:{k}:or", fmt_or(r.odds_ratio)); put(f"rtest:{k}:p", fmt_p(r.p)); put(f"rtest:{k}:pbh", fmt_p(r.p_bh))
+
+    for prefix, fname in [
+        ("robust", "robust_wrong_counter_no_cohesion.csv"),
+        ("robust2", "robust_wrong_counter_no_ambiguous.csv"),
+        ("robustnz", "robust_wrong_counter_no_tzero.csv"),
+    ]:
+        rb = pd.read_csv(A / fname)
+        for _, r in rb.iterrows():
+            k = r.code.replace("any_", "")
+            for f in ["n1", "N1", "n2", "N2"]:
+                put(f"{prefix}:{k}:{f}", int(r[f]))
+            if k != "N":
+                put(f"{prefix}:{k}:or", fmt_or(r.odds_ratio))
+                put(f"{prefix}:{k}:p", fmt_p(r.p))
+                put(f"{prefix}:{k}:pbh", fmt_p(r.p_bh))
+
     for k, v in json.loads((A / "wrong_counter_ask_not_unsure.json").read_text()).items():
         put(f"asknotunsure:{k}", v)
-    put("wtest:N1", int(wt.N1.iloc[0])); put("wtest:N2", int(wt.N2.iloc[0]))
+
+    devex = pd.read_csv(A / "dev_excluded_check.csv")
+    for _, r in devex.iterrows():
+        k = r.code.replace("any_", "")
+        if "cmh_p_bh" in r and pd.notna(r.cmh_p_bh):
+            put(f"devex:{k}:or", fmt_or(r.cmh_or))
+            put(f"devex:{k}:p", fmt_p(r.cmh_p_bh))
+        else:
+            put(f"devex:{k}:or", fmt_or(r.odds_ratio))
+            put(f"devex:{k}:p", fmt_p(r.p))
+
+    cc = json.loads((A / "corpus_checks.json").read_text())
+    put("c1:CONCEDE:n", cc["c1_CONCEDE_n"])
+    put("c1:PROBE:n", cc["c1_PROBE_n"])
+    put("c1:SCOPE:n", cc["c1_SCOPE_n"])
+    put("nMissingTurnSessions", cc["n_sessions_not_4_turns"])
 
     # Agent-side features.
     fc = pd.read_csv(A / "agent_features_by_condition.csv", index_col=[0, 1])

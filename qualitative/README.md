@@ -13,7 +13,7 @@ Everything here starts from `refined_data/FINAL_*` and keeps only `participant_n
 |---|---|---|
 | 1 | `src/01_build_corpus.py` | `data/sessions.csv`, `data/reflections.csv`, `data/turns.csv`, `data/participants.csv` |
 | 2 | `src/02_trajectories.py` | trajectory groups (identical to CHI '26) + descriptive sub-profiles |
-| 3 | `src/03_split_samples.py` | dev (64) / val (64) / rest (126) sessions, stratified, seed 20261212 |
+| 3 | `src/03_split_samples.py` | dev (64, 56 participants) / val (64, 32 participants, disjoint from dev) / rest (126), seed 20261212 |
 | 4 | `src/04_llm_code.py` | LLM codes per unit, cached in `outputs/llm_raw/<codebook>_v<ver>/<run>/` |
 | 5 | `src/05_aggregate.py` | majority labels, run-to-run alpha, cross-model kappa, evidence check |
 | 6 | `src/06_validation_package.py` | blind human-coding workbooks in `validation/` (no LLM output) |

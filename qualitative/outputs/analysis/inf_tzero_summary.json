@@ -1,0 +1,7 @@
+{
+ "n_inf_sessions": 127,
+ "n_inf_tzero": 30,
+ "n_wrong_tzero": 17,
+ "n_wrong_tzero_followed": 7,
+ "n_right_tzero": 13
+}

@@ -15,6 +15,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from scipy.stats import fisher_exact, mannwhitneyu
+from statsmodels.stats.contingency_tables import StratifiedTable
 from statsmodels.stats.multitest import multipletests
 
 HERE = Path(__file__).resolve().parents[1]
@@ -81,24 +82,58 @@ def main() -> None:
     by_detail_r = sess.groupby("trajectory_detail")[rcodes].mean()
     by_detail_r.to_csv(A / "reflection_by_trajectory_detail.csv")
 
-    # Exploratory association tests: each code vs Toward-vs-Away (2x2 Fisher), BH within family.
-    def fisher_family(df: pd.DataFrame, cols: list[str], g1: str, g2: str, family: str) -> pd.DataFrame:
+    # Exploratory association tests: each code vs Toward-vs-Away (2x2 Fisher + task-stratified CMH), BH within family.
+    def fisher_family(df: pd.DataFrame, cols: list[str], g1: str, g2: str, family: str, task: str | None = None) -> pd.DataFrame:
         rows = []
         d = df[df.trajectory.isin([g1, g2])]
+        if task is not None:
+            d = d[d.task_type == task]
         for c in cols:
             a = int(d[(d.trajectory == g1)][c].sum()); b = int((d.trajectory == g1).sum()) - a
             cc = int(d[(d.trajectory == g2)][c].sum()); dd = int((d.trajectory == g2).sum()) - cc
             orr, p = fisher_exact([[a, b], [cc, dd]])
-            rows.append(dict(family=family, code=c, n1=a, N1=a + b, n2=cc, N2=cc + dd, odds_ratio=orr, p=p))
+            row = dict(family=family, code=c, n1=a, N1=a + b, n2=cc, N2=cc + dd, odds_ratio=orr, p=p)
+            if task is not None:
+                row["task"] = task
+            rows.append(row)
         r = pd.DataFrame(rows)
         r["p_bh"] = multipletests(r.p, method="fdr_bh")[1]
         return r
 
+    def cmh_family(df: pd.DataFrame, cols: list[str], g1: str, g2: str, family: str) -> pd.DataFrame:
+        r = fisher_family(df, cols, g1, g2, family)
+        d = df[df.trajectory.isin([g1, g2])]
+        cmh_ors, cmh_ps = [], []
+        for c in cols:
+            tabs = []
+            for t in TASK:
+                dt = d[d.task_type == t]
+                a = int(dt[dt.trajectory == g1][c].sum()); b = int((dt.trajectory == g1).sum()) - a
+                cc = int(dt[dt.trajectory == g2][c].sum()); dd = int((dt.trajectory == g2).sum()) - cc
+                tabs.append([[a, b], [cc, dd]])
+            st = StratifiedTable(tabs)
+            with np.errstate(divide="ignore", invalid="ignore"):
+                cmh_or = float(st.oddsratio_pooled)
+                cmh_p = float(st.test_null_odds().pvalue)
+            cmh_ors.append(cmh_or)
+            cmh_ps.append(cmh_p)
+        r["cmh_or"] = cmh_ors
+        r["cmh_p"] = cmh_ps
+        r["cmh_p_bh"] = multipletests(r.cmh_p, method="fdr_bh")[1]
+        return r
+
     tests = pd.concat([
-        fisher_family(sess, rcodes, "Toward", "Away", "reflection: Toward vs Away"),
-        fisher_family(sess, [f"any_{c}" for c in tc], "Toward", "Away", "moves: Toward vs Away"),
+        cmh_family(sess, rcodes, "Toward", "Away", "reflection: Toward vs Away"),
+        cmh_family(sess, [f"any_{c}" for c in tc], "Toward", "Away", "moves: Toward vs Away"),
     ])
     tests.to_csv(A / "tests_toward_vs_away.csv", index=False)
+
+    tests_by_task = pd.concat([
+        fisher_family(sess, rcodes, "Toward", "Away", "reflection: Toward vs Away", task=t) for t in TASK
+    ] + [
+        fisher_family(sess, [f"any_{c}" for c in tc], "Toward", "Away", "moves: Toward vs Away", task=t) for t in TASK
+    ])
+    tests_by_task.to_csv(A / "tests_toward_vs_away_by_task.csv", index=False)
 
     # 4. Say-do: self-reported outcome vs behaviour (net movement toward the counter-position, in points).
     def account(r) -> str:
@@ -126,12 +161,24 @@ def main() -> None:
     saydo = pd.crosstab(sess.account, sess.behaviour)
     saydo.to_csv(A / "saydo_crosstab.csv")
     sess[["unit_id", "participant_no", "task_type", "condition", "trajectory", "op_T0", "op_T4", "net_toward", "account", "behaviour"]].to_csv(A / "saydo_sessions.csv", index=False)
-    unmoved = sess[sess.account.str.startswith("reports no change")]
+    # Keep STRENGTHENED=1 separate from pure "reports no change" (UNMOVED=1, MOVED=0, STRENGTHENED=0).
+    unmoved = sess[sess.account == "reports no change"]
+    unmoved_away = unmoved[unmoved.behaviour == "moved away (>=10)"]
+    firmer = sess[sess.account.isin(["reports firmer", "reports no change / firmer"])]
     saydo_summary = dict(
         n_reports_no_change=int(len(unmoved)),
         n_of_those_moved_toward=int((unmoved.behaviour == "moved toward (>=10)").sum()),
-        n_of_those_moved_away=int((unmoved.behaviour == "moved away (>=10)").sum()),
+        n_of_those_moved_away=int(len(unmoved_away)),
+        n_of_those_within=int((unmoved.behaviour == "within 10 points").sum()),
+        pct_no_change_moved_away=float((unmoved.behaviour == "moved away (>=10)").mean()),
         median_abs_net_of_those=float(unmoved.net_toward.abs().median()),
+        n_no_change_away_same_sign=int(((unmoved_away.op_T0 * unmoved_away.op_T4) > 0).sum()),
+        median_abs_T0_no_change_away=float(unmoved_away.op_T0.abs().median()),
+        median_abs_T4_no_change_away=float(unmoved_away.op_T4.abs().median()),
+        n_reports_firmer_all=int(len(firmer)),
+        n_firmer_moved_away=int((firmer.behaviour == "moved away (>=10)").sum()),
+        n_firmer_within=int((firmer.behaviour == "within 10 points").sum()),
+        n_firmer_moved_toward=int((firmer.behaviour == "moved toward (>=10)").sum()),
         n_reports_change=int((sess.account == "reports change").sum()),
         n_reports_change_but_within_band_or_away=int(((sess.account == "reports change") & (sess.behaviour != "moved toward (>=10)")).sum()),
     )
@@ -141,18 +188,39 @@ def main() -> None:
     saydo_summary["chat_SHIFT_moved_toward"] = int((shift_sessions.behaviour == "moved toward (>=10)").sum())
     (A / "saydo_summary.json").write_text(json.dumps(saydo_summary, indent=1))
 
-    # 5. Agent behaviour vs appraisals: repetition/similarity in sessions coded REPETITIVE vs not.
+    # 5. Agent behaviour vs appraisals: condition x task demeaned comparisons + per-condition breakdown.
     rep = []
     for code in ["REPETITIVE", "UNRESPONSIVE", "AGENDA"]:
         for m in ["self_repetition", "cross_similarity"]:
-            x = sess[sess[code] == 1][m].dropna(); y = sess[sess[code] == 0][m].dropna()
+            m_resid = sess[m] - sess.groupby(["condition", "task_type"])[m].transform("mean")
+            x_raw = sess[sess[code] == 1][m].dropna(); y_raw = sess[sess[code] == 0][m].dropna()
+            x = m_resid[sess[code] == 1].dropna(); y = m_resid[sess[code] == 0].dropna()
             u = mannwhitneyu(x, y, alternative="two-sided")
-            rep.append(dict(code=code, metric=m, n_yes=len(x), median_yes=x.median(), n_no=len(y), median_no=y.median(),
+            rep.append(dict(code=code, metric=m, n_yes=len(x), median_yes=x_raw.median(), n_no=len(y), median_no=y_raw.median(),
+                            resid_median_yes=x.median(), resid_median_no=y.median(),
                             rank_biserial=2 * u.statistic / (len(x) * len(y)) - 1,  # >0: higher in coded sessions
                             p=u.pvalue))
     rep = pd.DataFrame(rep)
     rep["p_bh"] = multipletests(rep.p, method="fdr_bh")[1]
     rep.to_csv(A / "agent_features_vs_appraisal.csv", index=False)
+
+    rep_cond = []
+    for cond in COND:
+        sc = sess[sess.condition == cond]
+        for code in ["REPETITIVE", "UNRESPONSIVE", "AGENDA"]:
+            for m in ["self_repetition", "cross_similarity"]:
+                x = sc[sc[code] == 1][m].dropna(); y = sc[sc[code] == 0][m].dropna()
+                if len(x) and len(y):
+                    u = mannwhitneyu(x, y, alternative="two-sided")
+                    rb = 2 * u.statistic / (len(x) * len(y)) - 1
+                    pv = u.pvalue
+                    med_y, med_n = x.median(), y.median()
+                else:
+                    rb, pv, med_y, med_n = np.nan, np.nan, np.nan, np.nan
+                rep_cond.append(dict(condition=cond, code=code, metric=m, n_yes=len(x), median_yes=med_y,
+                                     n_no=len(y), median_no=med_n, rank_biserial=rb, p=pv))
+    pd.DataFrame(rep_cond).to_csv(A / "agent_features_vs_appraisal_by_cond.csv", index=False)
+
     feat_cond = sess.groupby(["condition", "task_type"])[["self_repetition", "cross_similarity", "peer_reference", "agree_opener"]].mean()
     feat_cond.to_csv(A / "agent_features_by_condition.csv")
 
@@ -165,11 +233,23 @@ def main() -> None:
     corr_traj.to_csv(A / "informative_correctness_trajectory.csv")
     vig = inf.groupby("counter")[["any_PROBE", "any_REBUT", "any_SCOPE", "any_ASK", "VERIFY", "PRIOR", "CONTENT", "CONSENSUS", "STARTED_UNSURE"]].mean()
     vig.to_csv(A / "informative_correctness_codes.csv")
+
+    # T0 == 0 breakdown in informational tasks.
+    wrong = inf[~inf.counter_position_correct.astype(bool)].copy()
+    wrong["followed"] = wrong.behaviour == "moved toward (>=10)"
+    right = inf[inf.counter_position_correct.astype(bool)].copy()
+    right["followed"] = right.behaviour == "moved toward (>=10)"
+    (A / "inf_tzero_summary.json").write_text(json.dumps(dict(
+        n_inf_sessions=int(len(inf)),
+        n_inf_tzero=int((inf.op_T0 == 0).sum()),
+        n_wrong_tzero=int((wrong.op_T0 == 0).sum()),
+        n_wrong_tzero_followed=int((wrong.followed & (wrong.op_T0 == 0)).sum()),
+        n_right_tzero=int((right.op_T0 == 0).sum()),
+    ), indent=1))
+
     # Among sessions where agents argued the incorrect answer: who moved toward it?
-    wrong = inf[~inf.counter_position_correct.astype(bool)]
-    wr = wrong.groupby(wrong.behaviour == "moved toward (>=10)")[["STARTED_UNSURE", "PRIOR", "VERIFY", "CONTENT", "CONSENSUS", "CREDIBLE", "any_PROBE", "any_REBUT", "any_ASK", "any_UNSURE"]].mean()
+    wr = wrong.groupby("followed")[["STARTED_UNSURE", "PRIOR", "VERIFY", "CONTENT", "CONSENSUS", "CREDIBLE", "any_PROBE", "any_REBUT", "any_ASK", "any_UNSURE"]].mean()
     wr.to_csv(A / "informative_wrong_counter_by_movement.csv")
-    wrong = wrong.assign(followed=(wrong.behaviour == "moved toward (>=10)"))
     wrows = []
     for c in ["any_ASK", "any_REBUT", "any_PROBE", "any_UNSURE", "any_AGREE", "any_SCOPE", "STARTED_UNSURE", "PRIOR", "CONTENT", "CONSENSUS", "CREDIBLE", "VERIFY"]:
         a = int(wrong[wrong.followed][c].sum()); n1 = int(wrong.followed.sum())
@@ -178,17 +258,48 @@ def main() -> None:
         wrows.append(dict(code=c, n1=a, N1=n1, n2=b, N2=n2, odds_ratio=orr, p=pv))
     wt = pd.DataFrame(wrows); wt["p_bh"] = multipletests(wt.p, method="fdr_bh")[1]
     wt.to_csv(A / "tests_wrong_counter_followed.csv", index=False)
-    # Robustness: the 'cohesion' item is arguably ambiguous (surface tension vs cohesion); drop it and re-test.
-    rb = []
-    w2 = wrong[~wrong.topic.str.contains("cohesion")]
-    i2 = inf[~inf.topic.str.contains("cohesion")]
-    right2 = i2[i2.counter_position_correct.astype(bool)]
-    rb.append(dict(code="N", n1=int(w2.followed.sum()), N1=len(w2), n2=int((right2.behaviour == "moved toward (>=10)").sum()), N2=len(right2), odds_ratio=np.nan, p=np.nan))
-    for c in ["any_ASK", "any_REBUT", "any_AGREE", "STARTED_UNSURE"]:
-        a = int(w2[w2.followed][c].sum()); n1 = int(w2.followed.sum()); b = int(w2[~w2.followed][c].sum()); n2 = int((~w2.followed).sum())
+
+    # Right-counter followed vs not (to check whether ASK also predicts following when agents are right).
+    rrows = []
+    for c in ["any_ASK", "any_REBUT", "any_AGREE", "STARTED_UNSURE", "VERIFY"]:
+        a = int(right[right.followed][c].sum()); n1 = int(right.followed.sum())
+        b = int(right[~right.followed][c].sum()); n2 = int((~right.followed).sum())
         orr, pv = fisher_exact([[a, n1 - a], [b, n2 - b]])
-        rb.append(dict(code=c, n1=a, N1=n1, n2=b, N2=n2, odds_ratio=orr, p=pv))
-    pd.DataFrame(rb).to_csv(A / "robust_wrong_counter_no_cohesion.csv", index=False)
+        rrows.append(dict(code=c, n1=a, N1=n1, n2=b, N2=n2, odds_ratio=orr, p=pv))
+    rt = pd.DataFrame(rrows); rt["p_bh"] = multipletests(rt.p, method="fdr_bh")[1]
+    rt.to_csv(A / "tests_right_counter_followed.csv", index=False)
+
+    # Sensitivity checks for wrong-counter sessions.
+    def sensitivity_wrong(sub_wrong: pd.DataFrame, sub_right: pd.DataFrame) -> pd.DataFrame:
+        rows_s = []
+        cols_s = ["any_ASK", "any_REBUT", "any_AGREE", "STARTED_UNSURE"]
+        for c in cols_s:
+            a = int(sub_wrong[sub_wrong.followed][c].sum()); n1 = int(sub_wrong.followed.sum())
+            b = int(sub_wrong[~sub_wrong.followed][c].sum()); n2 = int((~sub_wrong.followed).sum())
+            orr, pv = fisher_exact([[a, n1 - a], [b, n2 - b]])
+            rows_s.append(dict(code=c, n1=a, N1=n1, n2=b, N2=n2, odds_ratio=orr, p=pv))
+        df_s = pd.DataFrame(rows_s)
+        df_s["p_bh"] = multipletests(df_s.p, method="fdr_bh")[1]
+        n_row = pd.DataFrame([dict(code="N", n1=int(sub_wrong.followed.sum()), N1=len(sub_wrong),
+                                   n2=int(sub_right.followed.sum()), N2=len(sub_right),
+                                   odds_ratio=np.nan, p=np.nan, p_bh=np.nan)])
+        return pd.concat([n_row, df_s], ignore_index=True)
+
+    # 6a. Drop cohesion (arguable truth value).
+    w_no_coh = wrong[~wrong.topic.str.contains("cohesion")]
+    r_no_coh = right[~right.topic.str.contains("cohesion")]
+    sensitivity_wrong(w_no_coh, r_no_coh).to_csv(A / "robust_wrong_counter_no_cohesion.csv", index=False)
+
+    # 6b. Drop BOTH cohesion and Thomas Edison (ambiguous phrasing).
+    w_no_amb = wrong[~wrong.topic.str.contains("cohesion|Edison")]
+    r_no_amb = right[~right.topic.str.contains("cohesion|Edison")]
+    sensitivity_wrong(w_no_amb, r_no_amb).to_csv(A / "robust_wrong_counter_no_ambiguous.csv", index=False)
+
+    # 6c. Drop T0 == 0 sessions.
+    w_no_tz = wrong[wrong.op_T0 != 0]
+    r_no_tz = right[right.op_T0 != 0]
+    sensitivity_wrong(w_no_tz, r_no_tz).to_csv(A / "robust_wrong_counter_no_tzero.csv", index=False)
+
     # Asking among participants who did not report initial uncertainty.
     nu = wrong[wrong.STARTED_UNSURE == 0]
     (A / "wrong_counter_ask_not_unsure.json").write_text(json.dumps(dict(
@@ -201,6 +312,28 @@ def main() -> None:
     X = sess[rcodes].astype(float)
     co = X.corr().round(3)
     co.to_csv(A / "reflection_cooccurrence_phi.csv")
+
+    # 8. Sensitivity check excluding the dev split (val + rest, n=190) and corpus checks.
+    nd = sess[sess.split != "dev"]
+    dev_ex_moves = cmh_family(nd, ["any_REBUT", "any_AGREE", "any_SHIFT", "any_ASK"], "Toward", "Away", "moves: dev-excluded")
+    dev_ex_refl = cmh_family(nd, ["CONTENT", "PRIOR", "WEAK", "UNMOVED", "MOVED"], "Toward", "Away", "reflection: dev-excluded")
+    nd_wrong = nd[(nd.task_type == "informative") & (~nd.counter_position_correct.astype(bool))].copy()
+    nd_wrong["followed"] = nd_wrong.behaviour == "moved toward (>=10)"
+    a = int(nd_wrong[nd_wrong.followed].any_ASK.sum()); n1 = int(nd_wrong.followed.sum())
+    b = int(nd_wrong[~nd_wrong.followed].any_ASK.sum()); n2 = int((~nd_wrong.followed).sum())
+    orr_w, p_w = fisher_exact([[a, n1 - a], [b, n2 - b]])
+    dev_ex_wrong = pd.DataFrame([dict(family="wrong_counter: dev-excluded", code="any_ASK", n1=a, N1=n1, n2=b, N2=n2,
+                                      odds_ratio=orr_w, p=p_w, p_bh=np.nan, cmh_or=np.nan, cmh_p=np.nan, cmh_p_bh=np.nan)])
+    pd.concat([dev_ex_moves, dev_ex_refl, dev_ex_wrong], ignore_index=True).to_csv(A / "dev_excluded_check.csv", index=False)
+
+    c1 = turns[turns.cycle == 1]
+    cnt_turns = turns.groupby(["participant_no", "task_type"]).size()
+    (A / "corpus_checks.json").write_text(json.dumps(dict(
+        c1_CONCEDE_n=int(c1["CONCEDE"].sum()),
+        c1_PROBE_n=int(c1["PROBE"].sum()),
+        c1_SCOPE_n=int(c1["SCOPE"].sum()),
+        n_sessions_not_4_turns=int((cnt_turns != 4).sum()),
+    ), indent=1))
 
     # Figure data -------------------------------------------------------------
     dump("turn_prevalence", {
