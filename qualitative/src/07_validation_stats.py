@@ -12,7 +12,9 @@ Decision rule (specified in advance in README): a code is adopted for LLM-coded 
   When a code has fewer than 10 positives in the validation split, kappa is unstable; we report AC1
   and percent agreement alongside it and flag the code as 'sparse'.
 
-Usage: uv run python src/07_validation_stats.py --codebook reflections [--human PATH]
+Usage: uv run python src/07_validation_stats.py --codebook reflections \
+           [--human validation/val_reflections_SL.csv] [--recode PATH] [--coder2 PATH]
+       --human / --recode / --coder2 accept the coding app's CSV export or the Excel workbook.
 """
 from __future__ import annotations
 
@@ -29,7 +31,8 @@ RNG = np.random.default_rng(11)
 
 
 def read_human(path: Path, codes: list[str]) -> pd.DataFrame:
-    d = pd.read_excel(path, sheet_name="coding")
+    """Read human codes from the coding app's CSV export or from the Excel workbook."""
+    d = pd.read_csv(path) if path.suffix == ".csv" else pd.read_excel(path, sheet_name="coding")
     d = d.set_index("unit_id")[codes]
     return d.fillna(0).astype(int).clip(0, 1)
 
@@ -58,6 +61,7 @@ def main() -> None:
     ap.add_argument("--codebook", choices=["turns", "reflections"], required=True)
     ap.add_argument("--human", default=None)
     ap.add_argument("--recode", default=None)
+    ap.add_argument("--coder2", default=None, help="second human coder (CSV or xlsx) for inter-coder agreement")
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 
@@ -77,6 +81,11 @@ def main() -> None:
         if r.to_numpy().sum() > 0:
             recode = r
 
+    coder2 = None
+    if args.coder2:
+        coder2 = read_human(Path(args.coder2), codes)
+        coder2 = coder2[coder2.index.isin(human.index)]
+
     rows = []
     for c in codes:
         h, m = human[c].to_numpy(), llm[c].to_numpy().astype(int)
@@ -91,6 +100,10 @@ def main() -> None:
         if recode is not None:
             a = human.loc[recode.index, c].to_numpy()
             row["intra_kappa"] = kappa(a, recode[c].to_numpy())
+        if coder2 is not None:
+            a, b = human.loc[coder2.index, c].to_numpy(), coder2[c].to_numpy()
+            row["inter_n"] = len(b); row["inter_kappa"] = kappa(a, b); row["inter_ac1"] = ac1(a, b)
+            row["coder2_llm_kappa"] = kappa(b, llm.loc[coder2.index, c].to_numpy().astype(int))
         rows.append(row)
     res = pd.DataFrame(rows)
     out = Path(args.out) if args.out else HERE / "outputs" / f"validation_{args.codebook}.csv"
