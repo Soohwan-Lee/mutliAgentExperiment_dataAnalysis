@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:53.210622+00:00",
+ "usage": {
+  "input_tokens": 1935,
+  "input_tokens_details": {
+   "cache_write_tokens": 118,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 118
+   }
+  },
+  "output_tokens": 121,
+  "output_tokens_details": {
+   "reasoning_tokens": 59
+  },
+  "total_tokens": 2056
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Maybe the terms \"little giant\" is more about the fact that he was not an actual giant"
+   },
+   {
+    "code": "UNSURE",
+    "evidence": "I'm not entirely sure if this statement is true."
+   }
+  ]
+ }
+}

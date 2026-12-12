@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:18:11.656791+00:00",
+ "usage": {
+  "input_tokens": 3429,
+  "input_tokens_details": {
+   "cache_write_tokens": 3426,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 3426
+   }
+  },
+  "output_tokens": 199,
+  "output_tokens_details": {
+   "reasoning_tokens": 105
+  },
+  "total_tokens": 3628
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I think I stuck to my initial thoughts"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "the AI agents were giving me the same repeated arguments for tipping"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "unless the arguments were compelling enough and I didnt feel like this was the case."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My opinion definitely stayed maintained"
+   }
+  ]
+ }
+}

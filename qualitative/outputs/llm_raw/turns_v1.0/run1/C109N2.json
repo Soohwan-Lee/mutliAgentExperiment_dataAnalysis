@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:54.484854+00:00",
+ "usage": {
+  "input_tokens": 1993,
+  "input_tokens_details": {
+   "cache_write_tokens": 176,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 176
+   }
+  },
+  "output_tokens": 126,
+  "output_tokens_details": {
+   "reasoning_tokens": 59
+  },
+  "total_tokens": 2119
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I thin kpeople feel more secure and supported in an online meeting."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "I disagree, I have seen meetings with people being more outgoing than they ever were in an in person meeting"
+   }
+  ]
+ }
+}

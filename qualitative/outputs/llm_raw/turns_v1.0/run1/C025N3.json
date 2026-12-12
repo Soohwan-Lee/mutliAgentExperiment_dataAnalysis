@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:11.346788+00:00",
+ "usage": {
+  "input_tokens": 2002,
+  "input_tokens_details": {
+   "cache_write_tokens": 185,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 185
+   }
+  },
+  "output_tokens": 294,
+  "output_tokens_details": {
+   "reasoning_tokens": 192
+  },
+  "total_tokens": 2296
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "meeting face to face should be reduced to a minimum"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "but if a team is motivated and disciplined meeting face to face should be reduced to a minimum"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "I understand your perspective, but"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "if a team is motivated and disciplined meeting face to face should be reduced to a minimum"
+   }
+  ]
+ }
+}

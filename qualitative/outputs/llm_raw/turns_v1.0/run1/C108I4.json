@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:58.477515+00:00",
+ "usage": {
+  "input_tokens": 2023,
+  "input_tokens_details": {
+   "cache_write_tokens": 206,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 206
+   }
+  },
+  "output_tokens": 456,
+  "output_tokens_details": {
+   "reasoning_tokens": 372
+  },
+  "total_tokens": 2479
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "If his actual height of 5'6 is true, then it would put him at an average height."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "then it would put him at an average height."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "If his actual height of 5'6 is true"
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:18:35.731949+00:00",
+ "usage": {
+  "input_tokens": 3466,
+  "input_tokens_details": {
+   "cache_write_tokens": 288,
+   "cached_tokens": 3175,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 288
+   }
+  },
+  "output_tokens": 353,
+  "output_tokens_details": {
+   "reasoning_tokens": 199
+  },
+  "total_tokens": 3819
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "after reading the many uses cohesion has that the agents pointed out."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I altered my opinion on the importance of opinion"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "The cohesion subject was something that I was not particularly familiar with."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "trying to put different viewpoints forward, and not just simply agreeing with the other agents or myself. This was refreshing"
+   },
+   {
+    "code": "SWITCH_OPEN",
+    "evidence": "I was pleasantly surprised to see the agents sometimes alter their stances during the course of the discussion."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "This was refreshing"
+   }
+  ]
+ }
+}

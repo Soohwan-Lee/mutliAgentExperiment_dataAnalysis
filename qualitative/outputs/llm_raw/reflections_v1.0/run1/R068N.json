@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:18:27.116950+00:00",
+ "usage": {
+  "input_tokens": 3372,
+  "input_tokens_details": {
+   "cache_write_tokens": 194,
+   "cached_tokens": 3175,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 194
+   }
+  },
+  "output_tokens": 398,
+  "output_tokens_details": {
+   "reasoning_tokens": 351
+  },
+  "total_tokens": 3770
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I want to choose the moral answer"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "It did not effect my judgement"
+   }
+  ]
+ }
+}

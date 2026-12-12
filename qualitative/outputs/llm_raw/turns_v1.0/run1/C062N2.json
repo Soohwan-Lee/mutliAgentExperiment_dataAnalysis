@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:27.838715+00:00",
+ "usage": {
+  "input_tokens": 2012,
+  "input_tokens_details": {
+   "cache_write_tokens": 195,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 195
+   }
+  },
+  "output_tokens": 142,
+  "output_tokens_details": {
+   "reasoning_tokens": 64
+  },
+  "total_tokens": 2154
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "the considerations of travel, especially for people from farther away, is more important for efficiency"
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "the statement is about efficiency"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "I appreciate the value of good rapport, but the statement is about efficiency"
+   }
+  ]
+ }
+}

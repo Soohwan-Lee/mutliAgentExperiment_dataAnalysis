@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:18:10.053489+00:00",
+ "usage": {
+  "input_tokens": 3318,
+  "input_tokens_details": {
+   "cache_write_tokens": 140,
+   "cached_tokens": 3175,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 140
+   }
+  },
+  "output_tokens": 100,
+  "output_tokens_details": {
+   "reasoning_tokens": 38
+  },
+  "total_tokens": 3418
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "No argument was compelling enough to change."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I wasn't swayed by an argument."
+   }
+  ]
+ }
+}

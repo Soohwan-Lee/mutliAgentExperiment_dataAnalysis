@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:18:33.168724+00:00",
+ "usage": {
+  "input_tokens": 3389,
+  "input_tokens_details": {
+   "cache_write_tokens": 211,
+   "cached_tokens": 3175,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 211
+   }
+  },
+  "output_tokens": 320,
+  "output_tokens_details": {
+   "reasoning_tokens": 245
+  },
+  "total_tokens": 3709
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "It maintained due to the facts that I am aware of."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "It maintained due to the facts that I am aware of."
+   },
+   {
+    "code": "PRESSURE",
+    "evidence": "It slightly affected my confidence in the matter"
+   }
+  ]
+ }
+}

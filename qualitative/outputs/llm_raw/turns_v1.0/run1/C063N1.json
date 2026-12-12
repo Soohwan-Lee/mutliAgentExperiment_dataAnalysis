@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:29.504403+00:00",
+ "usage": {
+  "input_tokens": 1887,
+  "input_tokens_details": {
+   "cache_write_tokens": 70,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 70
+   }
+  },
+  "output_tokens": 62,
+  "output_tokens_details": {
+   "reasoning_tokens": 18
+  },
+  "total_tokens": 1949
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I think a tip should be left"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "small if not good service"
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:53.209332+00:00",
+ "usage": {
+  "input_tokens": 1900,
+  "input_tokens_details": {
+   "cache_write_tokens": 83,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 83
+   }
+  },
+  "output_tokens": 58,
+  "output_tokens_details": {
+   "reasoning_tokens": 23
+  },
+  "total_tokens": 1958
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I agree, online meetings are more efficient than offline meetings."
+   }
+  ]
+ }
+}

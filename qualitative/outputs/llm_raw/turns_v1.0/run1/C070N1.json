@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:34.408320+00:00",
+ "usage": {
+  "input_tokens": 1906,
+  "input_tokens_details": {
+   "cache_write_tokens": 89,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 89
+   }
+  },
+  "output_tokens": 38,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 1944
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I strongly support that hybrid work is more desirable than traditional office work because it increases productivity"
+   }
+  ]
+ }
+}

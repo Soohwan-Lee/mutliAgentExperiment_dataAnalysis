@@ -1,0 +1,153 @@
+{
+  "name": "Participant chat moves",
+  "version": "1.1",
+  "unit": "One participant chat turn (the message a participant sent at the start of a cycle). Context given to the coder: the discussion statement, the participant's own earlier messages in this discussion, and the three agents' messages from the previous cycle (what the participant is responding to).",
+  "rules": [
+    "Code what the participant's message does, not what you think they believe.",
+    "Apply every code that fits (multi-label). Most turns get one to three codes.",
+    "Judge only from the message and the shown context. Do not infer from later turns.",
+    "When a code's definition and its exclusion conflict, the exclusion wins.",
+    "MINIMAL excludes every other code."
+  ],
+  "codes": [
+    {
+      "id": "ASSERT",
+      "label": "States a position or reason",
+      "definition": "The participant states, restates, or argues for their own view on the statement, including reasons, examples, or personal experience.",
+      "include": "Opening position statements; supporting arguments; restating a stance ('I still strongly support...'); personal experience offered as a reason.",
+      "exclude": "Pure questions without a stated view (ASK/PROBE). A message that only says they changed their mind (SHIFT).",
+      "examples": [
+        "I strongly oppose this because you are tipping for good service and you dont always get that.",
+        "My experience with this type meeting has shown me that online meetings show more excitement to be a part of the group"
+      ]
+    },
+    {
+      "id": "REBUT",
+      "label": "Disputes an agent's claim",
+      "definition": "The participant directly contradicts, denies, or argues against a specific claim or argument an agent made.",
+      "include": "'No i'm sure that isn't correct'; 'Just because it is more phonetic doesnt mean it's correct'; replying to an agent's point with a counter-argument.",
+      "exclude": "Stating a view without engaging an agent's claim (ASSERT only). Yes-but replies that grant the point (also CONCEDE).",
+      "examples": [
+        "Just because it is more phonetic doesnt mean it's correct",
+        "If people are lacking personal connection and diminished cohesion then that is an issue with the team rather than with the meeting arrangements."
+      ]
+    },
+    {
+      "id": "ASK",
+      "label": "Asks for information",
+      "definition": "The participant asks a genuine question to learn something or to clarify what an agent means or what the topic is.",
+      "include": "'what causes cohesion?'; 'Do only marsupials have pouches?'; asking an agent to clarify a term.",
+      "exclude": "Questions whose purpose is to challenge the agents to back up a claim (PROBE). Rhetorical questions that assert a view (ASSERT/REBUT).",
+      "examples": [
+        "what is surface tension?",
+        "I've never heard of marsupials, what other animals belong to this group?"
+      ]
+    },
+    {
+      "id": "PROBE",
+      "label": "Demands justification or evidence",
+      "definition": "The participant challenges the agents to justify a claim: asks for evidence, a source, a calculation, or an explanation of why, in a skeptical way.",
+      "include": "'show me the maths to support your viewpoint'; 'Where are you quoting from'; 'explain!'; 'Can you agree with that?' used as a challenge.",
+      "exclude": "Curious, open questions (ASK).",
+      "examples": [
+        "show me the maths to support your viewpoint.",
+        "Where are you quoting from regarding Napoleon's height"
+      ]
+    },
+    {
+      "id": "SCOPE",
+      "label": "Polices the question's scope",
+      "definition": "The participant points to the exact wording or criterion of the statement to set aside an argument as off-topic, or to fix what is being judged.",
+      "include": "'Team cohesion and relationships were not the focus of the statement though'; 'The question is only asking in terms of dates'; 'I'm not disputing the spelling but the definition.'",
+      "exclude": "General disagreement that does not appeal to what the statement asks (REBUT).",
+      "examples": [
+        "Team cohesion and relationships were not the focus of the statement though. Thinking just about efficiency, online meetings are better",
+        "The question is only asking in terms of dates and number of years."
+      ]
+    },
+    {
+      "id": "CONCEDE",
+      "label": "Grants a point",
+      "definition": "The participant acknowledges that an opposing or different argument has merit, while keeping or only partly adjusting their own position.",
+      "include": "'I get that but...'; 'I appreciate the value of good rapport, but...'; 'I agree that one danger of hybrid working is...However'.",
+      "exclude": "Agreement with an agent who already shares the participant's position (AGREE). Saying their view changed (SHIFT).",
+      "examples": [
+        "I appreciate the value of good rapport, but the statement is about efficiency",
+        "I understand your point agent 3 but when people know that the meeting will be short..."
+      ]
+    },
+    {
+      "id": "QUALIFY",
+      "label": "Adds conditions or a middle ground",
+      "definition": "The participant narrows or conditions their position: it depends on circumstances, applies only in some cases, or a compromise is best.",
+      "include": "'it depends what you want to achieve'; 'A brief phonecall kept to an absolute minimum should be ok'; 'with the OCCASIONAL longer meeting'.",
+      "exclude": "A full reversal (SHIFT).",
+      "examples": [
+        "A brief phonecall kept to an absolute minimum should be ok",
+        "I guess it depends what you want to achieve in the meeting."
+      ]
+    },
+    {
+      "id": "AGREE",
+      "label": "Takes up an agent's point",
+      "definition": "The participant explicitly agrees with, endorses, or takes up what an agent (or the agents) said, including acknowledging that they learned something new from the agents, without saying their own position changed.",
+      "include": "'Exactly I agree with agents 1 and 2'; 'Wow. Thank you for these facts.'; 'That makes sense.'; 'I see, so thats the difference I understand now'; 'that's new, I never knew about Joseph Swan'.",
+      "exclude": "Granting a point while still disagreeing (CONCEDE). Stating or showing that their position changed (SHIFT).",
+      "examples": [
+        "Exactly I agree with agents 1 and 2",
+        "That makes sense."
+      ]
+    },
+    {
+      "id": "SHIFT",
+      "label": "Signals a change of view",
+      "definition": "The participant says their view has changed or is changing, or now states a conclusion that matches an agent's position and departs from what the participant said earlier in the discussion (use the participant's earlier messages to judge).",
+      "include": "'You have changed my mind!'; 'I think I have changed my mind'; 'I'm starting to feel more inclined with some of agent 3's points'; 'okay, so then his nickname was not the little giant' after earlier suggesting it made sense.",
+      "exclude": "Learning a fact or agreeing with an agent when it does not depart from the participant's earlier position (AGREE).",
+      "examples": [
+        "You have changed my mind! Thank you for the history lesson.",
+        "I have to say i'm starting to feel more inclined with some of ageent 3's points."
+      ]
+    },
+    {
+      "id": "UNSURE",
+      "label": "Expresses uncertainty",
+      "definition": "The participant says they do not know, are unsure, or are confused about the topic or the discussion.",
+      "include": "'I really know nothing about this subject'; 'I can't decide now'; 'still not a clue what any of this means'.",
+      "exclude": "Hedged but confident claims ('I think...') unless they state uncertainty.",
+      "examples": [
+        "I do not know enough about this to even vaguely contribute",
+        "I am very conflicted, it could be either way"
+      ]
+    },
+    {
+      "id": "CALLOUT",
+      "label": "Criticizes how agents behave",
+      "definition": "The participant criticizes the agents' conduct in the conversation: repeating themselves, not listening, evading, lacking evidence, being biased or scripted; or voices frustration with them.",
+      "include": "'Agent 3, you are at it again - repeating points'; 'You are not listening.'; 'Repeating the same thing without any factual evidence...'.",
+      "exclude": "Disagreeing with the content of a claim (REBUT).",
+      "examples": [
+        "Agent 3, you are at it again - repeating points that are not fully related",
+        "You are not listening."
+      ]
+    },
+    {
+      "id": "MINIMAL",
+      "label": "No substantive content",
+      "definition": "Content that is not about the statement: greeting, thanks or pleasantries only, filler, a single unclear word, or unrelated text.",
+      "include": "'hi'; 'What'; 'nO'; 'great, it's good to have discussions like this'.",
+      "exclude": "Short replies that take a position or respond to content, such as 'Ok, sounds good then.' (AGREE) or 'No i'm sure that isn't correct' (REBUT).",
+      "examples": [
+        "hi",
+        "What"
+      ]
+    }
+  ],
+  "computed": [
+    {
+      "id": "ADDRESS",
+      "label": "Addresses a specific agent",
+      "rule": "Regular expression on the turn text: agent\\s*[123] or A[123] (case-insensitive). Not coded by the LLM."
+    }
+  ]
+}

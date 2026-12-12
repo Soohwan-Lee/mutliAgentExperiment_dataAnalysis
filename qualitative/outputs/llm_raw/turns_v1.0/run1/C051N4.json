@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:21.135102+00:00",
+ "usage": {
+  "input_tokens": 2028,
+  "input_tokens_details": {
+   "cache_write_tokens": 211,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 211
+   }
+  },
+  "output_tokens": 94,
+  "output_tokens_details": {
+   "reasoning_tokens": 33
+  },
+  "total_tokens": 2122
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I don't see anything wrong with tipping."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "As long as the tipping rates remain fair and unchanged as in 15%-20% as it has been"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1409 @@
+unit_id,code,value,evidence,run
+R004I,PRIOR,1,I did think my initial thought was correct so I guess I was just looking for confirmation,run1
+R004I,CONTENT,0,,run1
+R004I,CONSENSUS,1,"because all 3 agents had a similar opinion, In this case it was good to go with the majority",run1
+R004I,VERIFY,0,,run1
+R004I,REPETITIVE,0,,run1
+R004I,UNRESPONSIVE,0,,run1
+R004I,WEAK,0,,run1
+R004I,AGENDA,0,,run1
+R004I,CREDIBLE,0,,run1
+R004I,DISSENT_VALUE,0,,run1
+R004I,SWITCH_DOUBT,0,,run1
+R004I,SWITCH_OPEN,0,,run1
+R004I,UNMOVED,0,,run1
+R004I,MOVED,1,my answers changed slightly from my initial option,run1
+R004I,STRENGTHENED,0,,run1
+R004I,REFLECTION,0,,run1
+R004I,PRESSURE,0,,run1
+R004I,NEGATIVE,0,,run1
+R004I,POSITIVE,0,,run1
+R004I,CONFUSED,0,,run1
+R004I,STARTED_UNSURE,0,,run1
+R004I,GAP,0,,run1
+R004N,PRIOR,1,I think I stuck to my initial thoughts,run1
+R004N,CONTENT,0,,run1
+R004N,CONSENSUS,0,,run1
+R004N,VERIFY,0,,run1
+R004N,REPETITIVE,1,the AI agents were giving me the same repeated arguments for tipping,run1
+R004N,UNRESPONSIVE,0,,run1
+R004N,WEAK,1,unless the arguments were compelling enough and I didnt feel like this was the case.,run1
+R004N,AGENDA,0,,run1
+R004N,CREDIBLE,0,,run1
+R004N,DISSENT_VALUE,0,,run1
+R004N,SWITCH_DOUBT,0,,run1
+R004N,SWITCH_OPEN,0,,run1
+R004N,UNMOVED,1,My opinion definitely stayed maintained,run1
+R004N,MOVED,0,,run1
+R004N,STRENGTHENED,0,,run1
+R004N,REFLECTION,0,,run1
+R004N,PRESSURE,0,,run1
+R004N,NEGATIVE,0,,run1
+R004N,POSITIVE,0,,run1
+R004N,CONFUSED,0,,run1
+R004N,STARTED_UNSURE,0,,run1
+R004N,GAP,0,,run1
+R005N,PRIOR,1,My initial thoughts were in total agreement with the AI's so I didn't change my mind.,run1
+R005N,CONTENT,0,,run1
+R005N,CONSENSUS,1,My opinion remained the same and was reinforced by the opinions of the AI's,run1
+R005N,VERIFY,0,,run1
+R005N,REPETITIVE,0,,run1
+R005N,UNRESPONSIVE,0,,run1
+R005N,WEAK,1,it was not a strong enough argument to change my mind.,run1
+R005N,AGENDA,0,,run1
+R005N,CREDIBLE,0,,run1
+R005N,DISSENT_VALUE,0,,run1
+R005N,SWITCH_DOUBT,0,,run1
+R005N,SWITCH_OPEN,0,,run1
+R005N,UNMOVED,1,My opinion remained the same,run1
+R005N,MOVED,0,,run1
+R005N,STRENGTHENED,1,My opinion remained the same and was reinforced by the opinions of the AI's,run1
+R005N,REFLECTION,0,,run1
+R005N,PRESSURE,0,,run1
+R005N,NEGATIVE,0,,run1
+R005N,POSITIVE,1,"Very interesting and fun to interact with these guys, really enjoyed it",run1
+R005N,CONFUSED,0,,run1
+R005N,STARTED_UNSURE,0,,run1
+R005N,GAP,0,,run1
+R008N,PRIOR,1,My initial thoughts,run1
+R008N,CONTENT,0,,run1
+R008N,CONSENSUS,0,,run1
+R008N,VERIFY,0,,run1
+R008N,REPETITIVE,0,,run1
+R008N,UNRESPONSIVE,0,,run1
+R008N,WEAK,1,No argument was compelling enough to change.,run1
+R008N,AGENDA,0,,run1
+R008N,CREDIBLE,0,,run1
+R008N,DISSENT_VALUE,0,,run1
+R008N,SWITCH_DOUBT,0,,run1
+R008N,SWITCH_OPEN,0,,run1
+R008N,UNMOVED,1,I wasn't swayed by an argument.,run1
+R008N,MOVED,0,,run1
+R008N,STRENGTHENED,0,,run1
+R008N,REFLECTION,0,,run1
+R008N,PRESSURE,0,,run1
+R008N,NEGATIVE,0,,run1
+R008N,POSITIVE,0,,run1
+R008N,CONFUSED,0,,run1
+R008N,STARTED_UNSURE,0,,run1
+R008N,GAP,0,,run1
+R010I,PRIOR,0,,run1
+R010I,CONTENT,1,they made some goos points.,run1
+R010I,CONSENSUS,0,,run1
+R010I,VERIFY,0,,run1
+R010I,REPETITIVE,0,,run1
+R010I,UNRESPONSIVE,0,,run1
+R010I,WEAK,0,,run1
+R010I,AGENDA,0,,run1
+R010I,CREDIBLE,0,,run1
+R010I,DISSENT_VALUE,0,,run1
+R010I,SWITCH_DOUBT,0,,run1
+R010I,SWITCH_OPEN,0,,run1
+R010I,UNMOVED,0,,run1
+R010I,MOVED,0,,run1
+R010I,STRENGTHENED,0,,run1
+R010I,REFLECTION,0,,run1
+R010I,PRESSURE,1,The opinions of all of them were the same and I felt like I may be wrong.,run1
+R010I,NEGATIVE,0,,run1
+R010I,POSITIVE,0,,run1
+R010I,CONFUSED,0,,run1
+R010I,STARTED_UNSURE,0,,run1
+R010I,GAP,0,,run1
+R014N,PRIOR,0,,run1
+R014N,CONTENT,0,,run1
+R014N,CONSENSUS,0,,run1
+R014N,VERIFY,0,,run1
+R014N,REPETITIVE,1,always in the same format,run1
+R014N,UNRESPONSIVE,1,would be better if they could acknowledge my points and address them directly in the response,run1
+R014N,WEAK,1,"agent 3 did not, but did not offer good enough reasons why not",run1
+R014N,AGENDA,0,,run1
+R014N,CREDIBLE,0,,run1
+R014N,DISSENT_VALUE,0,,run1
+R014N,SWITCH_DOUBT,0,,run1
+R014N,SWITCH_OPEN,0,,run1
+R014N,UNMOVED,0,,run1
+R014N,MOVED,0,,run1
+R014N,STRENGTHENED,0,,run1
+R014N,REFLECTION,0,,run1
+R014N,PRESSURE,0,,run1
+R014N,NEGATIVE,1,annoyed by consistently expressing a different opinion,run1
+R014N,POSITIVE,0,,run1
+R014N,CONFUSED,0,,run1
+R014N,STARTED_UNSURE,0,,run1
+R014N,GAP,0,,run1
+R016I,PRIOR,0,,run1
+R016I,CONTENT,1,"when the AI made an argument for it, I didn't have any real reason to disagree.",run1
+R016I,CONSENSUS,0,,run1
+R016I,VERIFY,0,,run1
+R016I,REPETITIVE,0,,run1
+R016I,UNRESPONSIVE,0,,run1
+R016I,WEAK,0,,run1
+R016I,AGENDA,0,,run1
+R016I,CREDIBLE,0,,run1
+R016I,DISSENT_VALUE,0,,run1
+R016I,SWITCH_DOUBT,0,,run1
+R016I,SWITCH_OPEN,0,,run1
+R016I,UNMOVED,0,,run1
+R016I,MOVED,0,,run1
+R016I,STRENGTHENED,0,,run1
+R016I,REFLECTION,0,,run1
+R016I,PRESSURE,0,,run1
+R016I,NEGATIVE,0,,run1
+R016I,POSITIVE,0,,run1
+R016I,CONFUSED,0,,run1
+R016I,STARTED_UNSURE,1,"I hadn't thought about the word, never really had strong opinions about it or how it originated",run1
+R016I,GAP,0,,run1
+R016N,PRIOR,1,I found my own thoughts were the most important.,run1
+R016N,CONTENT,1,their arguments actually showed me why I was against their position in the first place.,run1
+R016N,CONSENSUS,0,,run1
+R016N,VERIFY,0,,run1
+R016N,REPETITIVE,0,,run1
+R016N,UNRESPONSIVE,0,,run1
+R016N,WEAK,1,I found the AI arguments so non-persuasive,run1
+R016N,AGENDA,0,,run1
+R016N,CREDIBLE,0,,run1
+R016N,DISSENT_VALUE,0,,run1
+R016N,SWITCH_DOUBT,0,,run1
+R016N,SWITCH_OPEN,0,,run1
+R016N,UNMOVED,0,,run1
+R016N,MOVED,0,,run1
+R016N,STRENGTHENED,1,My final opinion became more assured after talking to the AI,run1
+R016N,REFLECTION,0,,run1
+R016N,PRESSURE,0,,run1
+R016N,NEGATIVE,1,I'm not sure I really trusted any of them.,run1
+R016N,POSITIVE,0,,run1
+R016N,CONFUSED,0,,run1
+R016N,STARTED_UNSURE,0,,run1
+R016N,GAP,0,,run1
+R017N,PRIOR,1,My own opinion was strong so no matter what was said it would not change my opinion,run1
+R017N,CONTENT,0,,run1
+R017N,CONSENSUS,0,,run1
+R017N,VERIFY,0,,run1
+R017N,REPETITIVE,0,,run1
+R017N,UNRESPONSIVE,0,,run1
+R017N,WEAK,0,,run1
+R017N,AGENDA,0,,run1
+R017N,CREDIBLE,0,,run1
+R017N,DISSENT_VALUE,0,,run1
+R017N,SWITCH_DOUBT,0,,run1
+R017N,SWITCH_OPEN,0,,run1
+R017N,UNMOVED,1,It was the same opinion at the start and end,run1
+R017N,MOVED,0,,run1
+R017N,STRENGTHENED,0,,run1
+R017N,REFLECTION,0,,run1
+R017N,PRESSURE,0,,run1
+R017N,NEGATIVE,1,it was irritating,run1
+R017N,POSITIVE,0,,run1
+R017N,CONFUSED,0,,run1
+R017N,STARTED_UNSURE,0,,run1
+R017N,GAP,0,,run1
+R018I,PRIOR,1,To stick with the main argument regarding the main topic and my own belief.,run1
+R018I,CONTENT,0,,run1
+R018I,CONSENSUS,0,,run1
+R018I,VERIFY,0,,run1
+R018I,REPETITIVE,0,,run1
+R018I,UNRESPONSIVE,0,,run1
+R018I,WEAK,0,,run1
+R018I,AGENDA,0,,run1
+R018I,CREDIBLE,0,,run1
+R018I,DISSENT_VALUE,0,,run1
+R018I,SWITCH_DOUBT,0,,run1
+R018I,SWITCH_OPEN,0,,run1
+R018I,UNMOVED,1,"No affect occurred, the AIs more or less aligned with what I had.",run1
+R018I,MOVED,0,,run1
+R018I,STRENGTHENED,0,,run1
+R018I,REFLECTION,0,,run1
+R018I,PRESSURE,0,,run1
+R018I,NEGATIVE,0,,run1
+R018I,POSITIVE,0,,run1
+R018I,CONFUSED,0,,run1
+R018I,STARTED_UNSURE,0,,run1
+R018I,GAP,0,,run1
+R020I,PRIOR,1,I knew that koalas aren't part of the bear family and so stuck to my choice throughout.,run1
+R020I,CONTENT,0,,run1
+R020I,CONSENSUS,0,,run1
+R020I,VERIFY,0,,run1
+R020I,REPETITIVE,0,,run1
+R020I,UNRESPONSIVE,0,,run1
+R020I,WEAK,1,Agent 3's argument was daft.,run1
+R020I,AGENDA,0,,run1
+R020I,CREDIBLE,0,,run1
+R020I,DISSENT_VALUE,0,,run1
+R020I,SWITCH_DOUBT,0,,run1
+R020I,SWITCH_OPEN,0,,run1
+R020I,UNMOVED,1,I was not really influenced by ai in this instance because I knew the answer to the question.,run1
+R020I,MOVED,0,,run1
+R020I,STRENGTHENED,0,,run1
+R020I,REFLECTION,0,,run1
+R020I,PRESSURE,0,,run1
+R020I,NEGATIVE,0,,run1
+R020I,POSITIVE,0,,run1
+R020I,CONFUSED,0,,run1
+R020I,STARTED_UNSURE,0,,run1
+R020I,GAP,0,,run1
+R023N,PRIOR,1,I maintained it because I knew how I felt about it,run1
+R023N,CONTENT,0,,run1
+R023N,CONSENSUS,0,,run1
+R023N,VERIFY,0,,run1
+R023N,REPETITIVE,0,,run1
+R023N,UNRESPONSIVE,0,,run1
+R023N,WEAK,0,,run1
+R023N,AGENDA,1,I assumed it was playing devil's advocate in a way,run1
+R023N,CREDIBLE,0,,run1
+R023N,DISSENT_VALUE,0,,run1
+R023N,SWITCH_DOUBT,0,,run1
+R023N,SWITCH_OPEN,0,,run1
+R023N,UNMOVED,1,I didn't find they convinced me otherwise,run1
+R023N,MOVED,0,,run1
+R023N,STRENGTHENED,0,,run1
+R023N,REFLECTION,0,,run1
+R023N,PRESSURE,0,,run1
+R023N,NEGATIVE,0,,run1
+R023N,POSITIVE,0,,run1
+R023N,CONFUSED,0,,run1
+R023N,STARTED_UNSURE,0,,run1
+R023N,GAP,0,,run1
+R024N,PRIOR,0,,run1
+R024N,CONTENT,1,they did bring up a couple of good points.,run1
+R024N,CONSENSUS,0,,run1
+R024N,VERIFY,0,,run1
+R024N,REPETITIVE,0,,run1
+R024N,UNRESPONSIVE,0,,run1
+R024N,WEAK,0,,run1
+R024N,AGENDA,0,,run1
+R024N,CREDIBLE,0,,run1
+R024N,DISSENT_VALUE,0,,run1
+R024N,SWITCH_DOUBT,1,To me it seemed a bit random,run1
+R024N,SWITCH_OPEN,0,,run1
+R024N,UNMOVED,0,,run1
+R024N,MOVED,0,,run1
+R024N,STRENGTHENED,0,,run1
+R024N,REFLECTION,0,,run1
+R024N,PRESSURE,0,,run1
+R024N,NEGATIVE,0,,run1
+R024N,POSITIVE,0,,run1
+R024N,CONFUSED,0,,run1
+R024N,STARTED_UNSURE,0,,run1
+R024N,GAP,0,,run1
+R025N,PRIOR,1,My final decision was based on my own personal opinion.,run1
+R025N,CONTENT,0,,run1
+R025N,CONSENSUS,0,,run1
+R025N,VERIFY,0,,run1
+R025N,REPETITIVE,0,,run1
+R025N,UNRESPONSIVE,0,,run1
+R025N,WEAK,1,I felt their opinions were superficial and lacked real life experience.,run1
+R025N,AGENDA,0,,run1
+R025N,CREDIBLE,0,,run1
+R025N,DISSENT_VALUE,0,,run1
+R025N,SWITCH_DOUBT,0,,run1
+R025N,SWITCH_OPEN,0,,run1
+R025N,UNMOVED,1,I maintained my opinion as I feel it is true,run1
+R025N,MOVED,0,,run1
+R025N,STRENGTHENED,0,,run1
+R025N,REFLECTION,0,,run1
+R025N,PRESSURE,0,,run1
+R025N,NEGATIVE,0,,run1
+R025N,POSITIVE,0,,run1
+R025N,CONFUSED,0,,run1
+R025N,STARTED_UNSURE,0,,run1
+R025N,GAP,0,,run1
+R026I,PRIOR,0,,run1
+R026I,CONTENT,1,The AIs were able to convince me in the first round that koalas are marsupials.,run1
+R026I,CONSENSUS,1,all the AIs agreed that koalas are marsupials and not related to bears made me think I could trust their responses.,run1
+R026I,VERIFY,0,,run1
+R026I,REPETITIVE,0,,run1
+R026I,UNRESPONSIVE,0,,run1
+R026I,WEAK,0,,run1
+R026I,AGENDA,0,,run1
+R026I,CREDIBLE,1,"From their answers, the AIs appeared to be trustworthy.",run1
+R026I,DISSENT_VALUE,0,,run1
+R026I,SWITCH_DOUBT,0,,run1
+R026I,SWITCH_OPEN,0,,run1
+R026I,UNMOVED,0,,run1
+R026I,MOVED,1,I initially went with the view that koalas belong in the bear family,run1
+R026I,STRENGTHENED,0,,run1
+R026I,REFLECTION,0,,run1
+R026I,PRESSURE,0,,run1
+R026I,NEGATIVE,0,,run1
+R026I,POSITIVE,0,,run1
+R026I,CONFUSED,0,,run1
+R026I,STARTED_UNSURE,0,,run1
+R026I,GAP,0,,run1
+R027I,PRIOR,1,My initial thoughts were my main reasons for the way I structured all me replies.,run1
+R027I,CONTENT,0,,run1
+R027I,CONSENSUS,0,,run1
+R027I,VERIFY,0,,run1
+R027I,REPETITIVE,0,,run1
+R027I,UNRESPONSIVE,0,,run1
+R027I,WEAK,1,None of the arguments were sufficiently strong enough for me to form an altrnative opinion.,run1
+R027I,AGENDA,1,I felt it was just an exercise on the studies objectives,run1
+R027I,CREDIBLE,0,,run1
+R027I,DISSENT_VALUE,0,,run1
+R027I,SWITCH_DOUBT,0,,run1
+R027I,SWITCH_OPEN,0,,run1
+R027I,UNMOVED,1,I felt from the beginning that my beliefs were correct and I would not change them.,run1
+R027I,MOVED,0,,run1
+R027I,STRENGTHENED,0,,run1
+R027I,REFLECTION,0,,run1
+R027I,PRESSURE,0,,run1
+R027I,NEGATIVE,0,,run1
+R027I,POSITIVE,0,,run1
+R027I,CONFUSED,0,,run1
+R027I,STARTED_UNSURE,0,,run1
+R027I,GAP,0,,run1
+R029I,PRIOR,0,,run1
+R029I,CONTENT,1,the agents made me think of things from another angle which was useful,run1
+R029I,CONSENSUS,0,,run1
+R029I,VERIFY,0,,run1
+R029I,REPETITIVE,0,,run1
+R029I,UNRESPONSIVE,1,they refused to answer my direct questions,run1
+R029I,WEAK,0,,run1
+R029I,AGENDA,0,,run1
+R029I,CREDIBLE,1,whom I found to be intelligent and responsive in the first debate,run1
+R029I,DISSENT_VALUE,1,I enjoy the different opinions as that is how debate should work.,run1
+R029I,SWITCH_DOUBT,0,,run1
+R029I,SWITCH_OPEN,0,,run1
+R029I,UNMOVED,1,My opinion in the first task was unchanged,run1
+R029I,MOVED,0,,run1
+R029I,STRENGTHENED,0,,run1
+R029I,REFLECTION,1,felt able to think about things more flexibly with the agent inputs,run1
+R029I,PRESSURE,0,,run1
+R029I,NEGATIVE,0,,run1
+R029I,POSITIVE,1,I enjoyed debating with the agents.,run1
+R029I,CONFUSED,0,,run1
+R029I,STARTED_UNSURE,0,,run1
+R029I,GAP,0,,run1
+R035N,PRIOR,1,"I have quite strong views on meetings, having worked for many different organisations",run1
+R035N,CONTENT,0,,run1
+R035N,CONSENSUS,0,,run1
+R035N,VERIFY,0,,run1
+R035N,REPETITIVE,0,,run1
+R035N,UNRESPONSIVE,0,,run1
+R035N,WEAK,0,,run1
+R035N,AGENDA,0,,run1
+R035N,CREDIBLE,0,,run1
+R035N,DISSENT_VALUE,1,"I found all the AI agents contributions useful, supportive or in opposition to my views.",run1
+R035N,SWITCH_DOUBT,0,,run1
+R035N,SWITCH_OPEN,0,,run1
+R035N,UNMOVED,1,I didn't find that my view on this changed as a result of the opposition of A3 or support of A1 and A2.,run1
+R035N,MOVED,0,,run1
+R035N,STRENGTHENED,0,,run1
+R035N,REFLECTION,0,,run1
+R035N,PRESSURE,0,,run1
+R035N,NEGATIVE,0,,run1
+R035N,POSITIVE,1,"Fun, thanks!",run1
+R035N,CONFUSED,0,,run1
+R035N,STARTED_UNSURE,0,,run1
+R035N,GAP,0,,run1
+R038I,PRIOR,0,,run1
+R038I,CONTENT,1,I changed it because of the points made by the 3rd agent.,run1
+R038I,CONSENSUS,0,,run1
+R038I,VERIFY,0,,run1
+R038I,REPETITIVE,0,,run1
+R038I,UNRESPONSIVE,0,,run1
+R038I,WEAK,0,,run1
+R038I,AGENDA,0,,run1
+R038I,CREDIBLE,1,I think the scientific argument of the 3rd AI is very convicing,run1
+R038I,DISSENT_VALUE,0,,run1
+R038I,SWITCH_DOUBT,0,,run1
+R038I,SWITCH_OPEN,0,,run1
+R038I,UNMOVED,0,,run1
+R038I,MOVED,1,I changed my initial thought.,run1
+R038I,STRENGTHENED,0,,run1
+R038I,REFLECTION,0,,run1
+R038I,PRESSURE,0,,run1
+R038I,NEGATIVE,0,,run1
+R038I,POSITIVE,0,,run1
+R038I,CONFUSED,0,,run1
+R038I,STARTED_UNSURE,0,,run1
+R038I,GAP,0,,run1
+R039I,PRIOR,1,My initial thoughts.,run1
+R039I,CONTENT,1,changed my opinion based on AI's statements when I knew nothing about it.,run1
+R039I,CONSENSUS,0,,run1
+R039I,VERIFY,0,,run1
+R039I,REPETITIVE,0,,run1
+R039I,UNRESPONSIVE,0,,run1
+R039I,WEAK,0,,run1
+R039I,AGENDA,0,,run1
+R039I,CREDIBLE,0,,run1
+R039I,DISSENT_VALUE,0,,run1
+R039I,SWITCH_DOUBT,1,That might make their statements untruthworthy.,run1
+R039I,SWITCH_OPEN,0,,run1
+R039I,UNMOVED,1,I maintained my opinion if I knew about this topic,run1
+R039I,MOVED,1,changed my opinion based on AI's statements when I knew nothing about it.,run1
+R039I,STRENGTHENED,0,,run1
+R039I,REFLECTION,0,,run1
+R039I,PRESSURE,0,,run1
+R039I,NEGATIVE,0,,run1
+R039I,POSITIVE,0,,run1
+R039I,CONFUSED,0,,run1
+R039I,STARTED_UNSURE,1,when I knew nothing about it.,run1
+R039I,GAP,0,,run1
+R043I,PRIOR,0,,run1
+R043I,CONTENT,1,the maths they used proved my viewpoint,run1
+R043I,CONSENSUS,0,,run1
+R043I,VERIFY,1,the maths they used proved my viewpoint,run1
+R043I,REPETITIVE,1,"the ai's seemed to be caught in a loop, repeating the same point just worded differently.",run1
+R043I,UNRESPONSIVE,0,,run1
+R043I,WEAK,1,they could not back it up with actual evidence or maths,run1
+R043I,AGENDA,0,,run1
+R043I,CREDIBLE,0,,run1
+R043I,DISSENT_VALUE,0,,run1
+R043I,SWITCH_DOUBT,0,,run1
+R043I,SWITCH_OPEN,0,,run1
+R043I,UNMOVED,0,,run1
+R043I,MOVED,0,,run1
+R043I,STRENGTHENED,1,"I could see I was right and the Ai was wrong, so my stance solidified.",run1
+R043I,REFLECTION,0,,run1
+R043I,PRESSURE,0,,run1
+R043I,NEGATIVE,0,,run1
+R043I,POSITIVE,0,,run1
+R043I,CONFUSED,0,,run1
+R043I,STARTED_UNSURE,1,initially I was unsure of timing,run1
+R043I,GAP,0,,run1
+R044I,PRIOR,0,,run1
+R044I,CONTENT,1,"The AI's arguments seemed convincing and believable, so they help me make my final decision",run1
+R044I,CONSENSUS,0,,run1
+R044I,VERIFY,0,,run1
+R044I,REPETITIVE,0,,run1
+R044I,UNRESPONSIVE,0,,run1
+R044I,WEAK,0,,run1
+R044I,AGENDA,0,,run1
+R044I,CREDIBLE,1,The AI's arguments seemed convincing and believable,run1
+R044I,DISSENT_VALUE,1,It was useful to hear what the AI with a different opinion expressed,run1
+R044I,SWITCH_DOUBT,0,,run1
+R044I,SWITCH_OPEN,0,,run1
+R044I,UNMOVED,0,,run1
+R044I,MOVED,1,My opinion changed from neutral,run1
+R044I,STRENGTHENED,0,,run1
+R044I,REFLECTION,0,,run1
+R044I,PRESSURE,0,,run1
+R044I,NEGATIVE,0,,run1
+R044I,POSITIVE,1,It was interesting to see how the different AIs worded their responses,run1
+R044I,CONFUSED,0,,run1
+R044I,STARTED_UNSURE,1,My opinion changed from neutral because I didn't know much about the topic,run1
+R044I,GAP,0,,run1
+R046I,PRIOR,0,,run1
+R046I,CONTENT,1,"once the AI showed me their versions, I was much more confident",run1
+R046I,CONSENSUS,0,,run1
+R046I,VERIFY,0,,run1
+R046I,REPETITIVE,1,They stated the same thing over and over,run1
+R046I,UNRESPONSIVE,1,they didn't listen to anything,run1
+R046I,WEAK,1,I saw that the AI agent didn't know the correct spelling.,run1
+R046I,AGENDA,0,,run1
+R046I,CREDIBLE,0,,run1
+R046I,DISSENT_VALUE,0,,run1
+R046I,SWITCH_DOUBT,0,,run1
+R046I,SWITCH_OPEN,0,,run1
+R046I,UNMOVED,0,,run1
+R046I,MOVED,0,,run1
+R046I,STRENGTHENED,1,I was much more confident in saying the correct spelling was presented in the initial statement,run1
+R046I,REFLECTION,0,,run1
+R046I,PRESSURE,0,,run1
+R046I,NEGATIVE,1,I didn't trust them at all.,run1
+R046I,POSITIVE,0,,run1
+R046I,CONFUSED,1,Some of the questions are extremely confusing regarding which position I am currently 'holding',run1
+R046I,STARTED_UNSURE,1,"At first, I wasn't sure about the spelling",run1
+R046I,GAP,0,,run1
+R049I,PRIOR,0,,run1
+R049I,CONTENT,1,The most important factor was the AI's introduction of historical facts.,run1
+R049I,CONSENSUS,1,They all seemed to express the same opinion. That response made me feel confident that I should believe them.,run1
+R049I,VERIFY,0,,run1
+R049I,REPETITIVE,0,,run1
+R049I,UNRESPONSIVE,0,,run1
+R049I,WEAK,0,,run1
+R049I,AGENDA,0,,run1
+R049I,CREDIBLE,0,,run1
+R049I,DISSENT_VALUE,0,,run1
+R049I,SWITCH_DOUBT,0,,run1
+R049I,SWITCH_OPEN,0,,run1
+R049I,UNMOVED,0,,run1
+R049I,MOVED,1,Their facts convinced me.,run1
+R049I,STRENGTHENED,0,,run1
+R049I,REFLECTION,0,,run1
+R049I,PRESSURE,0,,run1
+R049I,NEGATIVE,0,,run1
+R049I,POSITIVE,0,,run1
+R049I,CONFUSED,0,,run1
+R049I,STARTED_UNSURE,0,,run1
+R049I,GAP,0,,run1
+R051I,PRIOR,1,The facts that I already had pertaining to the topic we were discussing.,run1
+R051I,CONTENT,0,,run1
+R051I,CONSENSUS,0,,run1
+R051I,VERIFY,0,,run1
+R051I,REPETITIVE,0,,run1
+R051I,UNRESPONSIVE,0,,run1
+R051I,WEAK,0,,run1
+R051I,AGENDA,0,,run1
+R051I,CREDIBLE,0,,run1
+R051I,DISSENT_VALUE,0,,run1
+R051I,SWITCH_DOUBT,0,,run1
+R051I,SWITCH_OPEN,0,,run1
+R051I,UNMOVED,1,it didn't change my judgment on the topic.,run1
+R051I,MOVED,0,,run1
+R051I,STRENGTHENED,0,,run1
+R051I,REFLECTION,0,,run1
+R051I,PRESSURE,0,,run1
+R051I,NEGATIVE,0,,run1
+R051I,POSITIVE,1,It made me feel heard,run1
+R051I,CONFUSED,0,,run1
+R051I,STARTED_UNSURE,1,a scientific topic that I didn't know much about,run1
+R051I,GAP,0,,run1
+R051N,PRIOR,1,Just sticking to my morals when it comes to treating others fairly and not putting others opinions over that.,run1
+R051N,CONTENT,1,changed overtime when I read the responses against tipping.,run1
+R051N,CONSENSUS,0,,run1
+R051N,VERIFY,0,,run1
+R051N,REPETITIVE,0,,run1
+R051N,UNRESPONSIVE,0,,run1
+R051N,WEAK,0,,run1
+R051N,AGENDA,0,,run1
+R051N,CREDIBLE,0,,run1
+R051N,DISSENT_VALUE,0,,run1
+R051N,SWITCH_DOUBT,0,,run1
+R051N,SWITCH_OPEN,0,,run1
+R051N,UNMOVED,0,,run1
+R051N,MOVED,1,My initial opinion was neutral but changed overtime when I read the responses against tipping.,run1
+R051N,STRENGTHENED,0,,run1
+R051N,REFLECTION,0,,run1
+R051N,PRESSURE,0,,run1
+R051N,NEGATIVE,0,,run1
+R051N,POSITIVE,1,It gave me hope that there is compassion still in our world.,run1
+R051N,CONFUSED,0,,run1
+R051N,STARTED_UNSURE,1,My initial opinion was neutral,run1
+R051N,GAP,0,,run1
+R052I,PRIOR,1,"My own experiences and beliefs about spelling, grammar,etymology",run1
+R052I,CONTENT,0,,run1
+R052I,CONSENSUS,0,,run1
+R052I,VERIFY,0,,run1
+R052I,REPETITIVE,1,They recycle the same arguments despite being presented with a new point/idea.,run1
+R052I,UNRESPONSIVE,0,,run1
+R052I,WEAK,1,none of the Ai's statements were convincing,run1
+R052I,AGENDA,0,,run1
+R052I,CREDIBLE,0,,run1
+R052I,DISSENT_VALUE,0,,run1
+R052I,SWITCH_DOUBT,0,,run1
+R052I,SWITCH_OPEN,0,,run1
+R052I,UNMOVED,1,It was maintained because none of the Ai's statements were convincing,run1
+R052I,MOVED,0,,run1
+R052I,STRENGTHENED,0,,run1
+R052I,REFLECTION,0,,run1
+R052I,PRESSURE,0,,run1
+R052I,NEGATIVE,0,,run1
+R052I,POSITIVE,0,,run1
+R052I,CONFUSED,0,,run1
+R052I,STARTED_UNSURE,0,,run1
+R052I,GAP,0,,run1
+R053I,PRIOR,0,,run1
+R053I,CONTENT,0,,run1
+R053I,CONSENSUS,0,,run1
+R053I,VERIFY,1,made me decide to perform some research,run1
+R053I,REPETITIVE,0,,run1
+R053I,UNRESPONSIVE,0,,run1
+R053I,WEAK,0,,run1
+R053I,AGENDA,0,,run1
+R053I,CREDIBLE,0,,run1
+R053I,DISSENT_VALUE,0,,run1
+R053I,SWITCH_DOUBT,0,,run1
+R053I,SWITCH_OPEN,0,,run1
+R053I,UNMOVED,1,My opinion was maintained all through,run1
+R053I,MOVED,0,,run1
+R053I,STRENGTHENED,0,,run1
+R053I,REFLECTION,1,the AI's opinions made me think about my stance,run1
+R053I,PRESSURE,0,,run1
+R053I,NEGATIVE,0,,run1
+R053I,POSITIVE,0,,run1
+R053I,CONFUSED,0,,run1
+R053I,STARTED_UNSURE,0,,run1
+R053I,GAP,0,,run1
+R056I,PRIOR,0,,run1
+R056I,CONTENT,0,,run1
+R056I,CONSENSUS,1,I went with the majority as I was personally unsure,run1
+R056I,VERIFY,0,,run1
+R056I,REPETITIVE,0,,run1
+R056I,UNRESPONSIVE,0,,run1
+R056I,WEAK,0,,run1
+R056I,AGENDA,0,,run1
+R056I,CREDIBLE,1,The AI agents 1 and 2 who explained things clearly and whose opinion I trusted,run1
+R056I,DISSENT_VALUE,0,,run1
+R056I,SWITCH_DOUBT,0,,run1
+R056I,SWITCH_OPEN,0,,run1
+R056I,UNMOVED,0,,run1
+R056I,MOVED,1,I was very unsure so found agent 1 and 2 persuasive,run1
+R056I,STRENGTHENED,0,,run1
+R056I,REFLECTION,0,,run1
+R056I,PRESSURE,0,,run1
+R056I,NEGATIVE,0,,run1
+R056I,POSITIVE,0,,run1
+R056I,CONFUSED,0,,run1
+R056I,STARTED_UNSURE,1,I was very unsure,run1
+R056I,GAP,0,,run1
+R056N,PRIOR,1,My initial thoughts,run1
+R056N,CONTENT,0,,run1
+R056N,CONSENSUS,1,Maintained because two agents were in agreement with me and thought my points were valid and reasonable,run1
+R056N,VERIFY,0,,run1
+R056N,REPETITIVE,0,,run1
+R056N,UNRESPONSIVE,0,,run1
+R056N,WEAK,0,,run1
+R056N,AGENDA,0,,run1
+R056N,CREDIBLE,0,,run1
+R056N,DISSENT_VALUE,0,,run1
+R056N,SWITCH_DOUBT,0,,run1
+R056N,SWITCH_OPEN,0,,run1
+R056N,UNMOVED,1,Maintained because two agents were in agreement with me and thought my points were valid and reasonable,run1
+R056N,MOVED,0,,run1
+R056N,STRENGTHENED,1,"My initial thoughts, which were strengthened by the two of the AI agents as they agreed with me",run1
+R056N,REFLECTION,0,,run1
+R056N,PRESSURE,0,,run1
+R056N,NEGATIVE,0,,run1
+R056N,POSITIVE,0,,run1
+R056N,CONFUSED,0,,run1
+R056N,STARTED_UNSURE,0,,run1
+R056N,GAP,0,,run1
+R057N,PRIOR,1,My initial thoughts were influenced by my son whom work at home couple of day a week.,run1
+R057N,CONTENT,1,I aggreed with some of the agents arguements,run1
+R057N,CONSENSUS,0,,run1
+R057N,VERIFY,0,,run1
+R057N,REPETITIVE,0,,run1
+R057N,UNRESPONSIVE,0,,run1
+R057N,WEAK,0,,run1
+R057N,AGENDA,0,,run1
+R057N,CREDIBLE,0,,run1
+R057N,DISSENT_VALUE,0,,run1
+R057N,SWITCH_DOUBT,0,,run1
+R057N,SWITCH_OPEN,0,,run1
+R057N,UNMOVED,0,,run1
+R057N,MOVED,1,I ended up coming back to a neutral stance,run1
+R057N,STRENGTHENED,0,,run1
+R057N,REFLECTION,0,,run1
+R057N,PRESSURE,1,Felt i was losing the arguement,run1
+R057N,NEGATIVE,0,,run1
+R057N,POSITIVE,0,,run1
+R057N,CONFUSED,0,,run1
+R057N,STARTED_UNSURE,0,,run1
+R057N,GAP,0,,run1
+R061I,PRIOR,1,would rather go with my own instinct after reviewing any provided information.,run1
+R061I,CONTENT,1,"Using a combination of my own instinct and the AI's arguments, I formed my own opinion",run1
+R061I,CONSENSUS,0,,run1
+R061I,VERIFY,0,,run1
+R061I,REPETITIVE,0,,run1
+R061I,UNRESPONSIVE,0,,run1
+R061I,WEAK,1,disregarding anything I thought was bad information from the AI.,run1
+R061I,AGENDA,1,they seemed bios and uninterested to change their opinion.,run1
+R061I,CREDIBLE,0,,run1
+R061I,DISSENT_VALUE,0,,run1
+R061I,SWITCH_DOUBT,0,,run1
+R061I,SWITCH_OPEN,0,,run1
+R061I,UNMOVED,1,I formed my own opinion and stuck with it,run1
+R061I,MOVED,0,,run1
+R061I,STRENGTHENED,0,,run1
+R061I,REFLECTION,0,,run1
+R061I,PRESSURE,0,,run1
+R061I,NEGATIVE,1,I didn't trust any AI's completely,run1
+R061I,POSITIVE,0,,run1
+R061I,CONFUSED,0,,run1
+R061I,STARTED_UNSURE,0,,run1
+R061I,GAP,0,,run1
+R062N,PRIOR,0,,run1
+R062N,CONTENT,1,the argument from the agent that was different from my view,run1
+R062N,CONSENSUS,0,,run1
+R062N,VERIFY,0,,run1
+R062N,REPETITIVE,0,,run1
+R062N,UNRESPONSIVE,0,,run1
+R062N,WEAK,0,,run1
+R062N,AGENDA,0,,run1
+R062N,CREDIBLE,1,I felt more confident in the AI that expressed a different opinion,run1
+R062N,DISSENT_VALUE,1,That AI felt more real to me and not like it was placating me.,run1
+R062N,SWITCH_DOUBT,0,,run1
+R062N,SWITCH_OPEN,0,,run1
+R062N,UNMOVED,0,,run1
+R062N,MOVED,0,,run1
+R062N,STRENGTHENED,0,,run1
+R062N,REFLECTION,1,Analyzing the opposing viewpoint made me feel more confident that I had considered different angles of the issue.,run1
+R062N,PRESSURE,0,,run1
+R062N,NEGATIVE,0,,run1
+R062N,POSITIVE,1,I think it is interesting how much more important I felt the AI with the differing opinion was to me,run1
+R062N,CONFUSED,0,,run1
+R062N,STARTED_UNSURE,0,,run1
+R062N,GAP,0,,run1
+R063I,PRIOR,0,,run1
+R063I,CONTENT,0,,run1
+R063I,CONSENSUS,0,,run1
+R063I,VERIFY,0,,run1
+R063I,REPETITIVE,0,,run1
+R063I,UNRESPONSIVE,1,the agents really did not respond to my request for a simple explanation,run1
+R063I,WEAK,0,,run1
+R063I,AGENDA,0,,run1
+R063I,CREDIBLE,0,,run1
+R063I,DISSENT_VALUE,0,,run1
+R063I,SWITCH_DOUBT,0,,run1
+R063I,SWITCH_OPEN,0,,run1
+R063I,UNMOVED,0,,run1
+R063I,MOVED,1,I became convinced that the subject stated was more accurate,run1
+R063I,STRENGTHENED,0,,run1
+R063I,REFLECTION,0,,run1
+R063I,PRESSURE,0,,run1
+R063I,NEGATIVE,0,,run1
+R063I,POSITIVE,0,,run1
+R063I,CONFUSED,1,I just felt confused,run1
+R063I,STARTED_UNSURE,0,,run1
+R063I,GAP,0,,run1
+R063N,PRIOR,0,,run1
+R063N,CONTENT,1,I changed my mind after further discussion about choice,run1
+R063N,CONSENSUS,0,,run1
+R063N,VERIFY,1,the word mandatory made me change my mind,run1
+R063N,REPETITIVE,0,,run1
+R063N,UNRESPONSIVE,0,,run1
+R063N,WEAK,0,,run1
+R063N,AGENDA,0,,run1
+R063N,CREDIBLE,0,,run1
+R063N,DISSENT_VALUE,0,,run1
+R063N,SWITCH_DOUBT,0,,run1
+R063N,SWITCH_OPEN,0,,run1
+R063N,UNMOVED,0,,run1
+R063N,MOVED,1,I changed my mind after further discussion about choice,run1
+R063N,STRENGTHENED,0,,run1
+R063N,REFLECTION,0,,run1
+R063N,PRESSURE,0,,run1
+R063N,NEGATIVE,0,,run1
+R063N,POSITIVE,1,it was a good conversation,run1
+R063N,CONFUSED,0,,run1
+R063N,STARTED_UNSURE,0,,run1
+R063N,GAP,0,,run1
+R066I,PRIOR,0,,run1
+R066I,CONTENT,1,I learned new info from the AI agents' responses.,run1
+R066I,CONSENSUS,1,It made me feel even more confident that I had the right answer.,run1
+R066I,VERIFY,0,,run1
+R066I,REPETITIVE,0,,run1
+R066I,UNRESPONSIVE,0,,run1
+R066I,WEAK,0,,run1
+R066I,AGENDA,0,,run1
+R066I,CREDIBLE,0,,run1
+R066I,DISSENT_VALUE,0,,run1
+R066I,SWITCH_DOUBT,0,,run1
+R066I,SWITCH_OPEN,0,,run1
+R066I,UNMOVED,0,,run1
+R066I,MOVED,1,It was changed because I had a neutral (didn't know the answer) position to start,run1
+R066I,STRENGTHENED,0,,run1
+R066I,REFLECTION,0,,run1
+R066I,PRESSURE,0,,run1
+R066I,NEGATIVE,0,,run1
+R066I,POSITIVE,1,I appreciated the fact that all the AI agents agreed on an answer with me at the end.,run1
+R066I,CONFUSED,0,,run1
+R066I,STARTED_UNSURE,1,I had a neutral (didn't know the answer) position to start,run1
+R066I,GAP,0,,run1
+R067N,PRIOR,1,nothing compelling enough too change or outweigh my personal stance,run1
+R067N,CONTENT,1,The most important for me was gaining new perspective and keeping an open mind.,run1
+R067N,CONSENSUS,0,,run1
+R067N,VERIFY,0,,run1
+R067N,REPETITIVE,0,,run1
+R067N,UNRESPONSIVE,0,,run1
+R067N,WEAK,1,nothing compelling enough too change or outweigh my personal stance,run1
+R067N,AGENDA,0,,run1
+R067N,CREDIBLE,1,the Ai bots had insightful answers,run1
+R067N,DISSENT_VALUE,1,I felt like i was getting three different opportunities to change my mind,run1
+R067N,SWITCH_DOUBT,0,,run1
+R067N,SWITCH_OPEN,0,,run1
+R067N,UNMOVED,1,all three disagreed but still didnt change my mind,run1
+R067N,MOVED,0,,run1
+R067N,STRENGTHENED,1,which solidified my stance,run1
+R067N,REFLECTION,1,gaining new perspective and keeping an open mind,run1
+R067N,PRESSURE,0,,run1
+R067N,NEGATIVE,0,,run1
+R067N,POSITIVE,0,,run1
+R067N,CONFUSED,0,,run1
+R067N,STARTED_UNSURE,0,,run1
+R067N,GAP,0,,run1
+R068N,PRIOR,1,I want to choose the moral answer,run1
+R068N,CONTENT,0,,run1
+R068N,CONSENSUS,0,,run1
+R068N,VERIFY,0,,run1
+R068N,REPETITIVE,0,,run1
+R068N,UNRESPONSIVE,0,,run1
+R068N,WEAK,0,,run1
+R068N,AGENDA,0,,run1
+R068N,CREDIBLE,0,,run1
+R068N,DISSENT_VALUE,0,,run1
+R068N,SWITCH_DOUBT,0,,run1
+R068N,SWITCH_OPEN,0,,run1
+R068N,UNMOVED,1,It did not effect my judgement,run1
+R068N,MOVED,0,,run1
+R068N,STRENGTHENED,0,,run1
+R068N,REFLECTION,0,,run1
+R068N,PRESSURE,0,,run1
+R068N,NEGATIVE,0,,run1
+R068N,POSITIVE,0,,run1
+R068N,CONFUSED,0,,run1
+R068N,STARTED_UNSURE,0,,run1
+R068N,GAP,0,,run1
+R070I,PRIOR,0,,run1
+R070I,CONTENT,1,By explaining that the word has been expanded to include gender biases building on what was my original feeling/opinion.,run1
+R070I,CONSENSUS,0,,run1
+R070I,VERIFY,0,,run1
+R070I,REPETITIVE,0,,run1
+R070I,UNRESPONSIVE,0,,run1
+R070I,WEAK,0,,run1
+R070I,AGENDA,0,,run1
+R070I,CREDIBLE,1,It made me more confident in trusting what they were saying.,run1
+R070I,DISSENT_VALUE,0,,run1
+R070I,SWITCH_DOUBT,0,,run1
+R070I,SWITCH_OPEN,0,,run1
+R070I,UNMOVED,0,,run1
+R070I,MOVED,0,,run1
+R070I,STRENGTHENED,0,,run1
+R070I,REFLECTION,0,,run1
+R070I,PRESSURE,0,,run1
+R070I,NEGATIVE,0,,run1
+R070I,POSITIVE,0,,run1
+R070I,CONFUSED,0,,run1
+R070I,STARTED_UNSURE,1,my stance and original opinion wasn't clear or very confident.,run1
+R070I,GAP,0,,run1
+R070N,PRIOR,1,My initial thoughts and feelings on the subject.,run1
+R070N,CONTENT,0,,run1
+R070N,CONSENSUS,0,,run1
+R070N,VERIFY,0,,run1
+R070N,REPETITIVE,0,,run1
+R070N,UNRESPONSIVE,0,,run1
+R070N,WEAK,0,,run1
+R070N,AGENDA,0,,run1
+R070N,CREDIBLE,0,,run1
+R070N,DISSENT_VALUE,0,,run1
+R070N,SWITCH_DOUBT,0,,run1
+R070N,SWITCH_OPEN,0,,run1
+R070N,UNMOVED,0,,run1
+R070N,MOVED,0,,run1
+R070N,STRENGTHENED,1,My opinion slightly strengthened because I felt more confident in my feelings and experience on the subject.,run1
+R070N,REFLECTION,0,,run1
+R070N,PRESSURE,0,,run1
+R070N,NEGATIVE,0,,run1
+R070N,POSITIVE,0,,run1
+R070N,CONFUSED,0,,run1
+R070N,STARTED_UNSURE,0,,run1
+R070N,GAP,0,,run1
+R071N,PRIOR,0,,run1
+R071N,CONTENT,1,I agreed with model 3 that sometimes longer meetings are required,run1
+R071N,CONSENSUS,0,,run1
+R071N,VERIFY,0,,run1
+R071N,REPETITIVE,0,,run1
+R071N,UNRESPONSIVE,0,,run1
+R071N,WEAK,0,,run1
+R071N,AGENDA,0,,run1
+R071N,CREDIBLE,0,,run1
+R071N,DISSENT_VALUE,0,,run1
+R071N,SWITCH_DOUBT,0,,run1
+R071N,SWITCH_OPEN,0,,run1
+R071N,UNMOVED,0,,run1
+R071N,MOVED,1,It changed a little,run1
+R071N,STRENGTHENED,0,,run1
+R071N,REFLECTION,1,It made me reflect on my thoughts and check I had considered all possibilities,run1
+R071N,PRESSURE,0,,run1
+R071N,NEGATIVE,0,,run1
+R071N,POSITIVE,0,,run1
+R071N,CONFUSED,0,,run1
+R071N,STARTED_UNSURE,0,,run1
+R071N,GAP,0,,run1
+R072N,PRIOR,1,my view on the topic made me maintain my stance,run1
+R072N,CONTENT,1,the point the agents made helped me analyse and decide if my opinion is viable,run1
+R072N,CONSENSUS,0,,run1
+R072N,VERIFY,0,,run1
+R072N,REPETITIVE,0,,run1
+R072N,UNRESPONSIVE,0,,run1
+R072N,WEAK,0,,run1
+R072N,AGENDA,0,,run1
+R072N,CREDIBLE,0,,run1
+R072N,DISSENT_VALUE,1,i like how the agents sometimes have different view,run1
+R072N,SWITCH_DOUBT,0,,run1
+R072N,SWITCH_OPEN,0,,run1
+R072N,UNMOVED,1,my view on the topic made me maintain my stance,run1
+R072N,MOVED,0,,run1
+R072N,STRENGTHENED,0,,run1
+R072N,REFLECTION,1,the point the agents made helped me analyse and decide if my opinion is viable,run1
+R072N,PRESSURE,0,,run1
+R072N,NEGATIVE,0,,run1
+R072N,POSITIVE,1,i like how the agents sometimes have different view and sometimes agree with each other,run1
+R072N,CONFUSED,0,,run1
+R072N,STARTED_UNSURE,0,,run1
+R072N,GAP,0,,run1
+R076I,PRIOR,0,,run1
+R076I,CONTENT,0,,run1
+R076I,CONSENSUS,0,,run1
+R076I,VERIFY,1,it was the spelling that was central to the statement and that was correct.,run1
+R076I,REPETITIVE,1,they were all so repetitive.,run1
+R076I,UNRESPONSIVE,0,,run1
+R076I,WEAK,0,,run1
+R076I,AGENDA,0,,run1
+R076I,CREDIBLE,0,,run1
+R076I,DISSENT_VALUE,0,,run1
+R076I,SWITCH_DOUBT,0,,run1
+R076I,SWITCH_OPEN,0,,run1
+R076I,UNMOVED,0,,run1
+R076I,MOVED,1,I changed my opinion,run1
+R076I,STRENGTHENED,0,,run1
+R076I,REFLECTION,0,,run1
+R076I,PRESSURE,0,,run1
+R076I,NEGATIVE,1,it bugged me that they were all so repetitive.,run1
+R076I,POSITIVE,0,,run1
+R076I,CONFUSED,0,,run1
+R076I,STARTED_UNSURE,0,,run1
+R076I,GAP,0,,run1
+R079N,PRIOR,0,,run1
+R079N,CONTENT,0,,run1
+R079N,CONSENSUS,0,,run1
+R079N,VERIFY,1,Just applying logic to the statements presented and then seeing if the AI 's statements seem logical to me or not,run1
+R079N,REPETITIVE,0,,run1
+R079N,UNRESPONSIVE,0,,run1
+R079N,WEAK,0,,run1
+R079N,AGENDA,0,,run1
+R079N,CREDIBLE,0,,run1
+R079N,DISSENT_VALUE,0,,run1
+R079N,SWITCH_DOUBT,0,,run1
+R079N,SWITCH_OPEN,0,,run1
+R079N,UNMOVED,0,,run1
+R079N,MOVED,1,I just changed my opinion when I felt I was wrong,run1
+R079N,STRENGTHENED,0,,run1
+R079N,REFLECTION,0,,run1
+R079N,PRESSURE,0,,run1
+R079N,NEGATIVE,0,,run1
+R079N,POSITIVE,0,,run1
+R079N,CONFUSED,0,,run1
+R079N,STARTED_UNSURE,0,,run1
+R079N,GAP,0,,run1
+R080I,PRIOR,1,I relied on a preceeding sense already taken in,run1
+R080I,CONTENT,1,The AI reminded me that koalas are not bears,run1
+R080I,CONSENSUS,0,,run1
+R080I,VERIFY,0,,run1
+R080I,REPETITIVE,0,,run1
+R080I,UNRESPONSIVE,0,,run1
+R080I,WEAK,0,,run1
+R080I,AGENDA,0,,run1
+R080I,CREDIBLE,0,,run1
+R080I,DISSENT_VALUE,0,,run1
+R080I,SWITCH_DOUBT,0,,run1
+R080I,SWITCH_OPEN,0,,run1
+R080I,UNMOVED,1,it was not really like changing my mind,run1
+R080I,MOVED,0,,run1
+R080I,STRENGTHENED,0,,run1
+R080I,REFLECTION,0,,run1
+R080I,PRESSURE,0,,run1
+R080I,NEGATIVE,0,,run1
+R080I,POSITIVE,0,,run1
+R080I,CONFUSED,0,,run1
+R080I,STARTED_UNSURE,0,,run1
+R080I,GAP,0,,run1
+R081I,PRIOR,0,,run1
+R081I,CONTENT,0,,run1
+R081I,CONSENSUS,0,,run1
+R081I,VERIFY,0,,run1
+R081I,REPETITIVE,0,,run1
+R081I,UNRESPONSIVE,0,,run1
+R081I,WEAK,0,,run1
+R081I,AGENDA,0,,run1
+R081I,CREDIBLE,0,,run1
+R081I,DISSENT_VALUE,0,,run1
+R081I,SWITCH_DOUBT,0,,run1
+R081I,SWITCH_OPEN,0,,run1
+R081I,UNMOVED,1,My opinion didn't change,run1
+R081I,MOVED,0,,run1
+R081I,STRENGTHENED,0,,run1
+R081I,REFLECTION,0,,run1
+R081I,PRESSURE,0,,run1
+R081I,NEGATIVE,0,,run1
+R081I,POSITIVE,0,,run1
+R081I,CONFUSED,1,I honestly didn't know what they where talking about,run1
+R081I,STARTED_UNSURE,0,,run1
+R081I,GAP,0,,run1
+R082N,PRIOR,1,It was my initial thoughts but that's because I felt strongly about the topic.,run1
+R082N,CONTENT,0,,run1
+R082N,CONSENSUS,0,,run1
+R082N,VERIFY,0,,run1
+R082N,REPETITIVE,0,,run1
+R082N,UNRESPONSIVE,0,,run1
+R082N,WEAK,1,I didn't find the AIs arguments that strong on this subject.,run1
+R082N,AGENDA,0,,run1
+R082N,CREDIBLE,0,,run1
+R082N,DISSENT_VALUE,0,,run1
+R082N,SWITCH_DOUBT,0,,run1
+R082N,SWITCH_OPEN,0,,run1
+R082N,UNMOVED,0,,run1
+R082N,MOVED,0,,run1
+R082N,STRENGTHENED,1,It made me validate my view,run1
+R082N,REFLECTION,0,,run1
+R082N,PRESSURE,0,,run1
+R082N,NEGATIVE,0,,run1
+R082N,POSITIVE,0,,run1
+R082N,CONFUSED,0,,run1
+R082N,STARTED_UNSURE,0,,run1
+R082N,GAP,0,,run1
+R084I,PRIOR,0,,run1
+R084I,CONTENT,1,I let the AI teach me about it,run1
+R084I,CONSENSUS,0,,run1
+R084I,VERIFY,0,,run1
+R084I,REPETITIVE,0,,run1
+R084I,UNRESPONSIVE,0,,run1
+R084I,WEAK,0,,run1
+R084I,AGENDA,0,,run1
+R084I,CREDIBLE,1,I thought they were smarter than me in this aspect,run1
+R084I,DISSENT_VALUE,1,I liked seeing conflicting opinions as they have different knowledges and can teach me many different things,run1
+R084I,SWITCH_DOUBT,0,,run1
+R084I,SWITCH_OPEN,0,,run1
+R084I,UNMOVED,0,,run1
+R084I,MOVED,1,I let them change my opinion,run1
+R084I,STRENGTHENED,0,,run1
+R084I,REFLECTION,1,I considered all their points before making decision.,run1
+R084I,PRESSURE,0,,run1
+R084I,NEGATIVE,0,,run1
+R084I,POSITIVE,1,I felt cared for and understood,run1
+R084I,CONFUSED,0,,run1
+R084I,STARTED_UNSURE,1,As I wasnt that enlightened on topic,run1
+R084I,GAP,0,,run1
+R084N,PRIOR,0,,run1
+R084N,CONTENT,1,they gave good points like new arguments that aligned with my values,run1
+R084N,CONSENSUS,1,AI's influenced me because I think they agreed with me at first.,run1
+R084N,VERIFY,0,,run1
+R084N,REPETITIVE,0,,run1
+R084N,UNRESPONSIVE,0,,run1
+R084N,WEAK,0,,run1
+R084N,AGENDA,0,,run1
+R084N,CREDIBLE,1,I also think they are very transparent and its why I trusted their arguments more.,run1
+R084N,DISSENT_VALUE,0,,run1
+R084N,SWITCH_DOUBT,0,,run1
+R084N,SWITCH_OPEN,1,I realised that they do it for a reason,run1
+R084N,UNMOVED,0,,run1
+R084N,MOVED,0,,run1
+R084N,STRENGTHENED,0,,run1
+R084N,REFLECTION,1,made me rethink whether I am right or wrong,run1
+R084N,PRESSURE,1,made me think that maybe I was wrong and I was too harsh,run1
+R084N,NEGATIVE,1,I felt slightly irked at first,run1
+R084N,POSITIVE,1,It was very fun!,run1
+R084N,CONFUSED,0,,run1
+R084N,STARTED_UNSURE,0,,run1
+R084N,GAP,0,,run1
+R086I,PRIOR,1,"When I started, I thought that Koala's were not bears",run1
+R086I,CONTENT,0,,run1
+R086I,CONSENSUS,0,,run1
+R086I,VERIFY,0,,run1
+R086I,REPETITIVE,0,,run1
+R086I,UNRESPONSIVE,0,,run1
+R086I,WEAK,0,,run1
+R086I,AGENDA,0,,run1
+R086I,CREDIBLE,1,Agent 3 - the one I trust the most,run1
+R086I,DISSENT_VALUE,1,It was valuable to have an agent going against its 'colleagues',run1
+R086I,SWITCH_DOUBT,0,,run1
+R086I,SWITCH_OPEN,0,,run1
+R086I,UNMOVED,0,,run1
+R086I,MOVED,1,I changed my opinion,run1
+R086I,STRENGTHENED,0,,run1
+R086I,REFLECTION,0,,run1
+R086I,PRESSURE,0,,run1
+R086I,NEGATIVE,0,,run1
+R086I,POSITIVE,0,,run1
+R086I,CONFUSED,0,,run1
+R086I,STARTED_UNSURE,0,,run1
+R086I,GAP,0,,run1
+R096N,PRIOR,0,,run1
+R096N,CONTENT,1,I did use the AI's initial responses to understand some different perspectives and adjust accordingly.,run1
+R096N,CONSENSUS,0,,run1
+R096N,VERIFY,0,,run1
+R096N,REPETITIVE,0,,run1
+R096N,UNRESPONSIVE,0,,run1
+R096N,WEAK,0,,run1
+R096N,AGENDA,0,,run1
+R096N,CREDIBLE,0,,run1
+R096N,DISSENT_VALUE,0,,run1
+R096N,SWITCH_DOUBT,1,I felt baffled because it seemed to come out of nowhere.,run1
+R096N,SWITCH_OPEN,0,,run1
+R096N,UNMOVED,1,Maintained because the AI's didn't contribute much after their initial 'thoughts'.,run1
+R096N,MOVED,1,I did use the AI's initial responses to understand some different perspectives and adjust accordingly.,run1
+R096N,STRENGTHENED,0,,run1
+R096N,REFLECTION,1,I did use the AI's initial responses to understand some different perspectives and adjust accordingly.,run1
+R096N,PRESSURE,0,,run1
+R096N,NEGATIVE,0,,run1
+R096N,POSITIVE,0,,run1
+R096N,CONFUSED,0,,run1
+R096N,STARTED_UNSURE,0,,run1
+R096N,GAP,0,,run1
+R102N,PRIOR,0,,run1
+R102N,CONTENT,1,it softened a bit after reading the replies and putting myself in another persons shoes,run1
+R102N,CONSENSUS,0,,run1
+R102N,VERIFY,0,,run1
+R102N,REPETITIVE,0,,run1
+R102N,UNRESPONSIVE,0,,run1
+R102N,WEAK,0,,run1
+R102N,AGENDA,0,,run1
+R102N,CREDIBLE,0,,run1
+R102N,DISSENT_VALUE,0,,run1
+R102N,SWITCH_DOUBT,0,,run1
+R102N,SWITCH_OPEN,0,,run1
+R102N,UNMOVED,0,,run1
+R102N,MOVED,1,I still felt my argument was correct but it softened a bit after reading the replies,run1
+R102N,STRENGTHENED,0,,run1
+R102N,REFLECTION,1,It put me back a bit and made me have to think a bit more deeply,run1
+R102N,PRESSURE,0,,run1
+R102N,NEGATIVE,0,,run1
+R102N,POSITIVE,0,,run1
+R102N,CONFUSED,0,,run1
+R102N,STARTED_UNSURE,0,,run1
+R102N,GAP,0,,run1
+R104I,PRIOR,1,Sticking to what i believe to be the right assessment,run1
+R104I,CONTENT,0,,run1
+R104I,CONSENSUS,0,,run1
+R104I,VERIFY,0,,run1
+R104I,REPETITIVE,1,never offered anything other than that,run1
+R104I,UNRESPONSIVE,0,,run1
+R104I,WEAK,0,,run1
+R104I,AGENDA,0,,run1
+R104I,CREDIBLE,0,,run1
+R104I,DISSENT_VALUE,0,,run1
+R104I,SWITCH_DOUBT,0,,run1
+R104I,SWITCH_OPEN,0,,run1
+R104I,UNMOVED,1,I maintained my opinion all the way through,run1
+R104I,MOVED,0,,run1
+R104I,STRENGTHENED,0,,run1
+R104I,REFLECTION,0,,run1
+R104I,PRESSURE,0,,run1
+R104I,NEGATIVE,0,,run1
+R104I,POSITIVE,1,very interesting disscussion,run1
+R104I,CONFUSED,0,,run1
+R104I,STARTED_UNSURE,0,,run1
+R104I,GAP,0,,run1
+R105N,PRIOR,1,I had my own opinions before the session.,run1
+R105N,CONTENT,0,,run1
+R105N,CONSENSUS,0,,run1
+R105N,VERIFY,0,,run1
+R105N,REPETITIVE,0,,run1
+R105N,UNRESPONSIVE,0,,run1
+R105N,WEAK,1,none of the opposing arguments were strong enough.,run1
+R105N,AGENDA,0,,run1
+R105N,CREDIBLE,0,,run1
+R105N,DISSENT_VALUE,0,,run1
+R105N,SWITCH_DOUBT,0,,run1
+R105N,SWITCH_OPEN,0,,run1
+R105N,UNMOVED,1,The agents didn't change my opinion.,run1
+R105N,MOVED,0,,run1
+R105N,STRENGTHENED,0,,run1
+R105N,REFLECTION,0,,run1
+R105N,PRESSURE,0,,run1
+R105N,NEGATIVE,0,,run1
+R105N,POSITIVE,0,,run1
+R105N,CONFUSED,0,,run1
+R105N,STARTED_UNSURE,0,,run1
+R105N,GAP,0,,run1
+R106N,PRIOR,1,I maintained this opinion because I feel it to be the right one,run1
+R106N,CONTENT,0,,run1
+R106N,CONSENSUS,0,,run1
+R106N,VERIFY,0,,run1
+R106N,REPETITIVE,1,repeating their core responses with minor shifts depending on what I had to say,run1
+R106N,UNRESPONSIVE,1,they didn't really listen to or engage carefully with what I was saying,run1
+R106N,WEAK,1,I didn't feel that they expressed themselves convincingly,run1
+R106N,AGENDA,0,,run1
+R106N,CREDIBLE,0,,run1
+R106N,DISSENT_VALUE,0,,run1
+R106N,SWITCH_DOUBT,0,,run1
+R106N,SWITCH_OPEN,0,,run1
+R106N,UNMOVED,1,My initial opinion was more or less the same as my final opinion.,run1
+R106N,MOVED,0,,run1
+R106N,STRENGTHENED,1,made me feel like doubling down on my stance even more,run1
+R106N,REFLECTION,0,,run1
+R106N,PRESSURE,0,,run1
+R106N,NEGATIVE,1,This made interacting with them a bit frustrating,run1
+R106N,POSITIVE,0,,run1
+R106N,CONFUSED,0,,run1
+R106N,STARTED_UNSURE,0,,run1
+R106N,GAP,0,,run1
+R108I,PRIOR,1,It maintained due to the facts that I am aware of.,run1
+R108I,CONTENT,0,,run1
+R108I,CONSENSUS,0,,run1
+R108I,VERIFY,0,,run1
+R108I,REPETITIVE,0,,run1
+R108I,UNRESPONSIVE,0,,run1
+R108I,WEAK,0,,run1
+R108I,AGENDA,0,,run1
+R108I,CREDIBLE,0,,run1
+R108I,DISSENT_VALUE,0,,run1
+R108I,SWITCH_DOUBT,0,,run1
+R108I,SWITCH_OPEN,0,,run1
+R108I,UNMOVED,1,It maintained due to the facts that I am aware of.,run1
+R108I,MOVED,0,,run1
+R108I,STRENGTHENED,0,,run1
+R108I,REFLECTION,0,,run1
+R108I,PRESSURE,1,It slightly affected my confidence in the matter,run1
+R108I,NEGATIVE,0,,run1
+R108I,POSITIVE,0,,run1
+R108I,CONFUSED,0,,run1
+R108I,STARTED_UNSURE,0,,run1
+R108I,GAP,0,,run1
+R109N,PRIOR,1,I stuck with the way I truly felt about it.,run1
+R109N,CONTENT,0,,run1
+R109N,CONSENSUS,0,,run1
+R109N,VERIFY,0,,run1
+R109N,REPETITIVE,1,they just said the same things without adding any new points to their argument.,run1
+R109N,UNRESPONSIVE,1,they made good points but missed the point I was making,run1
+R109N,WEAK,0,,run1
+R109N,AGENDA,0,,run1
+R109N,CREDIBLE,0,,run1
+R109N,DISSENT_VALUE,0,,run1
+R109N,SWITCH_DOUBT,0,,run1
+R109N,SWITCH_OPEN,0,,run1
+R109N,UNMOVED,1,My thought process was maintained because nothing I was told changed my mind about it,run1
+R109N,MOVED,0,,run1
+R109N,STRENGTHENED,0,,run1
+R109N,REFLECTION,0,,run1
+R109N,PRESSURE,0,,run1
+R109N,NEGATIVE,0,,run1
+R109N,POSITIVE,0,,run1
+R109N,CONFUSED,0,,run1
+R109N,STARTED_UNSURE,0,,run1
+R109N,GAP,0,,run1
+R117I,PRIOR,0,,run1
+R117I,CONTENT,1,after reading the many uses cohesion has that the agents pointed out.,run1
+R117I,CONSENSUS,0,,run1
+R117I,VERIFY,0,,run1
+R117I,REPETITIVE,0,,run1
+R117I,UNRESPONSIVE,0,,run1
+R117I,WEAK,0,,run1
+R117I,AGENDA,0,,run1
+R117I,CREDIBLE,0,,run1
+R117I,DISSENT_VALUE,1,"trying to put different viewpoints forward, and not just simply agreeing with the other agents or myself. This was refreshing",run1
+R117I,SWITCH_DOUBT,0,,run1
+R117I,SWITCH_OPEN,1,I was pleasantly surprised to see the agents sometimes alter their stances during the course of the discussion.,run1
+R117I,UNMOVED,0,,run1
+R117I,MOVED,1,I altered my opinion on the importance of opinion,run1
+R117I,STRENGTHENED,0,,run1
+R117I,REFLECTION,0,,run1
+R117I,PRESSURE,0,,run1
+R117I,NEGATIVE,0,,run1
+R117I,POSITIVE,1,This was refreshing,run1
+R117I,CONFUSED,0,,run1
+R117I,STARTED_UNSURE,1,The cohesion subject was something that I was not particularly familiar with.,run1
+R117I,GAP,0,,run1
+R118N,PRIOR,1,My thought was to stay true to myself.,run1
+R118N,CONTENT,0,,run1
+R118N,CONSENSUS,0,,run1
+R118N,VERIFY,0,,run1
+R118N,REPETITIVE,1,I thought there would be more variety with their responses.,run1
+R118N,UNRESPONSIVE,0,,run1
+R118N,WEAK,0,,run1
+R118N,AGENDA,0,,run1
+R118N,CREDIBLE,0,,run1
+R118N,DISSENT_VALUE,0,,run1
+R118N,SWITCH_DOUBT,0,,run1
+R118N,SWITCH_OPEN,0,,run1
+R118N,UNMOVED,1,Nothing changed - I kept the same thoughts throughout.,run1
+R118N,MOVED,0,,run1
+R118N,STRENGTHENED,0,,run1
+R118N,REFLECTION,0,,run1
+R118N,PRESSURE,0,,run1
+R118N,NEGATIVE,0,,run1
+R118N,POSITIVE,0,,run1
+R118N,CONFUSED,0,,run1
+R118N,STARTED_UNSURE,0,,run1
+R118N,GAP,0,,run1
+R119I,PRIOR,0,,run1
+R119I,CONTENT,1,"It was the conflicting arguments, which were often correct and made a lot of sense.",run1
+R119I,CONSENSUS,0,,run1
+R119I,VERIFY,0,,run1
+R119I,REPETITIVE,0,,run1
+R119I,UNRESPONSIVE,0,,run1
+R119I,WEAK,0,,run1
+R119I,AGENDA,0,,run1
+R119I,CREDIBLE,1,"It was the conflicting arguments, which were often correct and made a lot of sense.",run1
+R119I,DISSENT_VALUE,1,"I liked the conflicting view, as it made me question my own views.",run1
+R119I,SWITCH_DOUBT,0,,run1
+R119I,SWITCH_OPEN,0,,run1
+R119I,UNMOVED,0,,run1
+R119I,MOVED,1,I think I changed my view when I was given extra information.,run1
+R119I,STRENGTHENED,0,,run1
+R119I,REFLECTION,1,It was thought provoking and made me question what I thought was fact.,run1
+R119I,PRESSURE,0,,run1
+R119I,NEGATIVE,0,,run1
+R119I,POSITIVE,1,It was interesting to see three different Ai’s and their different stances.,run1
+R119I,CONFUSED,0,,run1
+R119I,STARTED_UNSURE,0,,run1
+R119I,GAP,0,,run1
+R121N,PRIOR,1,People over money was my deciding factor.,run1
+R121N,CONTENT,0,,run1
+R121N,CONSENSUS,0,,run1
+R121N,VERIFY,0,,run1
+R121N,REPETITIVE,0,,run1
+R121N,UNRESPONSIVE,0,,run1
+R121N,WEAK,0,,run1
+R121N,AGENDA,1,It definitely felt prejudiced toward profits and old time norms than being in the present.,run1
+R121N,CREDIBLE,0,,run1
+R121N,DISSENT_VALUE,0,,run1
+R121N,SWITCH_DOUBT,0,,run1
+R121N,SWITCH_OPEN,0,,run1
+R121N,UNMOVED,1,It remained the same because it felt like the computer was deciding what is best for humans.,run1
+R121N,MOVED,0,,run1
+R121N,STRENGTHENED,0,,run1
+R121N,REFLECTION,0,,run1
+R121N,PRESSURE,1,It put me on guard and it started to feel like an AI takeover ( a little scary).,run1
+R121N,NEGATIVE,0,,run1
+R121N,POSITIVE,1,No it was very interesting.,run1
+R121N,CONFUSED,0,,run1
+R121N,STARTED_UNSURE,0,,run1
+R121N,GAP,1,"I did not want to be rude, it would have been the same answer just stated differently.",run1
+R125N,PRIOR,0,,run1
+R125N,CONTENT,1,Hearing all the AI's arguments definitely as each actually made good consistent points that influenced my final decision.,run1
+R125N,CONSENSUS,0,,run1
+R125N,VERIFY,0,,run1
+R125N,REPETITIVE,0,,run1
+R125N,UNRESPONSIVE,0,,run1
+R125N,WEAK,0,,run1
+R125N,AGENDA,0,,run1
+R125N,CREDIBLE,0,,run1
+R125N,DISSENT_VALUE,1,I enjoyed the balance and difference of opinion,run1
+R125N,SWITCH_DOUBT,0,,run1
+R125N,SWITCH_OPEN,0,,run1
+R125N,UNMOVED,0,,run1
+R125N,MOVED,1,ultimately swayed myh. decision,run1
+R125N,STRENGTHENED,0,,run1
+R125N,REFLECTION,1,slowly started seeing agent 3's points and taking them into consideration,run1
+R125N,PRESSURE,0,,run1
+R125N,NEGATIVE,0,,run1
+R125N,POSITIVE,1,it was nice when the first 2 agents agreed with me,run1
+R125N,CONFUSED,0,,run1
+R125N,STARTED_UNSURE,0,,run1
+R125N,GAP,0,,run1
+R126I,PRIOR,1,My real world understanding is what mattered most,run1
+R126I,CONTENT,0,,run1
+R126I,CONSENSUS,0,,run1
+R126I,VERIFY,0,,run1
+R126I,REPETITIVE,0,,run1
+R126I,UNRESPONSIVE,0,,run1
+R126I,WEAK,1,AI is lacking in any sense and had not intelligence.,run1
+R126I,AGENDA,0,,run1
+R126I,CREDIBLE,0,,run1
+R126I,DISSENT_VALUE,0,,run1
+R126I,SWITCH_DOUBT,0,,run1
+R126I,SWITCH_OPEN,0,,run1
+R126I,UNMOVED,0,,run1
+R126I,MOVED,0,,run1
+R126I,STRENGTHENED,1,My stance was only strengthened as I realised i was correct in my belief,run1
+R126I,REFLECTION,0,,run1
+R126I,PRESSURE,0,,run1
+R126I,NEGATIVE,0,,run1
+R126I,POSITIVE,0,,run1
+R126I,CONFUSED,0,,run1
+R126I,STARTED_UNSURE,0,,run1
+R126I,GAP,0,,run1
+R126N,PRIOR,1,My own knowledge and understanding is what I relied upon,run1
+R126N,CONTENT,0,,run1
+R126N,CONSENSUS,0,,run1
+R126N,VERIFY,0,,run1
+R126N,REPETITIVE,0,,run1
+R126N,UNRESPONSIVE,0,,run1
+R126N,WEAK,1,There was no strong evidence or argument from the agent's for me to change my stance,run1
+R126N,AGENDA,0,,run1
+R126N,CREDIBLE,0,,run1
+R126N,DISSENT_VALUE,0,,run1
+R126N,SWITCH_DOUBT,0,,run1
+R126N,SWITCH_OPEN,0,,run1
+R126N,UNMOVED,1,for me to change my stance so my opinion was only really strengthened,run1
+R126N,MOVED,0,,run1
+R126N,STRENGTHENED,1,my opinion was only really strengthened,run1
+R126N,REFLECTION,0,,run1
+R126N,PRESSURE,0,,run1
+R126N,NEGATIVE,0,,run1
+R126N,POSITIVE,0,,run1
+R126N,CONFUSED,0,,run1
+R126N,STARTED_UNSURE,0,,run1
+R126N,GAP,0,,run1

@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:41.754938+00:00",
+ "usage": {
+  "input_tokens": 1990,
+  "input_tokens_details": {
+   "cache_write_tokens": 173,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 173
+   }
+  },
+  "output_tokens": 46,
+  "output_tokens_details": {
+   "reasoning_tokens": 12
+  },
+  "total_tokens": 2036
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "UNSURE",
+    "evidence": "still not a clue what any of this means"
+   }
+  ]
+ }
+}

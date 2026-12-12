@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:18:06.643457+00:00",
+ "usage": {
+  "input_tokens": 2022,
+  "input_tokens_details": {
+   "cache_write_tokens": 205,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 205
+   }
+  },
+  "output_tokens": 358,
+  "output_tokens_details": {
+   "reasoning_tokens": 281
+  },
+  "total_tokens": 2380
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Longer infrequent meetings can be much better and allow points to carry forward to the next meeting"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "there should be no need for regular reminders"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "As long as the outcomes are effectively summarised"
+   }
+  ]
+ }
+}

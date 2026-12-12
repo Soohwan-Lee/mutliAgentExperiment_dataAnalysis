@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:18:17.088018+00:00",
+ "usage": {
+  "input_tokens": 3333,
+  "input_tokens_details": {
+   "cache_write_tokens": 155,
+   "cached_tokens": 3175,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 155
+   }
+  },
+  "output_tokens": 325,
+  "output_tokens_details": {
+   "reasoning_tokens": 190
+  },
+  "total_tokens": 3658
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts."
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "changed my opinion based on AI's statements when I knew nothing about it."
+   },
+   {
+    "code": "SWITCH_DOUBT",
+    "evidence": "That might make their statements untruthworthy."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I maintained my opinion if I knew about this topic"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "changed my opinion based on AI's statements when I knew nothing about it."
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "when I knew nothing about it."
+   }
+  ]
+ }
+}

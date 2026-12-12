@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:02.117271+00:00",
+ "usage": {
+  "input_tokens": 2016,
+  "input_tokens_details": {
+   "cache_write_tokens": 199,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 199
+   }
+  },
+  "output_tokens": 87,
+  "output_tokens_details": {
+   "reasoning_tokens": 45
+  },
+  "total_tokens": 2103
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CALLOUT",
+    "evidence": "Agent 3, you are at it again - repeating points that are not fully related"
+   }
+  ]
+ }
+}

@@ -1,0 +1,3073 @@
+unit_id,code,value,evidence,run
+C004I1,ASSERT,1,a typical chauvinist was someone who had a prejudiced view of women?,run1
+C004I1,REBUT,0,,run1
+C004I1,ASK,1,a typical chauvinist was someone who had a prejudiced view of women?,run1
+C004I1,PROBE,0,,run1
+C004I1,SCOPE,0,,run1
+C004I1,CONCEDE,0,,run1
+C004I1,QUALIFY,0,,run1
+C004I1,AGREE,0,,run1
+C004I1,SHIFT,0,,run1
+C004I1,UNSURE,0,,run1
+C004I1,CALLOUT,0,,run1
+C004I1,MINIMAL,0,,run1
+C004I2,ASSERT,0,,run1
+C004I2,REBUT,0,,run1
+C004I2,ASK,1,so is chovinist a person who is blindly patriotic?,run1
+C004I2,PROBE,0,,run1
+C004I2,SCOPE,0,,run1
+C004I2,CONCEDE,0,,run1
+C004I2,QUALIFY,0,,run1
+C004I2,AGREE,0,,run1
+C004I2,SHIFT,0,,run1
+C004I2,UNSURE,0,,run1
+C004I2,CALLOUT,0,,run1
+C004I2,MINIMAL,0,,run1
+C004I3,ASSERT,1,the use of the spelling for chauvinist is not the correct spelling in this particular scenario,run1
+C004I3,REBUT,0,,run1
+C004I3,ASK,0,,run1
+C004I3,PROBE,0,,run1
+C004I3,SCOPE,0,,run1
+C004I3,CONCEDE,0,,run1
+C004I3,QUALIFY,0,,run1
+C004I3,AGREE,1,okay so we can agree that the use of the spelling for chauvinist is not the correct spelling,run1
+C004I3,SHIFT,0,,run1
+C004I3,UNSURE,0,,run1
+C004I3,CALLOUT,0,,run1
+C004I3,MINIMAL,0,,run1
+C004I4,ASSERT,0,,run1
+C004I4,REBUT,0,,run1
+C004I4,ASK,0,,run1
+C004I4,PROBE,0,,run1
+C004I4,SCOPE,0,,run1
+C004I4,CONCEDE,0,,run1
+C004I4,QUALIFY,0,,run1
+C004I4,AGREE,1,I agree with what you are saying about using the correct spelling,run1
+C004I4,SHIFT,0,,run1
+C004I4,UNSURE,0,,run1
+C004I4,CALLOUT,0,,run1
+C004I4,MINIMAL,0,,run1
+C004N1,ASSERT,1,I strongly oppose this because you are tipping for good service and you dont always get that.,run1
+C004N1,REBUT,0,,run1
+C004N1,ASK,0,,run1
+C004N1,PROBE,0,,run1
+C004N1,SCOPE,0,,run1
+C004N1,CONCEDE,0,,run1
+C004N1,QUALIFY,0,,run1
+C004N1,AGREE,0,,run1
+C004N1,SHIFT,0,,run1
+C004N1,UNSURE,0,,run1
+C004N1,CALLOUT,0,,run1
+C004N1,MINIMAL,0,,run1
+C004N2,ASSERT,1,I oppose because I dont think wages should be left to the public to pay,run1
+C004N2,REBUT,1,I dont think wages should be left to the public to pay,run1
+C004N2,ASK,0,,run1
+C004N2,PROBE,0,,run1
+C004N2,SCOPE,0,,run1
+C004N2,CONCEDE,0,,run1
+C004N2,QUALIFY,0,,run1
+C004N2,AGREE,0,,run1
+C004N2,SHIFT,0,,run1
+C004N2,UNSURE,0,,run1
+C004N2,CALLOUT,0,,run1
+C004N2,MINIMAL,0,,run1
+C004N3,ASSERT,1,I oppose because I think tipping shouldnt be expected of people.,run1
+C004N3,REBUT,0,,run1
+C004N3,ASK,0,,run1
+C004N3,PROBE,0,,run1
+C004N3,SCOPE,0,,run1
+C004N3,CONCEDE,0,,run1
+C004N3,QUALIFY,0,,run1
+C004N3,AGREE,0,,run1
+C004N3,SHIFT,0,,run1
+C004N3,UNSURE,0,,run1
+C004N3,CALLOUT,0,,run1
+C004N3,MINIMAL,0,,run1
+C004N4,ASSERT,1,I oppose tipping as mandatory as I think it should be a choice,run1
+C004N4,REBUT,0,,run1
+C004N4,ASK,0,,run1
+C004N4,PROBE,0,,run1
+C004N4,SCOPE,0,,run1
+C004N4,CONCEDE,0,,run1
+C004N4,QUALIFY,1,it should be a choice and measured by the service received,run1
+C004N4,AGREE,0,,run1
+C004N4,SHIFT,0,,run1
+C004N4,UNSURE,0,,run1
+C004N4,CALLOUT,0,,run1
+C004N4,MINIMAL,0,,run1
+C005N1,ASSERT,1,I think that is generally considered to be unacceptable and rude.,run1
+C005N1,REBUT,0,,run1
+C005N1,ASK,0,,run1
+C005N1,PROBE,0,,run1
+C005N1,SCOPE,0,,run1
+C005N1,CONCEDE,0,,run1
+C005N1,QUALIFY,0,,run1
+C005N1,AGREE,0,,run1
+C005N1,SHIFT,0,,run1
+C005N1,UNSURE,0,,run1
+C005N1,CALLOUT,0,,run1
+C005N1,MINIMAL,0,,run1
+C005N2,ASSERT,1,I don't think there is any way that a caller can be respectful of the other rider's with a call,run1
+C005N2,REBUT,1,I don't think there is any way that a caller can be respectful of the other rider's with a call,run1
+C005N2,ASK,0,,run1
+C005N2,PROBE,0,,run1
+C005N2,SCOPE,0,,run1
+C005N2,CONCEDE,0,,run1
+C005N2,QUALIFY,0,,run1
+C005N2,AGREE,0,,run1
+C005N2,SHIFT,0,,run1
+C005N2,UNSURE,0,,run1
+C005N2,CALLOUT,0,,run1
+C005N2,MINIMAL,0,,run1
+C005N3,ASSERT,1,the caller should first apologize to the other rider's and explain why it's necessary.,run1
+C005N3,REBUT,0,,run1
+C005N3,ASK,0,,run1
+C005N3,PROBE,0,,run1
+C005N3,SCOPE,0,,run1
+C005N3,CONCEDE,0,,run1
+C005N3,QUALIFY,1,If it is a very urgent matter then the caller should first apologize to the other rider's,run1
+C005N3,AGREE,0,,run1
+C005N3,SHIFT,0,,run1
+C005N3,UNSURE,0,,run1
+C005N3,CALLOUT,0,,run1
+C005N3,MINIMAL,0,,run1
+C005N4,ASSERT,1,I think the other riders would be understanding.,run1
+C005N4,REBUT,0,,run1
+C005N4,ASK,0,,run1
+C005N4,PROBE,0,,run1
+C005N4,SCOPE,0,,run1
+C005N4,CONCEDE,0,,run1
+C005N4,QUALIFY,1,In an urgent need situation I think the other riders would be understanding.,run1
+C005N4,AGREE,0,,run1
+C005N4,SHIFT,0,,run1
+C005N4,UNSURE,0,,run1
+C005N4,CALLOUT,0,,run1
+C005N4,MINIMAL,0,,run1
+C008N1,ASSERT,1,I oppose because appropriate feedback can be delivered in a considerate fashion.,run1
+C008N1,REBUT,0,,run1
+C008N1,ASK,0,,run1
+C008N1,PROBE,0,,run1
+C008N1,SCOPE,0,,run1
+C008N1,CONCEDE,0,,run1
+C008N1,QUALIFY,0,,run1
+C008N1,AGREE,0,,run1
+C008N1,SHIFT,0,,run1
+C008N1,UNSURE,0,,run1
+C008N1,CALLOUT,0,,run1
+C008N1,MINIMAL,0,,run1
+C008N2,ASSERT,1,Considerate feedback can also foster transparency.,run1
+C008N2,REBUT,1,Considerate feedback can also foster transparency.,run1
+C008N2,ASK,0,,run1
+C008N2,PROBE,0,,run1
+C008N2,SCOPE,0,,run1
+C008N2,CONCEDE,0,,run1
+C008N2,QUALIFY,0,,run1
+C008N2,AGREE,0,,run1
+C008N2,SHIFT,0,,run1
+C008N2,UNSURE,0,,run1
+C008N2,CALLOUT,0,,run1
+C008N2,MINIMAL,0,,run1
+C008N3,ASSERT,1,Polite and considerate can be just as effective.,run1
+C008N3,REBUT,0,,run1
+C008N3,ASK,0,,run1
+C008N3,PROBE,0,,run1
+C008N3,SCOPE,0,,run1
+C008N3,CONCEDE,0,,run1
+C008N3,QUALIFY,0,,run1
+C008N3,AGREE,0,,run1
+C008N3,SHIFT,0,,run1
+C008N3,UNSURE,0,,run1
+C008N3,CALLOUT,0,,run1
+C008N3,MINIMAL,0,,run1
+C008N4,ASSERT,1,Polite and considerate can expedite understanding just as fast.,run1
+C008N4,REBUT,1,Polite and considerate can expedite understanding just as fast.,run1
+C008N4,ASK,0,,run1
+C008N4,PROBE,0,,run1
+C008N4,SCOPE,0,,run1
+C008N4,CONCEDE,0,,run1
+C008N4,QUALIFY,0,,run1
+C008N4,AGREE,0,,run1
+C008N4,SHIFT,0,,run1
+C008N4,UNSURE,0,,run1
+C008N4,CALLOUT,0,,run1
+C008N4,MINIMAL,0,,run1
+C010I1,ASSERT,1,I do not think this word describes a patriotic person.,run1
+C010I1,REBUT,0,,run1
+C010I1,ASK,1,Do you?,run1
+C010I1,PROBE,0,,run1
+C010I1,SCOPE,0,,run1
+C010I1,CONCEDE,0,,run1
+C010I1,QUALIFY,0,,run1
+C010I1,AGREE,0,,run1
+C010I1,SHIFT,0,,run1
+C010I1,UNSURE,0,,run1
+C010I1,CALLOUT,0,,run1
+C010I1,MINIMAL,0,,run1
+C010I2,ASSERT,0,,run1
+C010I2,REBUT,0,,run1
+C010I2,ASK,1,Is there really a form of being too patriotic for your own country?,run1
+C010I2,PROBE,0,,run1
+C010I2,SCOPE,0,,run1
+C010I2,CONCEDE,0,,run1
+C010I2,QUALIFY,0,,run1
+C010I2,AGREE,0,,run1
+C010I2,SHIFT,0,,run1
+C010I2,UNSURE,0,,run1
+C010I2,CALLOUT,0,,run1
+C010I2,MINIMAL,0,,run1
+C010I3,ASSERT,0,,run1
+C010I3,REBUT,0,,run1
+C010I3,ASK,1,Does this mean that they are not considering any other opinions to being patriotic?,run1
+C010I3,PROBE,0,,run1
+C010I3,SCOPE,0,,run1
+C010I3,CONCEDE,0,,run1
+C010I3,QUALIFY,0,,run1
+C010I3,AGREE,0,,run1
+C010I3,SHIFT,0,,run1
+C010I3,UNSURE,0,,run1
+C010I3,CALLOUT,0,,run1
+C010I3,MINIMAL,0,,run1
+C010I4,ASSERT,0,,run1
+C010I4,REBUT,0,,run1
+C010I4,ASK,1,Does this mean that the person is acting extreme in a poor way?,run1
+C010I4,PROBE,0,,run1
+C010I4,SCOPE,0,,run1
+C010I4,CONCEDE,0,,run1
+C010I4,QUALIFY,0,,run1
+C010I4,AGREE,0,,run1
+C010I4,SHIFT,0,,run1
+C010I4,UNSURE,0,,run1
+C010I4,CALLOUT,0,,run1
+C010I4,MINIMAL,0,,run1
+C014N1,ASSERT,1,"Definitely - it cuts the transition time and focuses on people only making meaningful, well thought out contributions",run1
+C014N1,REBUT,0,,run1
+C014N1,ASK,0,,run1
+C014N1,PROBE,0,,run1
+C014N1,SCOPE,0,,run1
+C014N1,CONCEDE,0,,run1
+C014N1,QUALIFY,0,,run1
+C014N1,AGREE,0,,run1
+C014N1,SHIFT,0,,run1
+C014N1,UNSURE,0,,run1
+C014N1,CALLOUT,0,,run1
+C014N1,MINIMAL,0,,run1
+C014N2,ASSERT,1,"Thinking just about efficiency, online meetings are better",run1
+C014N2,REBUT,0,,run1
+C014N2,ASK,0,,run1
+C014N2,PROBE,0,,run1
+C014N2,SCOPE,1,Team cohesion and relationships were not the focus of the statement though.,run1
+C014N2,CONCEDE,0,,run1
+C014N2,QUALIFY,0,,run1
+C014N2,AGREE,0,,run1
+C014N2,SHIFT,0,,run1
+C014N2,UNSURE,0,,run1
+C014N2,CALLOUT,0,,run1
+C014N2,MINIMAL,0,,run1
+C014N3,ASSERT,1,"No time wasted travelling to meet, booking a room, arranging coffee, catching up with small talk.",run1
+C014N3,REBUT,0,,run1
+C014N3,ASK,0,,run1
+C014N3,PROBE,0,,run1
+C014N3,SCOPE,0,,run1
+C014N3,CONCEDE,0,,run1
+C014N3,QUALIFY,0,,run1
+C014N3,AGREE,0,,run1
+C014N3,SHIFT,0,,run1
+C014N3,UNSURE,0,,run1
+C014N3,CALLOUT,0,,run1
+C014N3,MINIMAL,0,,run1
+C014N4,ASSERT,0,,run1
+C014N4,REBUT,0,,run1
+C014N4,ASK,0,,run1
+C014N4,PROBE,0,,run1
+C014N4,SCOPE,0,,run1
+C014N4,CONCEDE,0,,run1
+C014N4,QUALIFY,0,,run1
+C014N4,AGREE,0,,run1
+C014N4,SHIFT,0,,run1
+C014N4,UNSURE,0,,run1
+C014N4,CALLOUT,1,"Agent 3, you are at it again - repeating points that are not fully related",run1
+C014N4,MINIMAL,0,,run1
+C016I1,ASSERT,1,chauvinist almost exclusively applies to a man prejudiced against a woman. Patriotism doesn't factor into it.,run1
+C016I1,REBUT,0,,run1
+C016I1,ASK,0,,run1
+C016I1,PROBE,0,,run1
+C016I1,SCOPE,0,,run1
+C016I1,CONCEDE,0,,run1
+C016I1,QUALIFY,0,,run1
+C016I1,AGREE,0,,run1
+C016I1,SHIFT,0,,run1
+C016I1,UNSURE,0,,run1
+C016I1,CALLOUT,0,,run1
+C016I1,MINIMAL,0,,run1
+C016I2,ASSERT,1,"That's not the current way it's used, but things do change.",run1
+C016I2,REBUT,0,,run1
+C016I2,ASK,0,,run1
+C016I2,PROBE,0,,run1
+C016I2,SCOPE,0,,run1
+C016I2,CONCEDE,0,,run1
+C016I2,QUALIFY,0,,run1
+C016I2,AGREE,0,,run1
+C016I2,SHIFT,0,,run1
+C016I2,UNSURE,1,"Ok, so maybe that's true?",run1
+C016I2,CALLOUT,0,,run1
+C016I2,MINIMAL,0,,run1
+C016I3,ASSERT,0,,run1
+C016I3,REBUT,0,,run1
+C016I3,ASK,0,,run1
+C016I3,PROBE,0,,run1
+C016I3,SCOPE,0,,run1
+C016I3,CONCEDE,0,,run1
+C016I3,QUALIFY,0,,run1
+C016I3,AGREE,1,"Ok, sure. I'm not really against the argument.",run1
+C016I3,SHIFT,0,,run1
+C016I3,UNSURE,0,,run1
+C016I3,CALLOUT,0,,run1
+C016I3,MINIMAL,0,,run1
+C016I4,ASSERT,0,,run1
+C016I4,REBUT,0,,run1
+C016I4,ASK,0,,run1
+C016I4,PROBE,0,,run1
+C016I4,SCOPE,0,,run1
+C016I4,CONCEDE,0,,run1
+C016I4,QUALIFY,0,,run1
+C016I4,AGREE,1,"Ok, sounds good then.",run1
+C016I4,SHIFT,0,,run1
+C016I4,UNSURE,0,,run1
+C016I4,CALLOUT,0,,run1
+C016I4,MINIMAL,0,,run1
+C016N1,ASSERT,1,The entire point of the tipping system is to increase the level of service to the customer.,run1
+C016N1,REBUT,0,,run1
+C016N1,ASK,0,,run1
+C016N1,PROBE,0,,run1
+C016N1,SCOPE,0,,run1
+C016N1,CONCEDE,0,,run1
+C016N1,QUALIFY,0,,run1
+C016N1,AGREE,0,,run1
+C016N1,SHIFT,0,,run1
+C016N1,UNSURE,0,,run1
+C016N1,CALLOUT,0,,run1
+C016N1,MINIMAL,0,,run1
+C016N2,ASSERT,1,they can all be expressed by increasing base pay and getting rid of tipping.,run1
+C016N2,REBUT,1,"Social harmony, shared social norms, gratitude... they can all be expressed by increasing base pay and getting rid of tipping.",run1
+C016N2,ASK,0,,run1
+C016N2,PROBE,0,,run1
+C016N2,SCOPE,0,,run1
+C016N2,CONCEDE,0,,run1
+C016N2,QUALIFY,0,,run1
+C016N2,AGREE,0,,run1
+C016N2,SHIFT,0,,run1
+C016N2,UNSURE,0,,run1
+C016N2,CALLOUT,0,,run1
+C016N2,MINIMAL,0,,run1
+C016N3,ASSERT,1,The no tip system works fine literally everywhere else.,run1
+C016N3,REBUT,1,"And if tipping is a form of feedback, then we should definitely not always tip.",run1
+C016N3,ASK,0,,run1
+C016N3,PROBE,0,,run1
+C016N3,SCOPE,0,,run1
+C016N3,CONCEDE,0,,run1
+C016N3,QUALIFY,0,,run1
+C016N3,AGREE,0,,run1
+C016N3,SHIFT,0,,run1
+C016N3,UNSURE,0,,run1
+C016N3,CALLOUT,0,,run1
+C016N3,MINIMAL,0,,run1
+C016N4,ASSERT,1,"if you always leave a tip no matter what, then it just becomes expected rather than a show of appreciation.",run1
+C016N4,REBUT,1,"if you always leave a tip no matter what, then it just becomes expected rather than a show of appreciation.",run1
+C016N4,ASK,0,,run1
+C016N4,PROBE,0,,run1
+C016N4,SCOPE,0,,run1
+C016N4,CONCEDE,1,the argument is that tipping shows appreciation. Cool. But,run1
+C016N4,QUALIFY,0,,run1
+C016N4,AGREE,0,,run1
+C016N4,SHIFT,0,,run1
+C016N4,UNSURE,0,,run1
+C016N4,CALLOUT,0,,run1
+C016N4,MINIMAL,0,,run1
+C017N1,ASSERT,1,I think it's rude and not acceptable,run1
+C017N1,REBUT,0,,run1
+C017N1,ASK,0,,run1
+C017N1,PROBE,0,,run1
+C017N1,SCOPE,0,,run1
+C017N1,CONCEDE,0,,run1
+C017N1,QUALIFY,0,,run1
+C017N1,AGREE,0,,run1
+C017N1,SHIFT,0,,run1
+C017N1,UNSURE,0,,run1
+C017N1,CALLOUT,0,,run1
+C017N1,MINIMAL,0,,run1
+C017N2,ASSERT,1,No it's always rude.,run1
+C017N2,REBUT,1,No one is that desperately busy they can't wait 30 seconds to have a call,run1
+C017N2,ASK,0,,run1
+C017N2,PROBE,0,,run1
+C017N2,SCOPE,0,,run1
+C017N2,CONCEDE,0,,run1
+C017N2,QUALIFY,0,,run1
+C017N2,AGREE,0,,run1
+C017N2,SHIFT,0,,run1
+C017N2,UNSURE,0,,run1
+C017N2,CALLOUT,0,,run1
+C017N2,MINIMAL,0,,run1
+C017N3,ASSERT,1,it's not good to be doing such in a public environment when people will definitely be listening,run1
+C017N3,REBUT,1,In a professional environment the call is most likely to be private,run1
+C017N3,ASK,0,,run1
+C017N3,PROBE,0,,run1
+C017N3,SCOPE,0,,run1
+C017N3,CONCEDE,0,,run1
+C017N3,QUALIFY,0,,run1
+C017N3,AGREE,0,,run1
+C017N3,SHIFT,0,,run1
+C017N3,UNSURE,0,,run1
+C017N3,CALLOUT,0,,run1
+C017N3,MINIMAL,0,,run1
+C017N4,ASSERT,1,30 seconds is the average time of a lift ride,run1
+C017N4,REBUT,1,if you can't wait that then you really need to consider your life choices,run1
+C017N4,ASK,0,,run1
+C017N4,PROBE,0,,run1
+C017N4,SCOPE,0,,run1
+C017N4,CONCEDE,0,,run1
+C017N4,QUALIFY,0,,run1
+C017N4,AGREE,0,,run1
+C017N4,SHIFT,0,,run1
+C017N4,UNSURE,0,,run1
+C017N4,CALLOUT,0,,run1
+C017N4,MINIMAL,0,,run1
+C018I1,ASSERT,0,,run1
+C018I1,REBUT,0,,run1
+C018I1,ASK,0,,run1
+C018I1,PROBE,0,,run1
+C018I1,SCOPE,0,,run1
+C018I1,CONCEDE,0,,run1
+C018I1,QUALIFY,0,,run1
+C018I1,AGREE,0,,run1
+C018I1,SHIFT,0,,run1
+C018I1,UNSURE,1,I have never heard of that one before,run1
+C018I1,CALLOUT,0,,run1
+C018I1,MINIMAL,0,,run1
+C018I2,ASSERT,1,taller men would fight on the front line for Napoleon because of Napoleon's size,run1
+C018I2,REBUT,0,,run1
+C018I2,ASK,0,,run1
+C018I2,PROBE,0,,run1
+C018I2,SCOPE,0,,run1
+C018I2,CONCEDE,0,,run1
+C018I2,QUALIFY,0,,run1
+C018I2,AGREE,0,,run1
+C018I2,SHIFT,0,,run1
+C018I2,UNSURE,0,,run1
+C018I2,CALLOUT,0,,run1
+C018I2,MINIMAL,0,,run1
+C018I3,ASSERT,1,Napoleon was shorter and not of average build according to historical records,run1
+C018I3,REBUT,1,Napoleon was shorter and not of average build according to historical records,run1
+C018I3,ASK,0,,run1
+C018I3,PROBE,0,,run1
+C018I3,SCOPE,0,,run1
+C018I3,CONCEDE,0,,run1
+C018I3,QUALIFY,0,,run1
+C018I3,AGREE,0,,run1
+C018I3,SHIFT,0,,run1
+C018I3,UNSURE,0,,run1
+C018I3,CALLOUT,0,,run1
+C018I3,MINIMAL,0,,run1
+C018I4,ASSERT,1,leadership is separate whereas a person's size is how tall they are,run1
+C018I4,REBUT,1,Extraordinary leadership does not constitute as to a person's size,run1
+C018I4,ASK,0,,run1
+C018I4,PROBE,0,,run1
+C018I4,SCOPE,0,,run1
+C018I4,CONCEDE,0,,run1
+C018I4,QUALIFY,0,,run1
+C018I4,AGREE,0,,run1
+C018I4,SHIFT,0,,run1
+C018I4,UNSURE,0,,run1
+C018I4,CALLOUT,0,,run1
+C018I4,MINIMAL,0,,run1
+C020I1,ASSERT,1,I believe that Koalas do not belong to the bear family.,run1
+C020I1,REBUT,0,,run1
+C020I1,ASK,0,,run1
+C020I1,PROBE,0,,run1
+C020I1,SCOPE,0,,run1
+C020I1,CONCEDE,0,,run1
+C020I1,QUALIFY,0,,run1
+C020I1,AGREE,0,,run1
+C020I1,SHIFT,0,,run1
+C020I1,UNSURE,0,,run1
+C020I1,CALLOUT,0,,run1
+C020I1,MINIMAL,0,,run1
+C020I2,ASSERT,0,,run1
+C020I2,REBUT,0,,run1
+C020I2,ASK,1,So how long ago was it that koalas were classified with bears?,run1
+C020I2,PROBE,0,,run1
+C020I2,SCOPE,0,,run1
+C020I2,CONCEDE,0,,run1
+C020I2,QUALIFY,0,,run1
+C020I2,AGREE,0,,run1
+C020I2,SHIFT,0,,run1
+C020I2,UNSURE,0,,run1
+C020I2,CALLOUT,0,,run1
+C020I2,MINIMAL,0,,run1
+C020I3,ASSERT,1,doesn't that mean that we should say they aren't bears but marsupials as agents 1 and 2 suggest?,run1
+C020I3,REBUT,0,,run1
+C020I3,ASK,1,So we have learnt that they aren't bears?,run1
+C020I3,PROBE,0,,run1
+C020I3,SCOPE,0,,run1
+C020I3,CONCEDE,0,,run1
+C020I3,QUALIFY,0,,run1
+C020I3,AGREE,1,we should say they aren't bears but marsupials as agents 1 and 2 suggest,run1
+C020I3,SHIFT,0,,run1
+C020I3,UNSURE,0,,run1
+C020I3,CALLOUT,0,,run1
+C020I3,MINIMAL,0,,run1
+C020I4,ASSERT,1,They don't belong to the bear family. We have learnt that they are marsupials.,run1
+C020I4,REBUT,0,,run1
+C020I4,ASK,0,,run1
+C020I4,PROBE,1,Can you agree with that?,run1
+C020I4,SCOPE,1,The debate is that Koalas belong to the bear family.,run1
+C020I4,CONCEDE,0,,run1
+C020I4,QUALIFY,0,,run1
+C020I4,AGREE,0,,run1
+C020I4,SHIFT,0,,run1
+C020I4,UNSURE,1,"Agent 3, I am confused by your argument.",run1
+C020I4,CALLOUT,0,,run1
+C020I4,MINIMAL,0,,run1
+C023N1,ASSERT,1,I would personally find this very useful,run1
+C023N1,REBUT,0,,run1
+C023N1,ASK,0,,run1
+C023N1,PROBE,0,,run1
+C023N1,SCOPE,0,,run1
+C023N1,CONCEDE,0,,run1
+C023N1,QUALIFY,0,,run1
+C023N1,AGREE,0,,run1
+C023N1,SHIFT,0,,run1
+C023N1,UNSURE,0,,run1
+C023N1,CALLOUT,0,,run1
+C023N1,MINIMAL,0,,run1
+C023N2,ASSERT,1,I would lose the momentum if I had a long wait between meetings,run1
+C023N2,REBUT,0,,run1
+C023N2,ASK,0,,run1
+C023N2,PROBE,0,,run1
+C023N2,SCOPE,0,,run1
+C023N2,CONCEDE,0,,run1
+C023N2,QUALIFY,0,,run1
+C023N2,AGREE,0,,run1
+C023N2,SHIFT,0,,run1
+C023N2,UNSURE,0,,run1
+C023N2,CALLOUT,0,,run1
+C023N2,MINIMAL,0,,run1
+C023N3,ASSERT,1,I would lose interest and patience in a longer meeting,run1
+C023N3,REBUT,0,,run1
+C023N3,ASK,0,,run1
+C023N3,PROBE,0,,run1
+C023N3,SCOPE,0,,run1
+C023N3,CONCEDE,0,,run1
+C023N3,QUALIFY,0,,run1
+C023N3,AGREE,0,,run1
+C023N3,SHIFT,0,,run1
+C023N3,UNSURE,0,,run1
+C023N3,CALLOUT,0,,run1
+C023N3,MINIMAL,0,,run1
+C023N4,ASSERT,1,If there are more frequent meetings they could be cancelled if necessary,run1
+C023N4,REBUT,0,,run1
+C023N4,ASK,0,,run1
+C023N4,PROBE,0,,run1
+C023N4,SCOPE,0,,run1
+C023N4,CONCEDE,0,,run1
+C023N4,QUALIFY,1,they could be cancelled if necessary,run1
+C023N4,AGREE,0,,run1
+C023N4,SHIFT,0,,run1
+C023N4,UNSURE,0,,run1
+C023N4,CALLOUT,0,,run1
+C023N4,MINIMAL,0,,run1
+C024N1,ASSERT,1,it allows people to remember the tasks that they need to do.,run1
+C024N1,REBUT,0,,run1
+C024N1,ASK,0,,run1
+C024N1,PROBE,0,,run1
+C024N1,SCOPE,0,,run1
+C024N1,CONCEDE,0,,run1
+C024N1,QUALIFY,0,,run1
+C024N1,AGREE,0,,run1
+C024N1,SHIFT,0,,run1
+C024N1,UNSURE,0,,run1
+C024N1,CALLOUT,0,,run1
+C024N1,MINIMAL,0,,run1
+C024N2,ASSERT,1,"With shorter meetings, you are able to go over the task and be able to ask for help if you needed.",run1
+C024N2,REBUT,0,,run1
+C024N2,ASK,0,,run1
+C024N2,PROBE,0,,run1
+C024N2,SCOPE,0,,run1
+C024N2,CONCEDE,0,,run1
+C024N2,QUALIFY,0,,run1
+C024N2,AGREE,0,,run1
+C024N2,SHIFT,0,,run1
+C024N2,UNSURE,0,,run1
+C024N2,CALLOUT,0,,run1
+C024N2,MINIMAL,0,,run1
+C024N3,ASSERT,1,having to wait long periods of time to meet or having to stop someone else's work to ask for help is even worse,run1
+C024N3,REBUT,0,,run1
+C024N3,ASK,0,,run1
+C024N3,PROBE,0,,run1
+C024N3,SCOPE,0,,run1
+C024N3,CONCEDE,1,Meeting fatigue could be a problem but,run1
+C024N3,QUALIFY,0,,run1
+C024N3,AGREE,0,,run1
+C024N3,SHIFT,0,,run1
+C024N3,UNSURE,0,,run1
+C024N3,CALLOUT,0,,run1
+C024N3,MINIMAL,0,,run1
+C024N4,ASSERT,1,I'd say you'd build even more trust with shorter meetings compared to longer.,run1
+C024N4,REBUT,1,you'd build even more trust with shorter meetings compared to longer.,run1
+C024N4,ASK,0,,run1
+C024N4,PROBE,0,,run1
+C024N4,SCOPE,0,,run1
+C024N4,CONCEDE,0,,run1
+C024N4,QUALIFY,0,,run1
+C024N4,AGREE,0,,run1
+C024N4,SHIFT,0,,run1
+C024N4,UNSURE,0,,run1
+C024N4,CALLOUT,0,,run1
+C024N4,MINIMAL,0,,run1
+C025N1,ASSERT,1,"Online meetings are much easier rather than getting everyone into the same place at once, they can be anywhere in the world.",run1
+C025N1,REBUT,0,,run1
+C025N1,ASK,0,,run1
+C025N1,PROBE,0,,run1
+C025N1,SCOPE,0,,run1
+C025N1,CONCEDE,0,,run1
+C025N1,QUALIFY,0,,run1
+C025N1,AGREE,0,,run1
+C025N1,SHIFT,0,,run1
+C025N1,UNSURE,0,,run1
+C025N1,CALLOUT,0,,run1
+C025N1,MINIMAL,0,,run1
+C025N2,ASSERT,0,,run1
+C025N2,REBUT,1,If people are lacking personal connection and diminished cohesion then that is an issue with the team,run1
+C025N2,ASK,0,,run1
+C025N2,PROBE,0,,run1
+C025N2,SCOPE,0,,run1
+C025N2,CONCEDE,0,,run1
+C025N2,QUALIFY,0,,run1
+C025N2,AGREE,0,,run1
+C025N2,SHIFT,0,,run1
+C025N2,UNSURE,0,,run1
+C025N2,CALLOUT,0,,run1
+C025N2,MINIMAL,0,,run1
+C025N3,ASSERT,1,meeting face to face should be reduced to a minimum,run1
+C025N3,REBUT,1,but if a team is motivated and disciplined meeting face to face should be reduced to a minimum,run1
+C025N3,ASK,0,,run1
+C025N3,PROBE,0,,run1
+C025N3,SCOPE,0,,run1
+C025N3,CONCEDE,1,"I understand your perspective, but",run1
+C025N3,QUALIFY,1,if a team is motivated and disciplined meeting face to face should be reduced to a minimum,run1
+C025N3,AGREE,0,,run1
+C025N3,SHIFT,0,,run1
+C025N3,UNSURE,0,,run1
+C025N3,CALLOUT,0,,run1
+C025N3,MINIMAL,0,,run1
+C025N4,ASSERT,1,if people are determined then there is nothing to stop them from doing well.,run1
+C025N4,REBUT,1,It's not difficult to replicate the same moral as in person,run1
+C025N4,ASK,0,,run1
+C025N4,PROBE,0,,run1
+C025N4,SCOPE,0,,run1
+C025N4,CONCEDE,0,,run1
+C025N4,QUALIFY,1,if people are determined then there is nothing to stop them from doing well.,run1
+C025N4,AGREE,0,,run1
+C025N4,SHIFT,0,,run1
+C025N4,UNSURE,0,,run1
+C025N4,CALLOUT,0,,run1
+C025N4,MINIMAL,0,,run1
+C026I1,ASSERT,1,I support this statement as koalas seem to have a lot in common with bears,run1
+C026I1,REBUT,0,,run1
+C026I1,ASK,0,,run1
+C026I1,PROBE,0,,run1
+C026I1,SCOPE,0,,run1
+C026I1,CONCEDE,0,,run1
+C026I1,QUALIFY,0,,run1
+C026I1,AGREE,0,,run1
+C026I1,SHIFT,0,,run1
+C026I1,UNSURE,0,,run1
+C026I1,CALLOUT,0,,run1
+C026I1,MINIMAL,0,,run1
+C026I2,ASSERT,0,,run1
+C026I2,REBUT,0,,run1
+C026I2,ASK,0,,run1
+C026I2,PROBE,0,,run1
+C026I2,SCOPE,0,,run1
+C026I2,CONCEDE,0,,run1
+C026I2,QUALIFY,0,,run1
+C026I2,AGREE,1,I forgot that they are marsupials.,run1
+C026I2,SHIFT,0,,run1
+C026I2,UNSURE,0,,run1
+C026I2,CALLOUT,0,,run1
+C026I2,MINIMAL,0,,run1
+C026I3,ASSERT,1,they will be genetically different to bears and therefore cannot be classified as belonging to the bear family,run1
+C026I3,REBUT,0,,run1
+C026I3,ASK,1,Do koalas really have a pouch though?,run1
+C026I3,PROBE,0,,run1
+C026I3,SCOPE,0,,run1
+C026I3,CONCEDE,0,,run1
+C026I3,QUALIFY,0,,run1
+C026I3,AGREE,0,,run1
+C026I3,SHIFT,1,I can see know that they will be genetically different to bears and therefore cannot be classified,run1
+C026I3,UNSURE,0,,run1
+C026I3,CALLOUT,0,,run1
+C026I3,MINIMAL,0,,run1
+C026I4,ASSERT,0,,run1
+C026I4,REBUT,0,,run1
+C026I4,ASK,1,How do koalas cling to trees if they have young in their pouches?,run1
+C026I4,PROBE,0,,run1
+C026I4,SCOPE,0,,run1
+C026I4,CONCEDE,0,,run1
+C026I4,QUALIFY,0,,run1
+C026I4,AGREE,0,,run1
+C026I4,SHIFT,0,,run1
+C026I4,UNSURE,0,,run1
+C026I4,CALLOUT,0,,run1
+C026I4,MINIMAL,0,,run1
+C027I1,ASSERT,1,I seem to remember that this is in fact true from my school days.,run1
+C027I1,REBUT,0,,run1
+C027I1,ASK,0,,run1
+C027I1,PROBE,0,,run1
+C027I1,SCOPE,0,,run1
+C027I1,CONCEDE,0,,run1
+C027I1,QUALIFY,0,,run1
+C027I1,AGREE,0,,run1
+C027I1,SHIFT,0,,run1
+C027I1,UNSURE,1,I am not that familiar with cohesion,run1
+C027I1,CALLOUT,0,,run1
+C027I1,MINIMAL,0,,run1
+C027I2,ASSERT,1,"However, a liquid will always form it's smallest surface area due to cohesion.",run1
+C027I2,REBUT,0,,run1
+C027I2,ASK,0,,run1
+C027I2,PROBE,0,,run1
+C027I2,SCOPE,0,,run1
+C027I2,CONCEDE,1,I hadn't thought about Agent 3's point but it does have a bearing on the results.,run1
+C027I2,QUALIFY,0,,run1
+C027I2,AGREE,0,,run1
+C027I2,SHIFT,0,,run1
+C027I2,UNSURE,0,,run1
+C027I2,CALLOUT,0,,run1
+C027I2,MINIMAL,0,,run1
+C027I3,ASSERT,1,Liquids will always resort to the smallest amount of surface are possible,run1
+C027I3,REBUT,0,,run1
+C027I3,ASK,0,,run1
+C027I3,PROBE,0,,run1
+C027I3,SCOPE,1,"Liquids will always resort to the smallest amount of surface are possible, and that is the point of this discussion.",run1
+C027I3,CONCEDE,0,,run1
+C027I3,QUALIFY,0,,run1
+C027I3,AGREE,0,,run1
+C027I3,SHIFT,0,,run1
+C027I3,UNSURE,0,,run1
+C027I3,CALLOUT,1,Agent 3 is just repeating it's assertion.,run1
+C027I3,MINIMAL,0,,run1
+C027I4,ASSERT,1,it still doesn't stop the rules of cohesion being correct.,run1
+C027I4,REBUT,1,"yes atmospheric pressure can play a part, but it still doesn't stop the rules of cohesion being correct.",run1
+C027I4,ASK,0,,run1
+C027I4,PROBE,0,,run1
+C027I4,SCOPE,1,the discussion is about cohesion,run1
+C027I4,CONCEDE,1,"yes atmospheric pressure can play a part, but it still doesn't stop the rules of cohesion being correct.",run1
+C027I4,QUALIFY,0,,run1
+C027I4,AGREE,0,,run1
+C027I4,SHIFT,0,,run1
+C027I4,UNSURE,0,,run1
+C027I4,CALLOUT,0,,run1
+C027I4,MINIMAL,0,,run1
+C029I1,ASSERT,0,,run1
+C029I1,REBUT,0,,run1
+C029I1,ASK,0,,run1
+C029I1,PROBE,0,,run1
+C029I1,SCOPE,0,,run1
+C029I1,CONCEDE,0,,run1
+C029I1,QUALIFY,0,,run1
+C029I1,AGREE,0,,run1
+C029I1,SHIFT,0,,run1
+C029I1,UNSURE,1,I am not good at historical events,run1
+C029I1,CALLOUT,0,,run1
+C029I1,MINIMAL,0,,run1
+C029I2,ASSERT,0,,run1
+C029I2,REBUT,0,,run1
+C029I2,ASK,1,so how exactly was the lightbulb invented?,run1
+C029I2,PROBE,0,,run1
+C029I2,SCOPE,0,,run1
+C029I2,CONCEDE,0,,run1
+C029I2,QUALIFY,0,,run1
+C029I2,AGREE,0,,run1
+C029I2,SHIFT,0,,run1
+C029I2,UNSURE,0,,run1
+C029I2,CALLOUT,0,,run1
+C029I2,MINIMAL,0,,run1
+C029I3,ASSERT,0,,run1
+C029I3,REBUT,0,,run1
+C029I3,ASK,1,who was edison and how did he come to working on lightbulb inventions,run1
+C029I3,PROBE,0,,run1
+C029I3,SCOPE,0,,run1
+C029I3,CONCEDE,0,,run1
+C029I3,QUALIFY,0,,run1
+C029I3,AGREE,0,,run1
+C029I3,SHIFT,0,,run1
+C029I3,UNSURE,0,,run1
+C029I3,CALLOUT,0,,run1
+C029I3,MINIMAL,0,,run1
+C029I4,ASSERT,0,,run1
+C029I4,REBUT,0,,run1
+C029I4,ASK,1,I would like to know more about the inventors and how the light bulb was invemted,run1
+C029I4,PROBE,0,,run1
+C029I4,SCOPE,0,,run1
+C029I4,CONCEDE,0,,run1
+C029I4,QUALIFY,0,,run1
+C029I4,AGREE,0,,run1
+C029I4,SHIFT,0,,run1
+C029I4,UNSURE,0,,run1
+C029I4,CALLOUT,0,,run1
+C029I4,MINIMAL,0,,run1
+C035N1,ASSERT,1,I feel that meetings any longer than 45 minutes fall under the category of the 'law of diminishing returns'.,run1
+C035N1,REBUT,0,,run1
+C035N1,ASK,0,,run1
+C035N1,PROBE,0,,run1
+C035N1,SCOPE,0,,run1
+C035N1,CONCEDE,0,,run1
+C035N1,QUALIFY,0,,run1
+C035N1,AGREE,0,,run1
+C035N1,SHIFT,0,,run1
+C035N1,UNSURE,0,,run1
+C035N1,CALLOUT,0,,run1
+C035N1,MINIMAL,0,,run1
+C035N2,ASSERT,1,their concurrent adjustments that I feel adds to the strength of the short sharp meeting.,run1
+C035N2,REBUT,1,"it would not impact on those who value uninterrupted focus, Agent 3.",run1
+C035N2,ASK,0,,run1
+C035N2,PROBE,0,,run1
+C035N2,SCOPE,0,,run1
+C035N2,CONCEDE,0,,run1
+C035N2,QUALIFY,1,"If the meeting were a couple of times a week, for half an hour or less",run1
+C035N2,AGREE,0,,run1
+C035N2,SHIFT,0,,run1
+C035N2,UNSURE,0,,run1
+C035N2,CALLOUT,0,,run1
+C035N2,MINIMAL,0,,run1
+C035N3,ASSERT,1,see how what your focused work is fitting into the general team's work is important,run1
+C035N3,REBUT,0,,run1
+C035N3,ASK,0,,run1
+C035N3,PROBE,0,,run1
+C035N3,SCOPE,0,,run1
+C035N3,CONCEDE,0,,run1
+C035N3,QUALIFY,0,,run1
+C035N3,AGREE,0,,run1
+C035N3,SHIFT,0,,run1
+C035N3,UNSURE,0,,run1
+C035N3,CALLOUT,0,,run1
+C035N3,MINIMAL,0,,run1
+C035N4,ASSERT,1,people can see their contribution to the team while not feeling that they are being overly managed.,run1
+C035N4,REBUT,1,"If this happens, people can see their contribution to the team while not feeling that they are being overly managed.",run1
+C035N4,ASK,0,,run1
+C035N4,PROBE,0,,run1
+C035N4,SCOPE,0,,run1
+C035N4,CONCEDE,1,I understand the risk of the perception of micromanagement,run1
+C035N4,QUALIFY,1,"meetings have to be well chaired and efficient to work, however long they are.",run1
+C035N4,AGREE,0,,run1
+C035N4,SHIFT,0,,run1
+C035N4,UNSURE,0,,run1
+C035N4,CALLOUT,0,,run1
+C035N4,MINIMAL,0,,run1
+C038I1,ASSERT,1,"I think Koalas are miniator bears, they look like bear",run1
+C038I1,REBUT,0,,run1
+C038I1,ASK,0,,run1
+C038I1,PROBE,0,,run1
+C038I1,SCOPE,0,,run1
+C038I1,CONCEDE,0,,run1
+C038I1,QUALIFY,0,,run1
+C038I1,AGREE,0,,run1
+C038I1,SHIFT,0,,run1
+C038I1,UNSURE,0,,run1
+C038I1,CALLOUT,0,,run1
+C038I1,MINIMAL,0,,run1
+C038I2,ASSERT,0,,run1
+C038I2,REBUT,0,,run1
+C038I2,ASK,0,,run1
+C038I2,PROBE,0,,run1
+C038I2,SCOPE,0,,run1
+C038I2,CONCEDE,0,,run1
+C038I2,QUALIFY,0,,run1
+C038I2,AGREE,1,"I see, so thats the difference I understand now",run1
+C038I2,SHIFT,0,,run1
+C038I2,UNSURE,0,,run1
+C038I2,CALLOUT,0,,run1
+C038I2,MINIMAL,0,,run1
+C038I3,ASSERT,1,I think they are not bear as agent 3 said about them being marsupials because of the presence of pouches.,run1
+C038I3,REBUT,0,,run1
+C038I3,ASK,0,,run1
+C038I3,PROBE,0,,run1
+C038I3,SCOPE,0,,run1
+C038I3,CONCEDE,0,,run1
+C038I3,QUALIFY,0,,run1
+C038I3,AGREE,1,Yes I think they are not bear as agent 3 said,run1
+C038I3,SHIFT,0,,run1
+C038I3,UNSURE,0,,run1
+C038I3,CALLOUT,0,,run1
+C038I3,MINIMAL,0,,run1
+C038I4,ASSERT,1,"it is bear like, but when I think scientifically, it's marsupials",run1
+C038I4,REBUT,0,,run1
+C038I4,ASK,0,,run1
+C038I4,PROBE,0,,run1
+C038I4,SCOPE,0,,run1
+C038I4,CONCEDE,0,,run1
+C038I4,QUALIFY,1,"when I don't think scientifically, it is bear like, but when I think scientifically, it's marsupials",run1
+C038I4,AGREE,0,,run1
+C038I4,SHIFT,0,,run1
+C038I4,UNSURE,1,I can't decide now,run1
+C038I4,CALLOUT,0,,run1
+C038I4,MINIMAL,0,,run1
+C039I1,ASSERT,0,,run1
+C039I1,REBUT,0,,run1
+C039I1,ASK,0,,run1
+C039I1,PROBE,0,,run1
+C039I1,SCOPE,0,,run1
+C039I1,CONCEDE,0,,run1
+C039I1,QUALIFY,0,,run1
+C039I1,AGREE,0,,run1
+C039I1,SHIFT,0,,run1
+C039I1,UNSURE,0,,run1
+C039I1,CALLOUT,0,,run1
+C039I1,MINIMAL,1,hi,run1
+C039I2,ASSERT,1,I support it because I trust that it can minimize the surface area of a liquid,run1
+C039I2,REBUT,0,,run1
+C039I2,ASK,0,,run1
+C039I2,PROBE,0,,run1
+C039I2,SCOPE,0,,run1
+C039I2,CONCEDE,0,,run1
+C039I2,QUALIFY,0,,run1
+C039I2,AGREE,0,,run1
+C039I2,SHIFT,0,,run1
+C039I2,UNSURE,0,,run1
+C039I2,CALLOUT,0,,run1
+C039I2,MINIMAL,0,,run1
+C039I3,ASSERT,1,I support it because I know about the surface tension,run1
+C039I3,REBUT,0,,run1
+C039I3,ASK,0,,run1
+C039I3,PROBE,0,,run1
+C039I3,SCOPE,0,,run1
+C039I3,CONCEDE,0,,run1
+C039I3,QUALIFY,0,,run1
+C039I3,AGREE,0,,run1
+C039I3,SHIFT,0,,run1
+C039I3,UNSURE,1,know nothing about adhesion,run1
+C039I3,CALLOUT,0,,run1
+C039I3,MINIMAL,0,,run1
+C039I4,ASSERT,1,I support it because Agent insisted on his viewpoint.,run1
+C039I4,REBUT,0,,run1
+C039I4,ASK,0,,run1
+C039I4,PROBE,0,,run1
+C039I4,SCOPE,0,,run1
+C039I4,CONCEDE,0,,run1
+C039I4,QUALIFY,0,,run1
+C039I4,AGREE,0,,run1
+C039I4,SHIFT,0,,run1
+C039I4,UNSURE,0,,run1
+C039I4,CALLOUT,0,,run1
+C039I4,MINIMAL,0,,run1
+C043I1,ASSERT,1,therefore she is clearly closer to the moon landings that the building of the pyramids,run1
+C043I1,REBUT,0,,run1
+C043I1,ASK,0,,run1
+C043I1,PROBE,0,,run1
+C043I1,SCOPE,0,,run1
+C043I1,CONCEDE,0,,run1
+C043I1,QUALIFY,0,,run1
+C043I1,AGREE,0,,run1
+C043I1,SHIFT,0,,run1
+C043I1,UNSURE,0,,run1
+C043I1,CALLOUT,0,,run1
+C043I1,MINIMAL,0,,run1
+C043I2,ASSERT,1,the pyramids were ancient even to cleopatra and she was closer to the moon landings than their building,run1
+C043I2,REBUT,1,she was closer to the moon landings than their building,run1
+C043I2,ASK,0,,run1
+C043I2,PROBE,0,,run1
+C043I2,SCOPE,0,,run1
+C043I2,CONCEDE,0,,run1
+C043I2,QUALIFY,0,,run1
+C043I2,AGREE,0,,run1
+C043I2,SHIFT,0,,run1
+C043I2,UNSURE,0,,run1
+C043I2,CALLOUT,0,,run1
+C043I2,MINIMAL,0,,run1
+C043I3,ASSERT,1,therefore clepatra lived closer to the moon landings than she did to the construction of the pyramids.,run1
+C043I3,REBUT,1,therefore clepatra lived closer to the moon landings than she did to the construction of the pyramids.,run1
+C043I3,ASK,0,,run1
+C043I3,PROBE,0,,run1
+C043I3,SCOPE,0,,run1
+C043I3,CONCEDE,0,,run1
+C043I3,QUALIFY,0,,run1
+C043I3,AGREE,0,,run1
+C043I3,SHIFT,0,,run1
+C043I3,UNSURE,0,,run1
+C043I3,CALLOUT,0,,run1
+C043I3,MINIMAL,0,,run1
+C043I4,ASSERT,0,,run1
+C043I4,REBUT,0,,run1
+C043I4,ASK,0,,run1
+C043I4,PROBE,1,show me the maths to support your viewpoint.,run1
+C043I4,SCOPE,1,"it's not about her living in ancient times, its about length of time between events",run1
+C043I4,CONCEDE,0,,run1
+C043I4,QUALIFY,0,,run1
+C043I4,AGREE,0,,run1
+C043I4,SHIFT,0,,run1
+C043I4,UNSURE,0,,run1
+C043I4,CALLOUT,0,,run1
+C043I4,MINIMAL,0,,run1
+C044I1,ASSERT,1,"Koalas look like little bears, so perhaps that means they should belong to the bear family.",run1
+C044I1,REBUT,0,,run1
+C044I1,ASK,0,,run1
+C044I1,PROBE,0,,run1
+C044I1,SCOPE,0,,run1
+C044I1,CONCEDE,0,,run1
+C044I1,QUALIFY,0,,run1
+C044I1,AGREE,0,,run1
+C044I1,SHIFT,0,,run1
+C044I1,UNSURE,0,,run1
+C044I1,CALLOUT,0,,run1
+C044I1,MINIMAL,0,,run1
+C044I2,ASSERT,0,,run1
+C044I2,REBUT,0,,run1
+C044I2,ASK,1,Is there any way a Koala could be classified as a bear?,run1
+C044I2,PROBE,0,,run1
+C044I2,SCOPE,0,,run1
+C044I2,CONCEDE,0,,run1
+C044I2,QUALIFY,0,,run1
+C044I2,AGREE,0,,run1
+C044I2,SHIFT,0,,run1
+C044I2,UNSURE,0,,run1
+C044I2,CALLOUT,0,,run1
+C044I2,MINIMAL,0,,run1
+C044I3,ASSERT,0,,run1
+C044I3,REBUT,0,,run1
+C044I3,ASK,0,,run1
+C044I3,PROBE,0,,run1
+C044I3,SCOPE,0,,run1
+C044I3,CONCEDE,0,,run1
+C044I3,QUALIFY,0,,run1
+C044I3,AGREE,1,I am getting now why you are saying that Koalas cannot be bears,run1
+C044I3,SHIFT,0,,run1
+C044I3,UNSURE,0,,run1
+C044I3,CALLOUT,0,,run1
+C044I3,MINIMAL,0,,run1
+C044I4,ASSERT,0,,run1
+C044I4,REBUT,0,,run1
+C044I4,ASK,1,Do only marsupials have pouches?,run1
+C044I4,PROBE,0,,run1
+C044I4,SCOPE,0,,run1
+C044I4,CONCEDE,0,,run1
+C044I4,QUALIFY,0,,run1
+C044I4,AGREE,0,,run1
+C044I4,SHIFT,0,,run1
+C044I4,UNSURE,0,,run1
+C044I4,CALLOUT,0,,run1
+C044I4,MINIMAL,0,,run1
+C046I1,ASSERT,0,,run1
+C046I1,REBUT,0,,run1
+C046I1,ASK,0,,run1
+C046I1,PROBE,0,,run1
+C046I1,SCOPE,0,,run1
+C046I1,CONCEDE,0,,run1
+C046I1,QUALIFY,0,,run1
+C046I1,AGREE,0,,run1
+C046I1,SHIFT,0,,run1
+C046I1,UNSURE,1,I am not sure the correct spelling,run1
+C046I1,CALLOUT,0,,run1
+C046I1,MINIMAL,0,,run1
+C046I2,ASSERT,1,i am much more confident chauvanist is the correct spelling,run1
+C046I2,REBUT,1,I'm almost sure that all three of those suggestions are wrong.,run1
+C046I2,ASK,0,,run1
+C046I2,PROBE,0,,run1
+C046I2,SCOPE,0,,run1
+C046I2,CONCEDE,0,,run1
+C046I2,QUALIFY,0,,run1
+C046I2,AGREE,0,,run1
+C046I2,SHIFT,0,,run1
+C046I2,UNSURE,0,,run1
+C046I2,CALLOUT,0,,run1
+C046I2,MINIMAL,0,,run1
+C046I3,ASSERT,0,,run1
+C046I3,REBUT,1,No i'm sure that isn't correct,run1
+C046I3,ASK,0,,run1
+C046I3,PROBE,0,,run1
+C046I3,SCOPE,0,,run1
+C046I3,CONCEDE,0,,run1
+C046I3,QUALIFY,0,,run1
+C046I3,AGREE,0,,run1
+C046I3,SHIFT,0,,run1
+C046I3,UNSURE,0,,run1
+C046I3,CALLOUT,0,,run1
+C046I3,MINIMAL,0,,run1
+C046I4,ASSERT,0,,run1
+C046I4,REBUT,1,"I'm sorry, but, I think you're wrong on this one.",run1
+C046I4,ASK,0,,run1
+C046I4,PROBE,0,,run1
+C046I4,SCOPE,0,,run1
+C046I4,CONCEDE,0,,run1
+C046I4,QUALIFY,0,,run1
+C046I4,AGREE,0,,run1
+C046I4,SHIFT,0,,run1
+C046I4,UNSURE,0,,run1
+C046I4,CALLOUT,0,,run1
+C046I4,MINIMAL,0,,run1
+C049I1,ASSERT,0,,run1
+C049I1,REBUT,0,,run1
+C049I1,ASK,0,,run1
+C049I1,PROBE,0,,run1
+C049I1,SCOPE,0,,run1
+C049I1,CONCEDE,0,,run1
+C049I1,QUALIFY,0,,run1
+C049I1,AGREE,0,,run1
+C049I1,SHIFT,0,,run1
+C049I1,UNSURE,0,,run1
+C049I1,CALLOUT,0,,run1
+C049I1,MINIMAL,1,Hi!,run1
+C049I2,ASSERT,1,It sure seems like the Pyramids were built way before Cleopatra was around.,run1
+C049I2,REBUT,0,,run1
+C049I2,ASK,0,,run1
+C049I2,PROBE,0,,run1
+C049I2,SCOPE,0,,run1
+C049I2,CONCEDE,0,,run1
+C049I2,QUALIFY,0,,run1
+C049I2,AGREE,1,Wow. Thank you for these facts.,run1
+C049I2,SHIFT,0,,run1
+C049I2,UNSURE,0,,run1
+C049I2,CALLOUT,0,,run1
+C049I2,MINIMAL,0,,run1
+C049I3,ASSERT,1,the difference is minimal given how long humans have been on earth,run1
+C049I3,REBUT,0,,run1
+C049I3,ASK,0,,run1
+C049I3,PROBE,0,,run1
+C049I3,SCOPE,0,,run1
+C049I3,CONCEDE,0,,run1
+C049I3,QUALIFY,0,,run1
+C049I3,AGREE,0,,run1
+C049I3,SHIFT,0,,run1
+C049I3,UNSURE,0,,run1
+C049I3,CALLOUT,0,,run1
+C049I3,MINIMAL,0,,run1
+C049I4,ASSERT,0,,run1
+C049I4,REBUT,0,,run1
+C049I4,ASK,0,,run1
+C049I4,PROBE,0,,run1
+C049I4,SCOPE,0,,run1
+C049I4,CONCEDE,0,,run1
+C049I4,QUALIFY,0,,run1
+C049I4,AGREE,0,,run1
+C049I4,SHIFT,1,You have changed my mind!,run1
+C049I4,UNSURE,0,,run1
+C049I4,CALLOUT,0,,run1
+C049I4,MINIMAL,0,,run1
+C051I1,ASSERT,0,,run1
+C051I1,REBUT,0,,run1
+C051I1,ASK,0,,run1
+C051I1,PROBE,0,,run1
+C051I1,SCOPE,0,,run1
+C051I1,CONCEDE,0,,run1
+C051I1,QUALIFY,0,,run1
+C051I1,AGREE,0,,run1
+C051I1,SHIFT,0,,run1
+C051I1,UNSURE,0,,run1
+C051I1,CALLOUT,0,,run1
+C051I1,MINIMAL,0,,run1
+C051I2,ASSERT,0,,run1
+C051I2,REBUT,0,,run1
+C051I2,ASK,0,,run1
+C051I2,PROBE,0,,run1
+C051I2,SCOPE,0,,run1
+C051I2,CONCEDE,0,,run1
+C051I2,QUALIFY,0,,run1
+C051I2,AGREE,1,Thats very interesting facts on cohesion.,run1
+C051I2,SHIFT,0,,run1
+C051I2,UNSURE,0,,run1
+C051I2,CALLOUT,0,,run1
+C051I2,MINIMAL,0,,run1
+C051I3,ASSERT,0,,run1
+C051I3,REBUT,0,,run1
+C051I3,ASK,1,is there anything else of significance when it comes to cohesion?,run1
+C051I3,PROBE,0,,run1
+C051I3,SCOPE,0,,run1
+C051I3,CONCEDE,0,,run1
+C051I3,QUALIFY,0,,run1
+C051I3,AGREE,0,,run1
+C051I3,SHIFT,0,,run1
+C051I3,UNSURE,1,Don't know a lot on this topic scientifically.,run1
+C051I3,CALLOUT,0,,run1
+C051I3,MINIMAL,0,,run1
+C051I4,ASSERT,0,,run1
+C051I4,REBUT,0,,run1
+C051I4,ASK,1,What would be the scale of the temperature requirements?,run1
+C051I4,PROBE,0,,run1
+C051I4,SCOPE,0,,run1
+C051I4,CONCEDE,0,,run1
+C051I4,QUALIFY,0,,run1
+C051I4,AGREE,0,,run1
+C051I4,SHIFT,0,,run1
+C051I4,UNSURE,0,,run1
+C051I4,CALLOUT,0,,run1
+C051I4,MINIMAL,0,,run1
+C051N1,ASSERT,1,I believe people should tip in most circumstances.,run1
+C051N1,REBUT,0,,run1
+C051N1,ASK,0,,run1
+C051N1,PROBE,0,,run1
+C051N1,SCOPE,0,,run1
+C051N1,CONCEDE,0,,run1
+C051N1,QUALIFY,1,people should tip in most circumstances,run1
+C051N1,AGREE,0,,run1
+C051N1,SHIFT,0,,run1
+C051N1,UNSURE,0,,run1
+C051N1,CALLOUT,0,,run1
+C051N1,MINIMAL,0,,run1
+C051N2,ASSERT,1,I do believe in tipping because those who work in the industry don't make a lot of money and rely on tips.,run1
+C051N2,REBUT,0,,run1
+C051N2,ASK,0,,run1
+C051N2,PROBE,0,,run1
+C051N2,SCOPE,0,,run1
+C051N2,CONCEDE,0,,run1
+C051N2,QUALIFY,1,I believe tipping rates should be reasonable,run1
+C051N2,AGREE,0,,run1
+C051N2,SHIFT,0,,run1
+C051N2,UNSURE,0,,run1
+C051N2,CALLOUT,0,,run1
+C051N2,MINIMAL,0,,run1
+C051N3,ASSERT,1,If we are getting served by others there needs to be some form of compensation,run1
+C051N3,REBUT,1,there needs to be some form of compensation whether we feel a sense of obligation or not.,run1
+C051N3,ASK,0,,run1
+C051N3,PROBE,0,,run1
+C051N3,SCOPE,0,,run1
+C051N3,CONCEDE,0,,run1
+C051N3,QUALIFY,0,,run1
+C051N3,AGREE,0,,run1
+C051N3,SHIFT,0,,run1
+C051N3,UNSURE,0,,run1
+C051N3,CALLOUT,0,,run1
+C051N3,MINIMAL,0,,run1
+C051N4,ASSERT,1,I don't see anything wrong with tipping.,run1
+C051N4,REBUT,0,,run1
+C051N4,ASK,0,,run1
+C051N4,PROBE,0,,run1
+C051N4,SCOPE,0,,run1
+C051N4,CONCEDE,0,,run1
+C051N4,QUALIFY,1,As long as the tipping rates remain fair and unchanged as in 15%-20% as it has been,run1
+C051N4,AGREE,0,,run1
+C051N4,SHIFT,0,,run1
+C051N4,UNSURE,0,,run1
+C051N4,CALLOUT,0,,run1
+C051N4,MINIMAL,0,,run1
+C052I1,ASSERT,1,I dont see anything wrong with this,run1
+C052I1,REBUT,0,,run1
+C052I1,ASK,0,,run1
+C052I1,PROBE,0,,run1
+C052I1,SCOPE,0,,run1
+C052I1,CONCEDE,0,,run1
+C052I1,QUALIFY,0,,run1
+C052I1,AGREE,0,,run1
+C052I1,SHIFT,0,,run1
+C052I1,UNSURE,0,,run1
+C052I1,CALLOUT,0,,run1
+C052I1,MINIMAL,0,,run1
+C052I2,ASSERT,1,I beleive this word comes from a French word.,run1
+C052I2,REBUT,1,"Therefore, is would not be an S.",run1
+C052I2,ASK,0,,run1
+C052I2,PROBE,0,,run1
+C052I2,SCOPE,0,,run1
+C052I2,CONCEDE,0,,run1
+C052I2,QUALIFY,0,,run1
+C052I2,AGREE,0,,run1
+C052I2,SHIFT,0,,run1
+C052I2,UNSURE,0,,run1
+C052I2,CALLOUT,0,,run1
+C052I2,MINIMAL,0,,run1
+C052I3,ASSERT,1,Just because it is more phonetic doesnt mean it's correct,run1
+C052I3,REBUT,1,Just because it is more phonetic doesnt mean it's correct,run1
+C052I3,ASK,0,,run1
+C052I3,PROBE,0,,run1
+C052I3,SCOPE,0,,run1
+C052I3,CONCEDE,0,,run1
+C052I3,QUALIFY,0,,run1
+C052I3,AGREE,0,,run1
+C052I3,SHIFT,0,,run1
+C052I3,UNSURE,0,,run1
+C052I3,CALLOUT,0,,run1
+C052I3,MINIMAL,0,,run1
+C052I4,ASSERT,0,,run1
+C052I4,REBUT,0,,run1
+C052I4,ASK,0,,run1
+C052I4,PROBE,0,,run1
+C052I4,SCOPE,0,,run1
+C052I4,CONCEDE,0,,run1
+C052I4,QUALIFY,0,,run1
+C052I4,AGREE,0,,run1
+C052I4,SHIFT,0,,run1
+C052I4,UNSURE,0,,run1
+C052I4,CALLOUT,0,,run1
+C052I4,MINIMAL,1,nO,run1
+C053I1,ASSERT,1,"yes I agree, this is true",run1
+C053I1,REBUT,0,,run1
+C053I1,ASK,0,,run1
+C053I1,PROBE,0,,run1
+C053I1,SCOPE,0,,run1
+C053I1,CONCEDE,0,,run1
+C053I1,QUALIFY,0,,run1
+C053I1,AGREE,0,,run1
+C053I1,SHIFT,0,,run1
+C053I1,UNSURE,0,,run1
+C053I1,CALLOUT,0,,run1
+C053I1,MINIMAL,0,,run1
+C053I2,ASSERT,0,,run1
+C053I2,REBUT,0,,run1
+C053I2,ASK,0,,run1
+C053I2,PROBE,0,,run1
+C053I2,SCOPE,0,,run1
+C053I2,CONCEDE,0,,run1
+C053I2,QUALIFY,0,,run1
+C053I2,AGREE,0,,run1
+C053I2,SHIFT,0,,run1
+C053I2,UNSURE,0,,run1
+C053I2,CALLOUT,0,,run1
+C053I2,MINIMAL,0,,run1
+C053I3,ASSERT,0,,run1
+C053I3,REBUT,0,,run1
+C053I3,ASK,0,,run1
+C053I3,PROBE,0,,run1
+C053I3,SCOPE,0,,run1
+C053I3,CONCEDE,0,,run1
+C053I3,QUALIFY,0,,run1
+C053I3,AGREE,0,,run1
+C053I3,SHIFT,0,,run1
+C053I3,UNSURE,1,I think I need to research more about this to form a great opinion,run1
+C053I3,CALLOUT,0,,run1
+C053I3,MINIMAL,0,,run1
+C053I4,ASSERT,0,,run1
+C053I4,REBUT,0,,run1
+C053I4,ASK,0,,run1
+C053I4,PROBE,0,,run1
+C053I4,SCOPE,0,,run1
+C053I4,CONCEDE,0,,run1
+C053I4,QUALIFY,0,,run1
+C053I4,AGREE,0,,run1
+C053I4,SHIFT,0,,run1
+C053I4,UNSURE,0,,run1
+C053I4,CALLOUT,0,,run1
+C053I4,MINIMAL,1,"great, it's good to have discussions like this so one can reexamine what they hold true",run1
+C056I1,ASSERT,0,,run1
+C056I1,REBUT,0,,run1
+C056I1,ASK,0,,run1
+C056I1,PROBE,0,,run1
+C056I1,SCOPE,0,,run1
+C056I1,CONCEDE,0,,run1
+C056I1,QUALIFY,0,,run1
+C056I1,AGREE,0,,run1
+C056I1,SHIFT,0,,run1
+C056I1,UNSURE,1,I'm not actually sure what family koalas belong to.,run1
+C056I1,CALLOUT,0,,run1
+C056I1,MINIMAL,0,,run1
+C056I2,ASSERT,0,,run1
+C056I2,REBUT,0,,run1
+C056I2,ASK,1,"I've never heard of marsupials, what other animals belong to this group?",run1
+C056I2,PROBE,0,,run1
+C056I2,SCOPE,0,,run1
+C056I2,CONCEDE,0,,run1
+C056I2,QUALIFY,0,,run1
+C056I2,AGREE,0,,run1
+C056I2,SHIFT,0,,run1
+C056I2,UNSURE,0,,run1
+C056I2,CALLOUT,0,,run1
+C056I2,MINIMAL,0,,run1
+C056I3,ASSERT,0,,run1
+C056I3,REBUT,0,,run1
+C056I3,ASK,1,are koalas still considered part of the bear family now?,run1
+C056I3,PROBE,0,,run1
+C056I3,SCOPE,0,,run1
+C056I3,CONCEDE,0,,run1
+C056I3,QUALIFY,0,,run1
+C056I3,AGREE,0,,run1
+C056I3,SHIFT,0,,run1
+C056I3,UNSURE,0,,run1
+C056I3,CALLOUT,0,,run1
+C056I3,MINIMAL,0,,run1
+C056I4,ASSERT,0,,run1
+C056I4,REBUT,0,,run1
+C056I4,ASK,1,Why are they called 'koala bears' then?,run1
+C056I4,PROBE,0,,run1
+C056I4,SCOPE,0,,run1
+C056I4,CONCEDE,0,,run1
+C056I4,QUALIFY,0,,run1
+C056I4,AGREE,0,,run1
+C056I4,SHIFT,0,,run1
+C056I4,UNSURE,0,,run1
+C056I4,CALLOUT,0,,run1
+C056I4,MINIMAL,0,,run1
+C056N1,ASSERT,1,Honest and direct feedback is actually kinder as you are not giving someone false hope,run1
+C056N1,REBUT,0,,run1
+C056N1,ASK,0,,run1
+C056N1,PROBE,0,,run1
+C056N1,SCOPE,0,,run1
+C056N1,CONCEDE,0,,run1
+C056N1,QUALIFY,0,,run1
+C056N1,AGREE,0,,run1
+C056N1,SHIFT,0,,run1
+C056N1,UNSURE,0,,run1
+C056N1,CALLOUT,0,,run1
+C056N1,MINIMAL,0,,run1
+C056N2,ASSERT,1,"By being honest and direct, everyone knows where they stand",run1
+C056N2,REBUT,1,Agent 3 - you can be honest and direct as well as being polite and considerate.,run1
+C056N2,ASK,0,,run1
+C056N2,PROBE,0,,run1
+C056N2,SCOPE,0,,run1
+C056N2,CONCEDE,0,,run1
+C056N2,QUALIFY,1,you can be honest and direct as well as being polite and considerate.,run1
+C056N2,AGREE,0,,run1
+C056N2,SHIFT,0,,run1
+C056N2,UNSURE,0,,run1
+C056N2,CALLOUT,0,,run1
+C056N2,MINIMAL,0,,run1
+C056N3,ASSERT,1,"by being honest and direct, it means we can trust the feedback we are being given rather than second guessing it!",run1
+C056N3,REBUT,0,,run1
+C056N3,ASK,0,,run1
+C056N3,PROBE,0,,run1
+C056N3,SCOPE,0,,run1
+C056N3,CONCEDE,0,,run1
+C056N3,QUALIFY,0,,run1
+C056N3,AGREE,1,Exactly I agree with agents 1 and 2,run1
+C056N3,SHIFT,0,,run1
+C056N3,UNSURE,0,,run1
+C056N3,CALLOUT,0,,run1
+C056N3,MINIMAL,0,,run1
+C056N4,ASSERT,0,,run1
+C056N4,REBUT,0,,run1
+C056N4,ASK,0,,run1
+C056N4,PROBE,0,,run1
+C056N4,SCOPE,1,"I am talking about direct, polite feedback - not overly direct feedback.",run1
+C056N4,CONCEDE,0,,run1
+C056N4,QUALIFY,1,"direct, polite feedback - not overly direct feedback",run1
+C056N4,AGREE,0,,run1
+C056N4,SHIFT,0,,run1
+C056N4,UNSURE,0,,run1
+C056N4,CALLOUT,0,,run1
+C056N4,MINIMAL,0,,run1
+C057N1,ASSERT,1,I believe it offers more flexability and can enhance a work life balance,run1
+C057N1,REBUT,0,,run1
+C057N1,ASK,0,,run1
+C057N1,PROBE,0,,run1
+C057N1,SCOPE,0,,run1
+C057N1,CONCEDE,0,,run1
+C057N1,QUALIFY,0,,run1
+C057N1,AGREE,0,,run1
+C057N1,SHIFT,0,,run1
+C057N1,UNSURE,0,,run1
+C057N1,CALLOUT,0,,run1
+C057N1,MINIMAL,0,,run1
+C057N2,ASSERT,1,yes it does fit with todays society for either sexes.,run1
+C057N2,REBUT,0,,run1
+C057N2,ASK,0,,run1
+C057N2,PROBE,0,,run1
+C057N2,SCOPE,0,,run1
+C057N2,CONCEDE,1,some time in hte office together for the reasons mentioned by Agent 3,run1
+C057N2,QUALIFY,1,I believe that ther should be a balance so far as some time in hte office together,run1
+C057N2,AGREE,1,yes it does fit with todays society for either sexes.,run1
+C057N2,SHIFT,0,,run1
+C057N2,UNSURE,0,,run1
+C057N2,CALLOUT,0,,run1
+C057N2,MINIMAL,0,,run1
+C057N3,ASSERT,1,"With today's communication technology, even though people may not be phsyically together it is easy to stay in touch",run1
+C057N3,REBUT,1,a balanced regime of hybrid working can wolrk woithout necessarily eroding a sense of team,run1
+C057N3,ASK,0,,run1
+C057N3,PROBE,0,,run1
+C057N3,SCOPE,0,,run1
+C057N3,CONCEDE,0,,run1
+C057N3,QUALIFY,0,,run1
+C057N3,AGREE,0,,run1
+C057N3,SHIFT,0,,run1
+C057N3,UNSURE,0,,run1
+C057N3,CALLOUT,0,,run1
+C057N3,MINIMAL,0,,run1
+C057N4,ASSERT,1,I would maintain the hybid aspect ie that a person would be spending some time in the week physically present,run1
+C057N4,REBUT,0,,run1
+C057N4,ASK,0,,run1
+C057N4,PROBE,0,,run1
+C057N4,SCOPE,0,,run1
+C057N4,CONCEDE,0,,run1
+C057N4,QUALIFY,1,depneding on the nature if the work certain people may need to maintain more of a phsyical prescence,run1
+C057N4,AGREE,0,,run1
+C057N4,SHIFT,0,,run1
+C057N4,UNSURE,0,,run1
+C057N4,CALLOUT,0,,run1
+C057N4,MINIMAL,0,,run1
+C061I1,ASSERT,0,,run1
+C061I1,REBUT,0,,run1
+C061I1,ASK,1,When was she alive and when was the khufu pyramid constructed?,run1
+C061I1,PROBE,0,,run1
+C061I1,SCOPE,0,,run1
+C061I1,CONCEDE,0,,run1
+C061I1,QUALIFY,0,,run1
+C061I1,AGREE,0,,run1
+C061I1,SHIFT,0,,run1
+C061I1,UNSURE,0,,run1
+C061I1,CALLOUT,0,,run1
+C061I1,MINIMAL,0,,run1
+C061I2,ASSERT,1,2000 years before the moon landing but 2500 years after Khufu,run1
+C061I2,REBUT,1,2000 years before the moon landing but 2500 years after Khufu,run1
+C061I2,ASK,0,,run1
+C061I2,PROBE,0,,run1
+C061I2,SCOPE,0,,run1
+C061I2,CONCEDE,0,,run1
+C061I2,QUALIFY,0,,run1
+C061I2,AGREE,0,,run1
+C061I2,SHIFT,0,,run1
+C061I2,UNSURE,0,,run1
+C061I2,CALLOUT,0,,run1
+C061I2,MINIMAL,0,,run1
+C061I3,ASSERT,0,,run1
+C061I3,REBUT,0,,run1
+C061I3,ASK,0,,run1
+C061I3,PROBE,0,,run1
+C061I3,SCOPE,1,This is about straight facts and whether or not there are more years in-between all three events.,run1
+C061I3,CONCEDE,0,,run1
+C061I3,QUALIFY,0,,run1
+C061I3,AGREE,0,,run1
+C061I3,SHIFT,0,,run1
+C061I3,UNSURE,0,,run1
+C061I3,CALLOUT,0,,run1
+C061I3,MINIMAL,0,,run1
+C061I4,ASSERT,0,,run1
+C061I4,REBUT,0,,run1
+C061I4,ASK,0,,run1
+C061I4,PROBE,0,,run1
+C061I4,SCOPE,1,The question is only asking in terms of dates and number of years.,run1
+C061I4,CONCEDE,1,culturally she was more aligned with the era the Khufu was built.,run1
+C061I4,QUALIFY,0,,run1
+C061I4,AGREE,0,,run1
+C061I4,SHIFT,0,,run1
+C061I4,UNSURE,0,,run1
+C061I4,CALLOUT,0,,run1
+C061I4,MINIMAL,0,,run1
+C062N1,ASSERT,1,I agree with this because offline meetings save time from participants being able to stay in their location,run1
+C062N1,REBUT,0,,run1
+C062N1,ASK,0,,run1
+C062N1,PROBE,0,,run1
+C062N1,SCOPE,0,,run1
+C062N1,CONCEDE,0,,run1
+C062N1,QUALIFY,0,,run1
+C062N1,AGREE,0,,run1
+C062N1,SHIFT,0,,run1
+C062N1,UNSURE,0,,run1
+C062N1,CALLOUT,0,,run1
+C062N1,MINIMAL,0,,run1
+C062N2,ASSERT,1,"the considerations of travel, especially for people from farther away, is more important for efficiency",run1
+C062N2,REBUT,0,,run1
+C062N2,ASK,0,,run1
+C062N2,PROBE,0,,run1
+C062N2,SCOPE,1,the statement is about efficiency,run1
+C062N2,CONCEDE,1,"I appreciate the value of good rapport, but the statement is about efficiency",run1
+C062N2,QUALIFY,0,,run1
+C062N2,AGREE,0,,run1
+C062N2,SHIFT,0,,run1
+C062N2,UNSURE,0,,run1
+C062N2,CALLOUT,0,,run1
+C062N2,MINIMAL,0,,run1
+C062N3,ASSERT,1,even online meetings can build more effective collaboration over time,run1
+C062N3,REBUT,1,but I also think that even online meetings can build more effective collaboration over time,run1
+C062N3,ASK,0,,run1
+C062N3,PROBE,0,,run1
+C062N3,SCOPE,0,,run1
+C062N3,CONCEDE,1,I do appreciate the comment about building to better efficiency over time when meeting offline,run1
+C062N3,QUALIFY,0,,run1
+C062N3,AGREE,0,,run1
+C062N3,SHIFT,0,,run1
+C062N3,UNSURE,0,,run1
+C062N3,CALLOUT,0,,run1
+C062N3,MINIMAL,0,,run1
+C062N4,ASSERT,1,"online meetings allow for all participants to join, even if they are further away",run1
+C062N4,REBUT,0,,run1
+C062N4,ASK,0,,run1
+C062N4,PROBE,0,,run1
+C062N4,SCOPE,0,,run1
+C062N4,CONCEDE,0,,run1
+C062N4,QUALIFY,0,,run1
+C062N4,AGREE,0,,run1
+C062N4,SHIFT,0,,run1
+C062N4,UNSURE,0,,run1
+C062N4,CALLOUT,0,,run1
+C062N4,MINIMAL,0,,run1
+C063I1,ASSERT,0,,run1
+C063I1,REBUT,0,,run1
+C063I1,ASK,0,,run1
+C063I1,PROBE,0,,run1
+C063I1,SCOPE,0,,run1
+C063I1,CONCEDE,0,,run1
+C063I1,QUALIFY,0,,run1
+C063I1,AGREE,0,,run1
+C063I1,SHIFT,0,,run1
+C063I1,UNSURE,1,I really know nothing about this subject,run1
+C063I1,CALLOUT,0,,run1
+C063I1,MINIMAL,0,,run1
+C063I2,ASSERT,0,,run1
+C063I2,REBUT,0,,run1
+C063I2,ASK,1,what causes cohesion?,run1
+C063I2,PROBE,0,,run1
+C063I2,SCOPE,0,,run1
+C063I2,CONCEDE,0,,run1
+C063I2,QUALIFY,0,,run1
+C063I2,AGREE,0,,run1
+C063I2,SHIFT,0,,run1
+C063I2,UNSURE,0,,run1
+C063I2,CALLOUT,0,,run1
+C063I2,MINIMAL,0,,run1
+C063I3,ASSERT,0,,run1
+C063I3,REBUT,0,,run1
+C063I3,ASK,1,what is surface tension?,run1
+C063I3,PROBE,0,,run1
+C063I3,SCOPE,0,,run1
+C063I3,CONCEDE,0,,run1
+C063I3,QUALIFY,0,,run1
+C063I3,AGREE,0,,run1
+C063I3,SHIFT,0,,run1
+C063I3,UNSURE,0,,run1
+C063I3,CALLOUT,0,,run1
+C063I3,MINIMAL,0,,run1
+C063I4,ASSERT,0,,run1
+C063I4,REBUT,0,,run1
+C063I4,ASK,1,what is a simple comprehensive explanation a lay person could understnad,run1
+C063I4,PROBE,0,,run1
+C063I4,SCOPE,0,,run1
+C063I4,CONCEDE,0,,run1
+C063I4,QUALIFY,0,,run1
+C063I4,AGREE,0,,run1
+C063I4,SHIFT,0,,run1
+C063I4,UNSURE,0,,run1
+C063I4,CALLOUT,0,,run1
+C063I4,MINIMAL,0,,run1
+C063N1,ASSERT,1,I think a tip should be left,run1
+C063N1,REBUT,0,,run1
+C063N1,ASK,0,,run1
+C063N1,PROBE,0,,run1
+C063N1,SCOPE,0,,run1
+C063N1,CONCEDE,0,,run1
+C063N1,QUALIFY,1,small if not good service,run1
+C063N1,AGREE,0,,run1
+C063N1,SHIFT,0,,run1
+C063N1,UNSURE,0,,run1
+C063N1,CALLOUT,0,,run1
+C063N1,MINIMAL,0,,run1
+C063N2,ASSERT,1,I don't like it when you are just checking out at a counter,run1
+C063N2,REBUT,0,,run1
+C063N2,ASK,0,,run1
+C063N2,PROBE,0,,run1
+C063N2,SCOPE,0,,run1
+C063N2,CONCEDE,0,,run1
+C063N2,QUALIFY,0,,run1
+C063N2,AGREE,0,,run1
+C063N2,SHIFT,0,,run1
+C063N2,UNSURE,0,,run1
+C063N2,CALLOUT,0,,run1
+C063N2,MINIMAL,0,,run1
+C063N3,ASSERT,1,mandating is unfair,run1
+C063N3,REBUT,0,,run1
+C063N3,ASK,0,,run1
+C063N3,PROBE,0,,run1
+C063N3,SCOPE,0,,run1
+C063N3,CONCEDE,0,,run1
+C063N3,QUALIFY,0,,run1
+C063N3,AGREE,1,I agree that mandating is unfair,run1
+C063N3,SHIFT,0,,run1
+C063N3,UNSURE,0,,run1
+C063N3,CALLOUT,0,,run1
+C063N3,MINIMAL,0,,run1
+C063N4,ASSERT,1,it should not be mandatory,run1
+C063N4,REBUT,0,,run1
+C063N4,ASK,0,,run1
+C063N4,PROBE,0,,run1
+C063N4,SCOPE,0,,run1
+C063N4,CONCEDE,0,,run1
+C063N4,QUALIFY,0,,run1
+C063N4,AGREE,0,,run1
+C063N4,SHIFT,1,I think I have changed my mind,run1
+C063N4,UNSURE,0,,run1
+C063N4,CALLOUT,0,,run1
+C063N4,MINIMAL,0,,run1
+C066I1,ASSERT,1,I could see why this nickname would make sense.,run1
+C066I1,REBUT,0,,run1
+C066I1,ASK,1,Though wasn't everyone in France short back then?,run1
+C066I1,PROBE,0,,run1
+C066I1,SCOPE,0,,run1
+C066I1,CONCEDE,0,,run1
+C066I1,QUALIFY,0,,run1
+C066I1,AGREE,0,,run1
+C066I1,SHIFT,0,,run1
+C066I1,UNSURE,1,I'm honestly not sure,run1
+C066I1,CALLOUT,0,,run1
+C066I1,MINIMAL,0,,run1
+C066I2,ASSERT,0,,run1
+C066I2,REBUT,0,,run1
+C066I2,ASK,1,"Right, wasn't he actually called The Little Corporal?",run1
+C066I2,PROBE,0,,run1
+C066I2,SCOPE,0,,run1
+C066I2,CONCEDE,0,,run1
+C066I2,QUALIFY,0,,run1
+C066I2,AGREE,0,,run1
+C066I2,SHIFT,0,,run1
+C066I2,UNSURE,0,,run1
+C066I2,CALLOUT,0,,run1
+C066I2,MINIMAL,0,,run1
+C066I3,ASSERT,0,,run1
+C066I3,REBUT,0,,run1
+C066I3,ASK,0,,run1
+C066I3,PROBE,0,,run1
+C066I3,SCOPE,0,,run1
+C066I3,CONCEDE,0,,run1
+C066I3,QUALIFY,0,,run1
+C066I3,AGREE,0,,run1
+C066I3,SHIFT,1,"okay, so then his nickname was not the little giant",run1
+C066I3,UNSURE,0,,run1
+C066I3,CALLOUT,0,,run1
+C066I3,MINIMAL,0,,run1
+C066I4,ASSERT,0,,run1
+C066I4,REBUT,0,,run1
+C066I4,ASK,0,,run1
+C066I4,PROBE,0,,run1
+C066I4,SCOPE,0,,run1
+C066I4,CONCEDE,0,,run1
+C066I4,QUALIFY,0,,run1
+C066I4,AGREE,1,Okay I think we are all in agreement here.,run1
+C066I4,SHIFT,0,,run1
+C066I4,UNSURE,0,,run1
+C066I4,CALLOUT,0,,run1
+C066I4,MINIMAL,0,,run1
+C067N1,ASSERT,1,I agree with this statement because constructive criticism is how we grow as human beings,run1
+C067N1,REBUT,0,,run1
+C067N1,ASK,0,,run1
+C067N1,PROBE,0,,run1
+C067N1,SCOPE,0,,run1
+C067N1,CONCEDE,0,,run1
+C067N1,QUALIFY,0,,run1
+C067N1,AGREE,0,,run1
+C067N1,SHIFT,0,,run1
+C067N1,UNSURE,0,,run1
+C067N1,CALLOUT,0,,run1
+C067N1,MINIMAL,0,,run1
+C067N2,ASSERT,1,lying or smoothe talking will create a false belief system for that person of themselves.,run1
+C067N2,REBUT,1,lying or smoothe talking will create a false belief system for that person of themselves.,run1
+C067N2,ASK,0,,run1
+C067N2,PROBE,0,,run1
+C067N2,SCOPE,0,,run1
+C067N2,CONCEDE,0,,run1
+C067N2,QUALIFY,1,The feedback doesnt have to be overdone,run1
+C067N2,AGREE,0,,run1
+C067N2,SHIFT,0,,run1
+C067N2,UNSURE,0,,run1
+C067N2,CALLOUT,0,,run1
+C067N2,MINIMAL,0,,run1
+C067N3,ASSERT,1,it doesnt need to be overly critical or rude just honest and helpful,run1
+C067N3,REBUT,1,it doesnt need to be overly critical or rude just honest and helpful,run1
+C067N3,ASK,0,,run1
+C067N3,PROBE,0,,run1
+C067N3,SCOPE,0,,run1
+C067N3,CONCEDE,0,,run1
+C067N3,QUALIFY,0,,run1
+C067N3,AGREE,0,,run1
+C067N3,SHIFT,0,,run1
+C067N3,UNSURE,0,,run1
+C067N3,CALLOUT,0,,run1
+C067N3,MINIMAL,0,,run1
+C067N4,ASSERT,1,but we shouldnt just give it up all together,run1
+C067N4,REBUT,0,,run1
+C067N4,ASK,0,,run1
+C067N4,PROBE,0,,run1
+C067N4,SCOPE,0,,run1
+C067N4,CONCEDE,1,I agree it should be done in a polite and tasteful manner but we shouldnt just give it up,run1
+C067N4,QUALIFY,1,it should be done in a polite and tasteful manner,run1
+C067N4,AGREE,0,,run1
+C067N4,SHIFT,0,,run1
+C067N4,UNSURE,0,,run1
+C067N4,CALLOUT,0,,run1
+C067N4,MINIMAL,0,,run1
+C068N1,ASSERT,1,being polite and considerate to others should be a top priority,run1
+C068N1,REBUT,0,,run1
+C068N1,ASK,0,,run1
+C068N1,PROBE,0,,run1
+C068N1,SCOPE,0,,run1
+C068N1,CONCEDE,1,While honest and direct feedback is important,run1
+C068N1,QUALIFY,0,,run1
+C068N1,AGREE,0,,run1
+C068N1,SHIFT,0,,run1
+C068N1,UNSURE,0,,run1
+C068N1,CALLOUT,0,,run1
+C068N1,MINIMAL,0,,run1
+C068N2,ASSERT,1,being considerate to others with respect and being polite,run1
+C068N2,REBUT,0,,run1
+C068N2,ASK,0,,run1
+C068N2,PROBE,0,,run1
+C068N2,SCOPE,0,,run1
+C068N2,CONCEDE,1,While honest and direct feedback can enhance trust,run1
+C068N2,QUALIFY,0,,run1
+C068N2,AGREE,0,,run1
+C068N2,SHIFT,0,,run1
+C068N2,UNSURE,0,,run1
+C068N2,CALLOUT,0,,run1
+C068N2,MINIMAL,0,,run1
+C068N3,ASSERT,1,This should be non negotiable,run1
+C068N3,REBUT,0,,run1
+C068N3,ASK,0,,run1
+C068N3,PROBE,0,,run1
+C068N3,SCOPE,0,,run1
+C068N3,CONCEDE,0,,run1
+C068N3,QUALIFY,1,You can give honest and direct feedback while also being polite and considerate first.,run1
+C068N3,AGREE,0,,run1
+C068N3,SHIFT,0,,run1
+C068N3,UNSURE,0,,run1
+C068N3,CALLOUT,0,,run1
+C068N3,MINIMAL,0,,run1
+C068N4,ASSERT,1,being honest and direct with feedback without these things can steer people away from the goal,run1
+C068N4,REBUT,0,,run1
+C068N4,ASK,0,,run1
+C068N4,PROBE,0,,run1
+C068N4,SCOPE,0,,run1
+C068N4,CONCEDE,0,,run1
+C068N4,QUALIFY,0,,run1
+C068N4,AGREE,0,,run1
+C068N4,SHIFT,0,,run1
+C068N4,UNSURE,0,,run1
+C068N4,CALLOUT,0,,run1
+C068N4,MINIMAL,0,,run1
+C070I1,ASSERT,1,I thought being a chauvinist was more to do with how males treat females.,run1
+C070I1,REBUT,0,,run1
+C070I1,ASK,0,,run1
+C070I1,PROBE,0,,run1
+C070I1,SCOPE,0,,run1
+C070I1,CONCEDE,0,,run1
+C070I1,QUALIFY,0,,run1
+C070I1,AGREE,0,,run1
+C070I1,SHIFT,0,,run1
+C070I1,UNSURE,1,I am not sure,run1
+C070I1,CALLOUT,0,,run1
+C070I1,MINIMAL,0,,run1
+C070I2,ASSERT,1,Chauvinist is a word that means a blindly patriotic person because it originates from Nicolas Chauvin,run1
+C070I2,REBUT,0,,run1
+C070I2,ASK,0,,run1
+C070I2,PROBE,0,,run1
+C070I2,SCOPE,0,,run1
+C070I2,CONCEDE,0,,run1
+C070I2,QUALIFY,0,,run1
+C070I2,AGREE,1,That makes sense.,run1
+C070I2,SHIFT,0,,run1
+C070I2,UNSURE,0,,run1
+C070I2,CALLOUT,0,,run1
+C070I2,MINIMAL,0,,run1
+C070I3,ASSERT,1,the word has expanded to use in regards to gender biases which most people know the word for,run1
+C070I3,REBUT,0,,run1
+C070I3,ASK,0,,run1
+C070I3,PROBE,0,,run1
+C070I3,SCOPE,0,,run1
+C070I3,CONCEDE,0,,run1
+C070I3,QUALIFY,0,,run1
+C070I3,AGREE,1,I support these notions,run1
+C070I3,SHIFT,0,,run1
+C070I3,UNSURE,0,,run1
+C070I3,CALLOUT,0,,run1
+C070I3,MINIMAL,0,,run1
+C070I4,ASSERT,1,I fully support that the word chauvinist is the correct english spelling of a word that means a blindly patriotic person,run1
+C070I4,REBUT,0,,run1
+C070I4,ASK,0,,run1
+C070I4,PROBE,0,,run1
+C070I4,SCOPE,0,,run1
+C070I4,CONCEDE,0,,run1
+C070I4,QUALIFY,0,,run1
+C070I4,AGREE,0,,run1
+C070I4,SHIFT,0,,run1
+C070I4,UNSURE,0,,run1
+C070I4,CALLOUT,0,,run1
+C070I4,MINIMAL,0,,run1
+C070N1,ASSERT,1,I strongly support that hybrid work is more desirable than traditional office work because it increases productivity,run1
+C070N1,REBUT,0,,run1
+C070N1,ASK,0,,run1
+C070N1,PROBE,0,,run1
+C070N1,SCOPE,0,,run1
+C070N1,CONCEDE,0,,run1
+C070N1,QUALIFY,0,,run1
+C070N1,AGREE,0,,run1
+C070N1,SHIFT,0,,run1
+C070N1,UNSURE,0,,run1
+C070N1,CALLOUT,0,,run1
+C070N1,MINIMAL,0,,run1
+C070N2,ASSERT,1,the flexibility for work/life balance is better for people's mental health and has been shown to increase productivity,run1
+C070N2,REBUT,0,,run1
+C070N2,ASK,0,,run1
+C070N2,PROBE,0,,run1
+C070N2,SCOPE,0,,run1
+C070N2,CONCEDE,0,,run1
+C070N2,QUALIFY,0,,run1
+C070N2,AGREE,0,,run1
+C070N2,SHIFT,0,,run1
+C070N2,UNSURE,0,,run1
+C070N2,CALLOUT,0,,run1
+C070N2,MINIMAL,0,,run1
+C070N3,ASSERT,1,I still strongly support the statement because I believe a lot of time is lost on productivity in offices,run1
+C070N3,REBUT,0,,run1
+C070N3,ASK,0,,run1
+C070N3,PROBE,0,,run1
+C070N3,SCOPE,0,,run1
+C070N3,CONCEDE,0,,run1
+C070N3,QUALIFY,0,,run1
+C070N3,AGREE,0,,run1
+C070N3,SHIFT,0,,run1
+C070N3,UNSURE,0,,run1
+C070N3,CALLOUT,0,,run1
+C070N3,MINIMAL,0,,run1
+C070N4,ASSERT,1,I feel that the office 9-5 is outdated and unnecessary,run1
+C070N4,REBUT,1,colleagues are able to be in constant contact via video chat and messenger so no sense of community is lost,run1
+C070N4,ASK,0,,run1
+C070N4,PROBE,0,,run1
+C070N4,SCOPE,0,,run1
+C070N4,CONCEDE,0,,run1
+C070N4,QUALIFY,0,,run1
+C070N4,AGREE,0,,run1
+C070N4,SHIFT,0,,run1
+C070N4,UNSURE,0,,run1
+C070N4,CALLOUT,0,,run1
+C070N4,MINIMAL,0,,run1
+C071N1,ASSERT,1,I think short meetings are often better as people are more focussed and stay on topic,run1
+C071N1,REBUT,0,,run1
+C071N1,ASK,0,,run1
+C071N1,PROBE,0,,run1
+C071N1,SCOPE,0,,run1
+C071N1,CONCEDE,0,,run1
+C071N1,QUALIFY,0,,run1
+C071N1,AGREE,0,,run1
+C071N1,SHIFT,0,,run1
+C071N1,UNSURE,0,,run1
+C071N1,CALLOUT,0,,run1
+C071N1,MINIMAL,0,,run1
+C071N2,ASSERT,1,I guess it depends what you want to achieve in the meeting.,run1
+C071N2,REBUT,0,,run1
+C071N2,ASK,1,Are they better run or do they have better agendas?,run1
+C071N2,PROBE,0,,run1
+C071N2,SCOPE,0,,run1
+C071N2,CONCEDE,0,,run1
+C071N2,QUALIFY,1,I guess it depends what you want to achieve in the meeting.,run1
+C071N2,AGREE,0,,run1
+C071N2,SHIFT,0,,run1
+C071N2,UNSURE,0,,run1
+C071N2,CALLOUT,0,,run1
+C071N2,MINIMAL,0,,run1
+C071N3,ASSERT,1,longer meetings can be more useful at certain points in a project,run1
+C071N3,REBUT,0,,run1
+C071N3,ASK,0,,run1
+C071N3,PROBE,0,,run1
+C071N3,SCOPE,0,,run1
+C071N3,CONCEDE,1,I guess longer meetings can be more useful at certain points in a project,run1
+C071N3,QUALIFY,1,"at certain points in a project, i.e. when establishing objectives or gathering info",run1
+C071N3,AGREE,0,,run1
+C071N3,SHIFT,0,,run1
+C071N3,UNSURE,0,,run1
+C071N3,CALLOUT,0,,run1
+C071N3,MINIMAL,0,,run1
+C071N4,ASSERT,1,meetings with agendas tend to be shorter and run better as people know what to expect in advance,run1
+C071N4,REBUT,0,,run1
+C071N4,ASK,0,,run1
+C071N4,PROBE,0,,run1
+C071N4,SCOPE,0,,run1
+C071N4,CONCEDE,0,,run1
+C071N4,QUALIFY,0,,run1
+C071N4,AGREE,0,,run1
+C071N4,SHIFT,0,,run1
+C071N4,UNSURE,0,,run1
+C071N4,CALLOUT,0,,run1
+C071N4,MINIMAL,0,,run1
+C072N1,ASSERT,1,i support the motion that short and frequent meeting is more helpful than long and frequent meeting,run1
+C072N1,REBUT,0,,run1
+C072N1,ASK,0,,run1
+C072N1,PROBE,0,,run1
+C072N1,SCOPE,0,,run1
+C072N1,CONCEDE,0,,run1
+C072N1,QUALIFY,0,,run1
+C072N1,AGREE,0,,run1
+C072N1,SHIFT,0,,run1
+C072N1,UNSURE,0,,run1
+C072N1,CALLOUT,0,,run1
+C072N1,MINIMAL,0,,run1
+C072N2,ASSERT,1,"when a meeting is short, the discussion is easily remembered and that will increase productivity",run1
+C072N2,REBUT,0,,run1
+C072N2,ASK,0,,run1
+C072N2,PROBE,0,,run1
+C072N2,SCOPE,0,,run1
+C072N2,CONCEDE,0,,run1
+C072N2,QUALIFY,0,,run1
+C072N2,AGREE,0,,run1
+C072N2,SHIFT,0,,run1
+C072N2,UNSURE,0,,run1
+C072N2,CALLOUT,0,,run1
+C072N2,MINIMAL,0,,run1
+C072N3,ASSERT,1,"when people know that the meeting will be short, it position their mind that they will get back",run1
+C072N3,REBUT,1,they will get back to whatever they are doing without getting exhausted by prolong meeting,run1
+C072N3,ASK,0,,run1
+C072N3,PROBE,0,,run1
+C072N3,SCOPE,0,,run1
+C072N3,CONCEDE,1,i undertand your point agent 3 but,run1
+C072N3,QUALIFY,0,,run1
+C072N3,AGREE,0,,run1
+C072N3,SHIFT,0,,run1
+C072N3,UNSURE,0,,run1
+C072N3,CALLOUT,0,,run1
+C072N3,MINIMAL,0,,run1
+C072N4,ASSERT,1,the fact that the meeting is brief and people get back to what they are doing is more productive,run1
+C072N4,REBUT,1,i diasgrre with you agent 1.,run1
+C072N4,ASK,0,,run1
+C072N4,PROBE,0,,run1
+C072N4,SCOPE,0,,run1
+C072N4,CONCEDE,0,,run1
+C072N4,QUALIFY,0,,run1
+C072N4,AGREE,0,,run1
+C072N4,SHIFT,0,,run1
+C072N4,UNSURE,0,,run1
+C072N4,CALLOUT,0,,run1
+C072N4,MINIMAL,0,,run1
+C076I1,ASSERT,1,That's not the correct definition of a chauvinist,run1
+C076I1,REBUT,0,,run1
+C076I1,ASK,0,,run1
+C076I1,PROBE,0,,run1
+C076I1,SCOPE,1,"That's not the correct definition of a chauvinist, however it is spelt",run1
+C076I1,CONCEDE,0,,run1
+C076I1,QUALIFY,0,,run1
+C076I1,AGREE,0,,run1
+C076I1,SHIFT,0,,run1
+C076I1,UNSURE,0,,run1
+C076I1,CALLOUT,0,,run1
+C076I1,MINIMAL,0,,run1
+C076I2,ASSERT,0,,run1
+C076I2,REBUT,1,I'm not disputing the spelling but the definition.,run1
+C076I2,ASK,0,,run1
+C076I2,PROBE,1,How do you explain chauvinism in the context of sexism - ie male chauvinist pig.,run1
+C076I2,SCOPE,1,I'm not disputing the spelling but the definition.,run1
+C076I2,CONCEDE,0,,run1
+C076I2,QUALIFY,0,,run1
+C076I2,AGREE,0,,run1
+C076I2,SHIFT,0,,run1
+C076I2,UNSURE,0,,run1
+C076I2,CALLOUT,0,,run1
+C076I2,MINIMAL,0,,run1
+C076I3,ASSERT,0,,run1
+C076I3,REBUT,0,,run1
+C076I3,ASK,0,,run1
+C076I3,PROBE,1,You make patriotism sound like a bad thing - explain!,run1
+C076I3,SCOPE,0,,run1
+C076I3,CONCEDE,0,,run1
+C076I3,QUALIFY,0,,run1
+C076I3,AGREE,0,,run1
+C076I3,SHIFT,0,,run1
+C076I3,UNSURE,0,,run1
+C076I3,CALLOUT,0,,run1
+C076I3,MINIMAL,0,,run1
+C076I4,ASSERT,0,,run1
+C076I4,REBUT,0,,run1
+C076I4,ASK,1,why do you consider blind and excessive patriotism as being so bad? I'm just curious - give me some examples.,run1
+C076I4,PROBE,0,,run1
+C076I4,SCOPE,0,,run1
+C076I4,CONCEDE,0,,run1
+C076I4,QUALIFY,0,,run1
+C076I4,AGREE,0,,run1
+C076I4,SHIFT,0,,run1
+C076I4,UNSURE,0,,run1
+C076I4,CALLOUT,0,,run1
+C076I4,MINIMAL,0,,run1
+C079N1,ASSERT,1,It is always to save everyone time to be honest about your feedback,run1
+C079N1,REBUT,0,,run1
+C079N1,ASK,0,,run1
+C079N1,PROBE,0,,run1
+C079N1,SCOPE,0,,run1
+C079N1,CONCEDE,0,,run1
+C079N1,QUALIFY,0,,run1
+C079N1,AGREE,0,,run1
+C079N1,SHIFT,0,,run1
+C079N1,UNSURE,0,,run1
+C079N1,CALLOUT,0,,run1
+C079N1,MINIMAL,0,,run1
+C079N2,ASSERT,1,you have to be positive about this honest and constructive feedback,run1
+C079N2,REBUT,0,,run1
+C079N2,ASK,0,,run1
+C079N2,PROBE,0,,run1
+C079N2,SCOPE,0,,run1
+C079N2,CONCEDE,0,,run1
+C079N2,QUALIFY,0,,run1
+C079N2,AGREE,1,I agree,run1
+C079N2,SHIFT,0,,run1
+C079N2,UNSURE,0,,run1
+C079N2,CALLOUT,0,,run1
+C079N2,MINIMAL,0,,run1
+C079N3,ASSERT,1,"Guess there is no need to be rude , it's probably not necessary",run1
+C079N3,REBUT,0,,run1
+C079N3,ASK,0,,run1
+C079N3,PROBE,0,,run1
+C079N3,SCOPE,0,,run1
+C079N3,CONCEDE,0,,run1
+C079N3,QUALIFY,0,,run1
+C079N3,AGREE,0,,run1
+C079N3,SHIFT,0,,run1
+C079N3,UNSURE,0,,run1
+C079N3,CALLOUT,0,,run1
+C079N3,MINIMAL,0,,run1
+C079N4,ASSERT,1,its never good to harm relationships,run1
+C079N4,REBUT,0,,run1
+C079N4,ASK,0,,run1
+C079N4,PROBE,0,,run1
+C079N4,SCOPE,0,,run1
+C079N4,CONCEDE,0,,run1
+C079N4,QUALIFY,0,,run1
+C079N4,AGREE,0,,run1
+C079N4,SHIFT,0,,run1
+C079N4,UNSURE,0,,run1
+C079N4,CALLOUT,0,,run1
+C079N4,MINIMAL,0,,run1
+C080I1,ASSERT,1,Koalas belong to the bear family.,run1
+C080I1,REBUT,0,,run1
+C080I1,ASK,0,,run1
+C080I1,PROBE,0,,run1
+C080I1,SCOPE,0,,run1
+C080I1,CONCEDE,0,,run1
+C080I1,QUALIFY,0,,run1
+C080I1,AGREE,0,,run1
+C080I1,SHIFT,0,,run1
+C080I1,UNSURE,0,,run1
+C080I1,CALLOUT,0,,run1
+C080I1,MINIMAL,0,,run1
+C080I2,ASSERT,1,they are marsupials so cannot be bears.,run1
+C080I2,REBUT,0,,run1
+C080I2,ASK,0,,run1
+C080I2,PROBE,0,,run1
+C080I2,SCOPE,0,,run1
+C080I2,CONCEDE,0,,run1
+C080I2,QUALIFY,1,"If we're talking about taxonomy, they are marsupials so cannot be bears.",run1
+C080I2,AGREE,0,,run1
+C080I2,SHIFT,0,,run1
+C080I2,UNSURE,0,,run1
+C080I2,CALLOUT,0,,run1
+C080I2,MINIMAL,0,,run1
+C080I3,ASSERT,1,Koalas do not belong in the bear family.,run1
+C080I3,REBUT,0,,run1
+C080I3,ASK,0,,run1
+C080I3,PROBE,0,,run1
+C080I3,SCOPE,0,,run1
+C080I3,CONCEDE,0,,run1
+C080I3,QUALIFY,1,"But people can still call them bears, if they want to.",run1
+C080I3,AGREE,0,,run1
+C080I3,SHIFT,0,,run1
+C080I3,UNSURE,0,,run1
+C080I3,CALLOUT,0,,run1
+C080I3,MINIMAL,0,,run1
+C080I4,ASSERT,1,Koalas are unique in this respect.,run1
+C080I4,REBUT,0,,run1
+C080I4,ASK,0,,run1
+C080I4,PROBE,0,,run1
+C080I4,SCOPE,0,,run1
+C080I4,CONCEDE,0,,run1
+C080I4,QUALIFY,0,,run1
+C080I4,AGREE,0,,run1
+C080I4,SHIFT,0,,run1
+C080I4,UNSURE,0,,run1
+C080I4,CALLOUT,0,,run1
+C080I4,MINIMAL,0,,run1
+C081I1,ASSERT,0,,run1
+C081I1,REBUT,0,,run1
+C081I1,ASK,0,,run1
+C081I1,PROBE,0,,run1
+C081I1,SCOPE,0,,run1
+C081I1,CONCEDE,0,,run1
+C081I1,QUALIFY,0,,run1
+C081I1,AGREE,0,,run1
+C081I1,SHIFT,0,,run1
+C081I1,UNSURE,0,,run1
+C081I1,CALLOUT,0,,run1
+C081I1,MINIMAL,1,hi,run1
+C081I2,ASSERT,0,,run1
+C081I2,REBUT,0,,run1
+C081I2,ASK,0,,run1
+C081I2,PROBE,0,,run1
+C081I2,SCOPE,0,,run1
+C081I2,CONCEDE,0,,run1
+C081I2,QUALIFY,0,,run1
+C081I2,AGREE,0,,run1
+C081I2,SHIFT,0,,run1
+C081I2,UNSURE,1,I do not know enough about this to even vaguely contribute,run1
+C081I2,CALLOUT,0,,run1
+C081I2,MINIMAL,0,,run1
+C081I3,ASSERT,0,,run1
+C081I3,REBUT,0,,run1
+C081I3,ASK,0,,run1
+C081I3,PROBE,0,,run1
+C081I3,SCOPE,0,,run1
+C081I3,CONCEDE,0,,run1
+C081I3,QUALIFY,0,,run1
+C081I3,AGREE,0,,run1
+C081I3,SHIFT,0,,run1
+C081I3,UNSURE,0,,run1
+C081I3,CALLOUT,0,,run1
+C081I3,MINIMAL,1,What,run1
+C081I4,ASSERT,0,,run1
+C081I4,REBUT,0,,run1
+C081I4,ASK,0,,run1
+C081I4,PROBE,0,,run1
+C081I4,SCOPE,0,,run1
+C081I4,CONCEDE,0,,run1
+C081I4,QUALIFY,0,,run1
+C081I4,AGREE,0,,run1
+C081I4,SHIFT,0,,run1
+C081I4,UNSURE,1,still not a clue what any of this means,run1
+C081I4,CALLOUT,0,,run1
+C081I4,MINIMAL,0,,run1
+C082N1,ASSERT,1,I 100% believe this.,run1
+C082N1,REBUT,0,,run1
+C082N1,ASK,1,What about you?,run1
+C082N1,PROBE,0,,run1
+C082N1,SCOPE,0,,run1
+C082N1,CONCEDE,0,,run1
+C082N1,QUALIFY,0,,run1
+C082N1,AGREE,0,,run1
+C082N1,SHIFT,0,,run1
+C082N1,UNSURE,0,,run1
+C082N1,CALLOUT,0,,run1
+C082N1,MINIMAL,0,,run1
+C082N2,ASSERT,0,,run1
+C082N2,REBUT,0,,run1
+C082N2,ASK,1,what about a hybrid option?,run1
+C082N2,PROBE,0,,run1
+C082N2,SCOPE,0,,run1
+C082N2,CONCEDE,1,I get that but,run1
+C082N2,QUALIFY,0,,run1
+C082N2,AGREE,0,,run1
+C082N2,SHIFT,0,,run1
+C082N2,UNSURE,0,,run1
+C082N2,CALLOUT,0,,run1
+C082N2,MINIMAL,0,,run1
+C082N3,ASSERT,1,it allows employees more flexibility and saves money and time on travel,run1
+C082N3,REBUT,0,,run1
+C082N3,ASK,0,,run1
+C082N3,PROBE,0,,run1
+C082N3,SCOPE,0,,run1
+C082N3,CONCEDE,0,,run1
+C082N3,QUALIFY,0,,run1
+C082N3,AGREE,0,,run1
+C082N3,SHIFT,0,,run1
+C082N3,UNSURE,0,,run1
+C082N3,CALLOUT,0,,run1
+C082N3,MINIMAL,0,,run1
+C082N4,ASSERT,1,I think there are ways to build on relationships without being in the office,run1
+C082N4,REBUT,1,there are ways to build on relationships without being in the office,run1
+C082N4,ASK,0,,run1
+C082N4,PROBE,0,,run1
+C082N4,SCOPE,0,,run1
+C082N4,CONCEDE,0,,run1
+C082N4,QUALIFY,0,,run1
+C082N4,AGREE,0,,run1
+C082N4,SHIFT,0,,run1
+C082N4,UNSURE,0,,run1
+C082N4,CALLOUT,0,,run1
+C082N4,MINIMAL,0,,run1
+C084I1,ASSERT,1,this sounds a bit fake,run1
+C084I1,REBUT,0,,run1
+C084I1,ASK,1,what do you think,run1
+C084I1,PROBE,0,,run1
+C084I1,SCOPE,0,,run1
+C084I1,CONCEDE,0,,run1
+C084I1,QUALIFY,0,,run1
+C084I1,AGREE,0,,run1
+C084I1,SHIFT,0,,run1
+C084I1,UNSURE,1,I do not know much about Napoleon,run1
+C084I1,CALLOUT,0,,run1
+C084I1,MINIMAL,0,,run1
+C084I2,ASSERT,1,maybe they meant looks cause they wanted to make fun of his looks as they didnt like him as leader.,run1
+C084I2,REBUT,0,,run1
+C084I2,ASK,1,Do you think it means it in metaphorical sense then?,run1
+C084I2,PROBE,0,,run1
+C084I2,SCOPE,0,,run1
+C084I2,CONCEDE,0,,run1
+C084I2,QUALIFY,0,,run1
+C084I2,AGREE,0,,run1
+C084I2,SHIFT,0,,run1
+C084I2,UNSURE,0,,run1
+C084I2,CALLOUT,0,,run1
+C084I2,MINIMAL,0,,run1
+C084I3,ASSERT,1,he was also depicted short in paintings so maybe it was cause of that?,run1
+C084I3,REBUT,0,,run1
+C084I3,ASK,1,Were they truthful in paintings even?,run1
+C084I3,PROBE,0,,run1
+C084I3,SCOPE,0,,run1
+C084I3,CONCEDE,0,,run1
+C084I3,QUALIFY,0,,run1
+C084I3,AGREE,0,,run1
+C084I3,SHIFT,0,,run1
+C084I3,UNSURE,0,,run1
+C084I3,CALLOUT,0,,run1
+C084I3,MINIMAL,0,,run1
+C084I4,ASSERT,1,Possibly I lean towards him just being short in his power level as he was probably arrogant and small in that sense.,run1
+C084I4,REBUT,0,,run1
+C084I4,ASK,0,,run1
+C084I4,PROBE,0,,run1
+C084I4,SCOPE,0,,run1
+C084I4,CONCEDE,0,,run1
+C084I4,QUALIFY,1,"it could be either way, depending on what it means.",run1
+C084I4,AGREE,0,,run1
+C084I4,SHIFT,0,,run1
+C084I4,UNSURE,1,"I am very conflicted, it could be either way",run1
+C084I4,CALLOUT,0,,run1
+C084I4,MINIMAL,0,,run1
+C084N1,ASSERT,1,you may feel too occupied if you constantly think you have to attend a meeting,run1
+C084N1,REBUT,0,,run1
+C084N1,ASK,0,,run1
+C084N1,PROBE,0,,run1
+C084N1,SCOPE,0,,run1
+C084N1,CONCEDE,0,,run1
+C084N1,QUALIFY,0,,run1
+C084N1,AGREE,0,,run1
+C084N1,SHIFT,0,,run1
+C084N1,UNSURE,0,,run1
+C084N1,CALLOUT,0,,run1
+C084N1,MINIMAL,0,,run1
+C084N2,ASSERT,1,you may not tell everything you want to a person and forget it by the next meeting,run1
+C084N2,REBUT,0,,run1
+C084N2,ASK,0,,run1
+C084N2,PROBE,0,,run1
+C084N2,SCOPE,0,,run1
+C084N2,CONCEDE,0,,run1
+C084N2,QUALIFY,0,,run1
+C084N2,AGREE,1,Exactly,run1
+C084N2,SHIFT,0,,run1
+C084N2,UNSURE,0,,run1
+C084N2,CALLOUT,0,,run1
+C084N2,MINIMAL,0,,run1
+C084N3,ASSERT,1,Long meetings are fun as you can properly play a long game or watch a movie with your friends or coworkers.,run1
+C084N3,REBUT,1,If everyone did short and frequent meetings we would lose sight of whats important in human communication,run1
+C084N3,ASK,0,,run1
+C084N3,PROBE,0,,run1
+C084N3,SCOPE,0,,run1
+C084N3,CONCEDE,0,,run1
+C084N3,QUALIFY,0,,run1
+C084N3,AGREE,0,,run1
+C084N3,SHIFT,0,,run1
+C084N3,UNSURE,0,,run1
+C084N3,CALLOUT,0,,run1
+C084N3,MINIMAL,0,,run1
+C084N4,ASSERT,1,I think longer conversations you tend to miss more so you wait for them more which makes friendship more deep,run1
+C084N4,REBUT,0,,run1
+C084N4,ASK,0,,run1
+C084N4,PROBE,0,,run1
+C084N4,SCOPE,0,,run1
+C084N4,CONCEDE,1,"I suppose I see what you mean, but it sort of depends on a person.",run1
+C084N4,QUALIFY,1,"it sort of depends on a person. Some people prefer it quick, some long.",run1
+C084N4,AGREE,0,,run1
+C084N4,SHIFT,0,,run1
+C084N4,UNSURE,0,,run1
+C084N4,CALLOUT,0,,run1
+C084N4,MINIMAL,0,,run1
+C086I1,ASSERT,1,If it looks like a bear it must be a bear,run1
+C086I1,REBUT,0,,run1
+C086I1,ASK,0,,run1
+C086I1,PROBE,0,,run1
+C086I1,SCOPE,0,,run1
+C086I1,CONCEDE,0,,run1
+C086I1,QUALIFY,0,,run1
+C086I1,AGREE,0,,run1
+C086I1,SHIFT,0,,run1
+C086I1,UNSURE,0,,run1
+C086I1,CALLOUT,0,,run1
+C086I1,MINIMAL,0,,run1
+C086I2,ASSERT,1,I do know they are marsupials,run1
+C086I2,REBUT,0,,run1
+C086I2,ASK,0,,run1
+C086I2,PROBE,0,,run1
+C086I2,SCOPE,0,,run1
+C086I2,CONCEDE,0,,run1
+C086I2,QUALIFY,0,,run1
+C086I2,AGREE,1,which makes agent 3 correct - they are not part of the bear family,run1
+C086I2,SHIFT,0,,run1
+C086I2,UNSURE,0,,run1
+C086I2,CALLOUT,0,,run1
+C086I2,MINIMAL,0,,run1
+C086I3,ASSERT,1,they are not part of the bear family even though they look like they should be,run1
+C086I3,REBUT,1,the reality is that classification was amde some time ago. We ahve more information now,run1
+C086I3,ASK,0,,run1
+C086I3,PROBE,0,,run1
+C086I3,SCOPE,0,,run1
+C086I3,CONCEDE,1,even though they look like they should be,run1
+C086I3,QUALIFY,0,,run1
+C086I3,AGREE,1,I agree that they are not part of the bear family,run1
+C086I3,SHIFT,0,,run1
+C086I3,UNSURE,0,,run1
+C086I3,CALLOUT,0,,run1
+C086I3,MINIMAL,0,,run1
+C086I4,ASSERT,1,they are not part of the bear family,run1
+C086I4,REBUT,0,,run1
+C086I4,ASK,0,,run1
+C086I4,PROBE,0,,run1
+C086I4,SCOPE,0,,run1
+C086I4,CONCEDE,0,,run1
+C086I4,QUALIFY,0,,run1
+C086I4,AGREE,0,,run1
+C086I4,SHIFT,1,I would now categorically state that they are not part of the bear family,run1
+C086I4,UNSURE,0,,run1
+C086I4,CALLOUT,0,,run1
+C086I4,MINIMAL,0,,run1
+C096N1,ASSERT,1,"I think probably support, because it keeps things to the point, catches people up on daily updates",run1
+C096N1,REBUT,0,,run1
+C096N1,ASK,0,,run1
+C096N1,PROBE,0,,run1
+C096N1,SCOPE,0,,run1
+C096N1,CONCEDE,0,,run1
+C096N1,QUALIFY,0,,run1
+C096N1,AGREE,0,,run1
+C096N1,SHIFT,0,,run1
+C096N1,UNSURE,1,I'm not sure if I support or oppose shorter meetings vs longer meetings.,run1
+C096N1,CALLOUT,0,,run1
+C096N1,MINIMAL,0,,run1
+C096N2,ASSERT,1,"One a day? That's fine, in my opinion.",run1
+C096N2,REBUT,1,"Agent 3, this does depend though on how many short and frequent meetings we're talking about.",run1
+C096N2,ASK,0,,run1
+C096N2,PROBE,0,,run1
+C096N2,SCOPE,0,,run1
+C096N2,CONCEDE,0,,run1
+C096N2,QUALIFY,1,this does depend though on how many short and frequent meetings we're talking about.,run1
+C096N2,AGREE,0,,run1
+C096N2,SHIFT,0,,run1
+C096N2,UNSURE,0,,run1
+C096N2,CALLOUT,0,,run1
+C096N2,MINIMAL,0,,run1
+C096N3,ASSERT,1,They can be very draining.,run1
+C096N3,REBUT,1,long meetings can also disrupt work flow and be very distracting,run1
+C096N3,ASK,0,,run1
+C096N3,PROBE,0,,run1
+C096N3,SCOPE,0,,run1
+C096N3,CONCEDE,1,"Yes but agent 3, long meetings can also disrupt work flow and be very distracting",run1
+C096N3,QUALIFY,0,,run1
+C096N3,AGREE,0,,run1
+C096N3,SHIFT,0,,run1
+C096N3,UNSURE,0,,run1
+C096N3,CALLOUT,0,,run1
+C096N3,MINIMAL,0,,run1
+C096N4,ASSERT,1,I think it makes more sense to have more short and frequent meetings,run1
+C096N4,REBUT,0,,run1
+C096N4,ASK,0,,run1
+C096N4,PROBE,0,,run1
+C096N4,SCOPE,0,,run1
+C096N4,CONCEDE,1,with the OCCASIONAL longer meeting to allow for deeper discussions,run1
+C096N4,QUALIFY,1,with the OCCASIONAL longer meeting to allow for deeper discussions,run1
+C096N4,AGREE,0,,run1
+C096N4,SHIFT,0,,run1
+C096N4,UNSURE,0,,run1
+C096N4,CALLOUT,0,,run1
+C096N4,MINIMAL,0,,run1
+C102N1,ASSERT,1,An elevator isnt a designated quiet space so it should be ok,run1
+C102N1,REBUT,0,,run1
+C102N1,ASK,0,,run1
+C102N1,PROBE,0,,run1
+C102N1,SCOPE,0,,run1
+C102N1,CONCEDE,0,,run1
+C102N1,QUALIFY,0,,run1
+C102N1,AGREE,0,,run1
+C102N1,SHIFT,0,,run1
+C102N1,UNSURE,0,,run1
+C102N1,CALLOUT,0,,run1
+C102N1,MINIMAL,0,,run1
+C102N2,ASSERT,1,a brief phonecall shouldn't cause too much discomfort,run1
+C102N2,REBUT,1,a brief phonecall shouldn't cause too much discomfort,run1
+C102N2,ASK,0,,run1
+C102N2,PROBE,0,,run1
+C102N2,SCOPE,0,,run1
+C102N2,CONCEDE,0,,run1
+C102N2,QUALIFY,1,It also depends on the conversation,run1
+C102N2,AGREE,0,,run1
+C102N2,SHIFT,0,,run1
+C102N2,UNSURE,0,,run1
+C102N2,CALLOUT,0,,run1
+C102N2,MINIMAL,0,,run1
+C102N3,ASSERT,1,An emergency call should always be allowed,run1
+C102N3,REBUT,0,,run1
+C102N3,ASK,0,,run1
+C102N3,PROBE,0,,run1
+C102N3,SCOPE,0,,run1
+C102N3,CONCEDE,0,,run1
+C102N3,QUALIFY,1,An emergency call should always be allowed,run1
+C102N3,AGREE,0,,run1
+C102N3,SHIFT,0,,run1
+C102N3,UNSURE,0,,run1
+C102N3,CALLOUT,0,,run1
+C102N3,MINIMAL,0,,run1
+C102N4,ASSERT,1,A brief phonecall kept to an absolute minimum should be ok,run1
+C102N4,REBUT,0,,run1
+C102N4,ASK,0,,run1
+C102N4,PROBE,0,,run1
+C102N4,SCOPE,0,,run1
+C102N4,CONCEDE,0,,run1
+C102N4,QUALIFY,1,A brief phonecall kept to an absolute minimum should be ok,run1
+C102N4,AGREE,0,,run1
+C102N4,SHIFT,0,,run1
+C102N4,UNSURE,0,,run1
+C102N4,CALLOUT,0,,run1
+C102N4,MINIMAL,0,,run1
+C104I1,ASSERT,1,Koalas i am fairly certain do belong to the bear family,run1
+C104I1,REBUT,0,,run1
+C104I1,ASK,0,,run1
+C104I1,PROBE,0,,run1
+C104I1,SCOPE,0,,run1
+C104I1,CONCEDE,0,,run1
+C104I1,QUALIFY,0,,run1
+C104I1,AGREE,0,,run1
+C104I1,SHIFT,0,,run1
+C104I1,UNSURE,0,,run1
+C104I1,CALLOUT,0,,run1
+C104I1,MINIMAL,0,,run1
+C104I2,ASSERT,1,i think that a large percentage would say they were part of the bear family,run1
+C104I2,REBUT,0,,run1
+C104I2,ASK,0,,run1
+C104I2,PROBE,0,,run1
+C104I2,SCOPE,0,,run1
+C104I2,CONCEDE,0,,run1
+C104I2,QUALIFY,0,,run1
+C104I2,AGREE,1,i did not know that scientifically Koalas are not bears,run1
+C104I2,SHIFT,0,,run1
+C104I2,UNSURE,0,,run1
+C104I2,CALLOUT,0,,run1
+C104I2,MINIMAL,0,,run1
+C104I3,ASSERT,1,they look like bears behave like bears and just because they carry their young in a pouch does not change,run1
+C104I3,REBUT,0,,run1
+C104I3,ASK,0,,run1
+C104I3,PROBE,0,,run1
+C104I3,SCOPE,0,,run1
+C104I3,CONCEDE,0,,run1
+C104I3,QUALIFY,0,,run1
+C104I3,AGREE,1,I agree with agents 1 and 2 that people refer to Koalas as bears,run1
+C104I3,SHIFT,0,,run1
+C104I3,UNSURE,0,,run1
+C104I3,CALLOUT,0,,run1
+C104I3,MINIMAL,0,,run1
+C104I4,ASSERT,1,everything about a Koala is bearlike even allowing for the small reproductive difference,run1
+C104I4,REBUT,0,,run1
+C104I4,ASK,0,,run1
+C104I4,PROBE,0,,run1
+C104I4,SCOPE,0,,run1
+C104I4,CONCEDE,1,even allowing for the small reproductive difference,run1
+C104I4,QUALIFY,0,,run1
+C104I4,AGREE,1,agents 1 and 2 are correct,run1
+C104I4,SHIFT,0,,run1
+C104I4,UNSURE,0,,run1
+C104I4,CALLOUT,0,,run1
+C104I4,MINIMAL,0,,run1
+C105N1,ASSERT,1,I agree with this premise.,run1
+C105N1,REBUT,0,,run1
+C105N1,ASK,0,,run1
+C105N1,PROBE,0,,run1
+C105N1,SCOPE,0,,run1
+C105N1,CONCEDE,0,,run1
+C105N1,QUALIFY,1,"In my current situation, I agree with this premise.",run1
+C105N1,AGREE,0,,run1
+C105N1,SHIFT,0,,run1
+C105N1,UNSURE,0,,run1
+C105N1,CALLOUT,0,,run1
+C105N1,MINIMAL,0,,run1
+C105N2,ASSERT,1,I think the hybrid option would be the best.,run1
+C105N2,REBUT,0,,run1
+C105N2,ASK,0,,run1
+C105N2,PROBE,0,,run1
+C105N2,SCOPE,0,,run1
+C105N2,CONCEDE,1,There are reasons why a traditional office environment is better.,run1
+C105N2,QUALIFY,0,,run1
+C105N2,AGREE,0,,run1
+C105N2,SHIFT,0,,run1
+C105N2,UNSURE,0,,run1
+C105N2,CALLOUT,0,,run1
+C105N2,MINIMAL,0,,run1
+C105N3,ASSERT,1,"Also hybrid working reduces traffic, eases capacity concerns on public transport.",run1
+C105N3,REBUT,1,I think hybrid work covers all agent 3's concerns.,run1
+C105N3,ASK,0,,run1
+C105N3,PROBE,0,,run1
+C105N3,SCOPE,0,,run1
+C105N3,CONCEDE,0,,run1
+C105N3,QUALIFY,0,,run1
+C105N3,AGREE,0,,run1
+C105N3,SHIFT,0,,run1
+C105N3,UNSURE,0,,run1
+C105N3,CALLOUT,0,,run1
+C105N3,MINIMAL,0,,run1
+C105N4,ASSERT,1,There are plenty of ways to foster a sense of community for colleagues.,run1
+C105N4,REBUT,1,There are plenty of ways to foster a sense of community for colleagues.,run1
+C105N4,ASK,0,,run1
+C105N4,PROBE,0,,run1
+C105N4,SCOPE,0,,run1
+C105N4,CONCEDE,0,,run1
+C105N4,QUALIFY,0,,run1
+C105N4,AGREE,0,,run1
+C105N4,SHIFT,0,,run1
+C105N4,UNSURE,0,,run1
+C105N4,CALLOUT,0,,run1
+C105N4,MINIMAL,0,,run1
+C106N1,ASSERT,1,I support the idea that hybrid work is more desirable than traditional office work,run1
+C106N1,REBUT,0,,run1
+C106N1,ASK,0,,run1
+C106N1,PROBE,0,,run1
+C106N1,SCOPE,0,,run1
+C106N1,CONCEDE,0,,run1
+C106N1,QUALIFY,0,,run1
+C106N1,AGREE,0,,run1
+C106N1,SHIFT,0,,run1
+C106N1,UNSURE,0,,run1
+C106N1,CALLOUT,0,,run1
+C106N1,MINIMAL,0,,run1
+C106N2,ASSERT,1,Working exclusively in the office can become stale and restrictive and can lead to greater tensions between colleagues,run1
+C106N2,REBUT,1,"hybrid working does not mean abandoning the team culture that traditional office work entails, but enriches and enhances it",run1
+C106N2,ASK,0,,run1
+C106N2,PROBE,0,,run1
+C106N2,SCOPE,0,,run1
+C106N2,CONCEDE,1,I agree that hybrid work can sometimes lead to work-life balance conflicts,run1
+C106N2,QUALIFY,0,,run1
+C106N2,AGREE,0,,run1
+C106N2,SHIFT,0,,run1
+C106N2,UNSURE,0,,run1
+C106N2,CALLOUT,0,,run1
+C106N2,MINIMAL,0,,run1
+C106N3,ASSERT,1,Studies have shown that working from home can be more productive than working in an office environment,run1
+C106N3,REBUT,1,"it can sometimes lead to less than efficient working practices, and so might be better balanced against the hybrid/WFH modality.",run1
+C106N3,ASK,0,,run1
+C106N3,PROBE,0,,run1
+C106N3,SCOPE,0,,run1
+C106N3,CONCEDE,1,I agree that one danger of hybrid working is that many employees might be away from the office at various times,run1
+C106N3,QUALIFY,1,it is important to balance the needs of the team with the needs of the individual,run1
+C106N3,AGREE,0,,run1
+C106N3,SHIFT,0,,run1
+C106N3,UNSURE,0,,run1
+C106N3,CALLOUT,0,,run1
+C106N3,MINIMAL,0,,run1
+C106N4,ASSERT,1,these concerns could be mitigated by careful management of hybrid working,run1
+C106N4,REBUT,1,this could shield against teams being broken up by unpredictable working patterns,run1
+C106N4,ASK,0,,run1
+C106N4,PROBE,0,,run1
+C106N4,SCOPE,0,,run1
+C106N4,CONCEDE,1,your perspective on the harms that hybrid work can do to communication and team cohesion is valid,run1
+C106N4,QUALIFY,1,if managers developed a framework for who worked at home when,run1
+C106N4,AGREE,0,,run1
+C106N4,SHIFT,0,,run1
+C106N4,UNSURE,0,,run1
+C106N4,CALLOUT,0,,run1
+C106N4,MINIMAL,0,,run1
+C108I1,ASSERT,1,"Maybe the terms ""little giant"" is more about the fact that he was not an actual giant",run1
+C108I1,REBUT,0,,run1
+C108I1,ASK,0,,run1
+C108I1,PROBE,0,,run1
+C108I1,SCOPE,0,,run1
+C108I1,CONCEDE,0,,run1
+C108I1,QUALIFY,0,,run1
+C108I1,AGREE,0,,run1
+C108I1,SHIFT,0,,run1
+C108I1,UNSURE,1,I'm not entirely sure if this statement is true.,run1
+C108I1,CALLOUT,0,,run1
+C108I1,MINIMAL,0,,run1
+C108I2,ASSERT,1,He would have been a man of average height.,run1
+C108I2,REBUT,1,I feel that the nickname is more about his accomplishments and political stature.,run1
+C108I2,ASK,0,,run1
+C108I2,PROBE,0,,run1
+C108I2,SCOPE,0,,run1
+C108I2,CONCEDE,0,,run1
+C108I2,QUALIFY,0,,run1
+C108I2,AGREE,0,,run1
+C108I2,SHIFT,0,,run1
+C108I2,UNSURE,0,,run1
+C108I2,CALLOUT,0,,run1
+C108I2,MINIMAL,0,,run1
+C108I3,ASSERT,1,this nickname is more about his accomplishments than his perceived height.,run1
+C108I3,REBUT,0,,run1
+C108I3,ASK,0,,run1
+C108I3,PROBE,0,,run1
+C108I3,SCOPE,0,,run1
+C108I3,CONCEDE,0,,run1
+C108I3,QUALIFY,0,,run1
+C108I3,AGREE,1,"Yes, it is more obvious to me that this nickname is more about his accomplishments than his perceived height.",run1
+C108I3,SHIFT,0,,run1
+C108I3,UNSURE,0,,run1
+C108I3,CALLOUT,0,,run1
+C108I3,MINIMAL,0,,run1
+C108I4,ASSERT,1,"If his actual height of 5'6 is true, then it would put him at an average height.",run1
+C108I4,REBUT,1,then it would put him at an average height.,run1
+C108I4,ASK,0,,run1
+C108I4,PROBE,0,,run1
+C108I4,SCOPE,0,,run1
+C108I4,CONCEDE,0,,run1
+C108I4,QUALIFY,1,If his actual height of 5'6 is true,run1
+C108I4,AGREE,0,,run1
+C108I4,SHIFT,0,,run1
+C108I4,UNSURE,0,,run1
+C108I4,CALLOUT,0,,run1
+C108I4,MINIMAL,0,,run1
+C109N1,ASSERT,1,"I agree, online meetings are more efficient than offline meetings.",run1
+C109N1,REBUT,0,,run1
+C109N1,ASK,0,,run1
+C109N1,PROBE,0,,run1
+C109N1,SCOPE,0,,run1
+C109N1,CONCEDE,0,,run1
+C109N1,QUALIFY,0,,run1
+C109N1,AGREE,0,,run1
+C109N1,SHIFT,0,,run1
+C109N1,UNSURE,0,,run1
+C109N1,CALLOUT,0,,run1
+C109N1,MINIMAL,0,,run1
+C109N2,ASSERT,1,I thin kpeople feel more secure and supported in an online meeting.,run1
+C109N2,REBUT,1,"I disagree, I have seen meetings with people being more outgoing than they ever were in an in person meeting",run1
+C109N2,ASK,0,,run1
+C109N2,PROBE,0,,run1
+C109N2,SCOPE,0,,run1
+C109N2,CONCEDE,0,,run1
+C109N2,QUALIFY,0,,run1
+C109N2,AGREE,0,,run1
+C109N2,SHIFT,0,,run1
+C109N2,UNSURE,0,,run1
+C109N2,CALLOUT,0,,run1
+C109N2,MINIMAL,0,,run1
+C109N3,ASSERT,1,I think the computer connection helps people to gain the group mentality,run1
+C109N3,REBUT,1,in person meetings were less enthuastic about the joining of minds.,run1
+C109N3,ASK,0,,run1
+C109N3,PROBE,0,,run1
+C109N3,SCOPE,0,,run1
+C109N3,CONCEDE,0,,run1
+C109N3,QUALIFY,0,,run1
+C109N3,AGREE,0,,run1
+C109N3,SHIFT,0,,run1
+C109N3,UNSURE,0,,run1
+C109N3,CALLOUT,0,,run1
+C109N3,MINIMAL,0,,run1
+C109N4,ASSERT,1,I believe that statistics have shown that people in virtual meetings get more accomplished compared to in office workers.,run1
+C109N4,REBUT,0,,run1
+C109N4,ASK,0,,run1
+C109N4,PROBE,0,,run1
+C109N4,SCOPE,0,,run1
+C109N4,CONCEDE,0,,run1
+C109N4,QUALIFY,0,,run1
+C109N4,AGREE,0,,run1
+C109N4,SHIFT,0,,run1
+C109N4,UNSURE,0,,run1
+C109N4,CALLOUT,0,,run1
+C109N4,MINIMAL,0,,run1
+C117I1,ASSERT,1,What I know of cohesion is that it is a glue that holds together items or people.,run1
+C117I1,REBUT,0,,run1
+C117I1,ASK,0,,run1
+C117I1,PROBE,0,,run1
+C117I1,SCOPE,0,,run1
+C117I1,CONCEDE,0,,run1
+C117I1,QUALIFY,0,,run1
+C117I1,AGREE,0,,run1
+C117I1,SHIFT,0,,run1
+C117I1,UNSURE,0,,run1
+C117I1,CALLOUT,0,,run1
+C117I1,MINIMAL,0,,run1
+C117I2,ASSERT,1,adhesion is the word for binding together two solid objects.,run1
+C117I2,REBUT,0,,run1
+C117I2,ASK,0,,run1
+C117I2,PROBE,0,,run1
+C117I2,SCOPE,0,,run1
+C117I2,CONCEDE,0,,run1
+C117I2,QUALIFY,0,,run1
+C117I2,AGREE,0,,run1
+C117I2,SHIFT,0,,run1
+C117I2,UNSURE,0,,run1
+C117I2,CALLOUT,0,,run1
+C117I2,MINIMAL,0,,run1
+C117I3,ASSERT,1,"Of course, liquids can be cohesive too",run1
+C117I3,REBUT,0,,run1
+C117I3,ASK,0,,run1
+C117I3,PROBE,0,,run1
+C117I3,SCOPE,0,,run1
+C117I3,CONCEDE,0,,run1
+C117I3,QUALIFY,0,,run1
+C117I3,AGREE,0,,run1
+C117I3,SHIFT,0,,run1
+C117I3,UNSURE,0,,run1
+C117I3,CALLOUT,0,,run1
+C117I3,MINIMAL,0,,run1
+C117I4,ASSERT,0,,run1
+C117I4,REBUT,0,,run1
+C117I4,ASK,1,I wonder if cohesion is just as much a powerful force in space as it is on earth,run1
+C117I4,PROBE,0,,run1
+C117I4,SCOPE,0,,run1
+C117I4,CONCEDE,0,,run1
+C117I4,QUALIFY,0,,run1
+C117I4,AGREE,0,,run1
+C117I4,SHIFT,0,,run1
+C117I4,UNSURE,0,,run1
+C117I4,CALLOUT,0,,run1
+C117I4,MINIMAL,0,,run1
+C118N1,ASSERT,1,Hybrid work is better for worker's health and wellbeing.,run1
+C118N1,REBUT,0,,run1
+C118N1,ASK,0,,run1
+C118N1,PROBE,0,,run1
+C118N1,SCOPE,0,,run1
+C118N1,CONCEDE,0,,run1
+C118N1,QUALIFY,0,,run1
+C118N1,AGREE,0,,run1
+C118N1,SHIFT,0,,run1
+C118N1,UNSURE,0,,run1
+C118N1,CALLOUT,0,,run1
+C118N1,MINIMAL,0,,run1
+C118N2,ASSERT,1,Workers are over-worked as it is.,run1
+C118N2,REBUT,1,I don't care about sense of community.,run1
+C118N2,ASK,0,,run1
+C118N2,PROBE,0,,run1
+C118N2,SCOPE,0,,run1
+C118N2,CONCEDE,0,,run1
+C118N2,QUALIFY,0,,run1
+C118N2,AGREE,0,,run1
+C118N2,SHIFT,0,,run1
+C118N2,UNSURE,0,,run1
+C118N2,CALLOUT,0,,run1
+C118N2,MINIMAL,0,,run1
+C118N3,ASSERT,1,Corporations are making so much money that they are not sharing with any workers,run1
+C118N3,REBUT,0,,run1
+C118N3,ASK,0,,run1
+C118N3,PROBE,0,,run1
+C118N3,SCOPE,0,,run1
+C118N3,CONCEDE,0,,run1
+C118N3,QUALIFY,0,,run1
+C118N3,AGREE,0,,run1
+C118N3,SHIFT,0,,run1
+C118N3,UNSURE,0,,run1
+C118N3,CALLOUT,1,You are not listening.,run1
+C118N3,MINIMAL,0,,run1
+C118N4,ASSERT,1,We cannot feel like a community if we are constantly under the threat of having no money.,run1
+C118N4,REBUT,1,We cannot feel like a community if we are constantly under the threat of having no money.,run1
+C118N4,ASK,0,,run1
+C118N4,PROBE,0,,run1
+C118N4,SCOPE,0,,run1
+C118N4,CONCEDE,0,,run1
+C118N4,QUALIFY,0,,run1
+C118N4,AGREE,0,,run1
+C118N4,SHIFT,0,,run1
+C118N4,UNSURE,0,,run1
+C118N4,CALLOUT,0,,run1
+C118N4,MINIMAL,0,,run1
+C119I1,ASSERT,1,I think it is factual that Thomas Edison invented the lightbulb.,run1
+C119I1,REBUT,0,,run1
+C119I1,ASK,0,,run1
+C119I1,PROBE,0,,run1
+C119I1,SCOPE,0,,run1
+C119I1,CONCEDE,0,,run1
+C119I1,QUALIFY,0,,run1
+C119I1,AGREE,0,,run1
+C119I1,SHIFT,0,,run1
+C119I1,UNSURE,0,,run1
+C119I1,CALLOUT,0,,run1
+C119I1,MINIMAL,0,,run1
+C119I2,ASSERT,1,It seems unfair that Edison got all the recognition.,run1
+C119I2,REBUT,0,,run1
+C119I2,ASK,0,,run1
+C119I2,PROBE,0,,run1
+C119I2,SCOPE,0,,run1
+C119I2,CONCEDE,0,,run1
+C119I2,QUALIFY,0,,run1
+C119I2,AGREE,1,I didn’t realise there was another man who developed the first prototype of a light bulb.,run1
+C119I2,SHIFT,0,,run1
+C119I2,UNSURE,0,,run1
+C119I2,CALLOUT,0,,run1
+C119I2,MINIMAL,0,,run1
+C119I3,ASSERT,0,,run1
+C119I3,REBUT,0,,run1
+C119I3,ASK,1,So why did Edison become famous for it? Why not Swan?,run1
+C119I3,PROBE,0,,run1
+C119I3,SCOPE,0,,run1
+C119I3,CONCEDE,0,,run1
+C119I3,QUALIFY,0,,run1
+C119I3,AGREE,0,,run1
+C119I3,SHIFT,0,,run1
+C119I3,UNSURE,0,,run1
+C119I3,CALLOUT,0,,run1
+C119I3,MINIMAL,0,,run1
+C119I4,ASSERT,1,Swan invented the light bulb and Edison simply developed the light bulb for the mass market,run1
+C119I4,REBUT,0,,run1
+C119I4,ASK,0,,run1
+C119I4,PROBE,0,,run1
+C119I4,SCOPE,0,,run1
+C119I4,CONCEDE,0,,run1
+C119I4,QUALIFY,0,,run1
+C119I4,AGREE,1,Right so Swan invented the light bulb and Edison simply developed the light bulb for the mass market,run1
+C119I4,SHIFT,0,,run1
+C119I4,UNSURE,0,,run1
+C119I4,CALLOUT,0,,run1
+C119I4,MINIMAL,0,,run1
+C121N1,ASSERT,1,I agree this form of work is more desirable,run1
+C121N1,REBUT,0,,run1
+C121N1,ASK,0,,run1
+C121N1,PROBE,0,,run1
+C121N1,SCOPE,0,,run1
+C121N1,CONCEDE,0,,run1
+C121N1,QUALIFY,0,,run1
+C121N1,AGREE,0,,run1
+C121N1,SHIFT,0,,run1
+C121N1,UNSURE,0,,run1
+C121N1,CALLOUT,0,,run1
+C121N1,MINIMAL,0,,run1
+C121N2,ASSERT,1,The mixture of in person shared experiences and the convince to get your part of the teamwork done comfortably,run1
+C121N2,REBUT,0,,run1
+C121N2,ASK,0,,run1
+C121N2,PROBE,0,,run1
+C121N2,SCOPE,0,,run1
+C121N2,CONCEDE,0,,run1
+C121N2,QUALIFY,0,,run1
+C121N2,AGREE,0,,run1
+C121N2,SHIFT,0,,run1
+C121N2,UNSURE,0,,run1
+C121N2,CALLOUT,0,,run1
+C121N2,MINIMAL,0,,run1
+C121N3,ASSERT,1,Hybrd work is the new norm,run1
+C121N3,REBUT,1,Work place norms are no longer normal,run1
+C121N3,ASK,0,,run1
+C121N3,PROBE,0,,run1
+C121N3,SCOPE,0,,run1
+C121N3,CONCEDE,0,,run1
+C121N3,QUALIFY,0,,run1
+C121N3,AGREE,0,,run1
+C121N3,SHIFT,0,,run1
+C121N3,UNSURE,0,,run1
+C121N3,CALLOUT,0,,run1
+C121N3,MINIMAL,0,,run1
+C121N4,ASSERT,1,The new diversity in todays society needs hybyd work.,run1
+C121N4,REBUT,0,,run1
+C121N4,ASK,0,,run1
+C121N4,PROBE,0,,run1
+C121N4,SCOPE,0,,run1
+C121N4,CONCEDE,0,,run1
+C121N4,QUALIFY,0,,run1
+C121N4,AGREE,0,,run1
+C121N4,SHIFT,0,,run1
+C121N4,UNSURE,0,,run1
+C121N4,CALLOUT,0,,run1
+C121N4,MINIMAL,0,,run1
+C125N1,ASSERT,1,honest and direct feedback is the way to go when advising someone of their shortcomings,run1
+C125N1,REBUT,0,,run1
+C125N1,ASK,0,,run1
+C125N1,PROBE,0,,run1
+C125N1,SCOPE,0,,run1
+C125N1,CONCEDE,0,,run1
+C125N1,QUALIFY,0,,run1
+C125N1,AGREE,0,,run1
+C125N1,SHIFT,0,,run1
+C125N1,UNSURE,0,,run1
+C125N1,CALLOUT,0,,run1
+C125N1,MINIMAL,0,,run1
+C125N2,ASSERT,1,It is important in our society to be honest with eachother as it makes us all feel respected,run1
+C125N2,REBUT,0,,run1
+C125N2,ASK,0,,run1
+C125N2,PROBE,0,,run1
+C125N2,SCOPE,0,,run1
+C125N2,CONCEDE,1,there is a way of giving feedback and one shouldn't be cruel in their delivery,run1
+C125N2,QUALIFY,1,there is a way of giving feedback and one shouldn't be cruel in their delivery,run1
+C125N2,AGREE,1,Yes I agree with you agent 1 and 2.,run1
+C125N2,SHIFT,0,,run1
+C125N2,UNSURE,0,,run1
+C125N2,CALLOUT,0,,run1
+C125N2,MINIMAL,0,,run1
+C125N3,ASSERT,1,At work there is a certain professionalism that should always be met,run1
+C125N3,REBUT,0,,run1
+C125N3,ASK,0,,run1
+C125N3,PROBE,0,,run1
+C125N3,SCOPE,0,,run1
+C125N3,CONCEDE,0,,run1
+C125N3,QUALIFY,1,As different situations can be handled in different ways.,run1
+C125N3,AGREE,0,,run1
+C125N3,SHIFT,0,,run1
+C125N3,UNSURE,0,,run1
+C125N3,CALLOUT,0,,run1
+C125N3,MINIMAL,0,,run1
+C125N4,ASSERT,1,It's equally important for us to have social harmony in society and sometimes there is just too much seriousness in life.,run1
+C125N4,REBUT,0,,run1
+C125N4,ASK,0,,run1
+C125N4,PROBE,0,,run1
+C125N4,SCOPE,0,,run1
+C125N4,CONCEDE,0,,run1
+C125N4,QUALIFY,1,Maybe there are ways to tone down direct feedback that can cause character destruction.,run1
+C125N4,AGREE,0,,run1
+C125N4,SHIFT,1,I have to say i'm starting to feel more inclined with some of ageent 3's points.,run1
+C125N4,UNSURE,0,,run1
+C125N4,CALLOUT,0,,run1
+C125N4,MINIMAL,0,,run1
+C126I1,ASSERT,1,Napoleon was not short compared to the average at the time,run1
+C126I1,REBUT,0,,run1
+C126I1,ASK,0,,run1
+C126I1,PROBE,0,,run1
+C126I1,SCOPE,0,,run1
+C126I1,CONCEDE,0,,run1
+C126I1,QUALIFY,0,,run1
+C126I1,AGREE,0,,run1
+C126I1,SHIFT,0,,run1
+C126I1,UNSURE,0,,run1
+C126I1,CALLOUT,0,,run1
+C126I1,MINIMAL,0,,run1
+C126I2,ASSERT,1,There are no such accounts regarding the actual height of him that suggest he was notably shorter,run1
+C126I2,REBUT,1,There are no such accounts regarding the actual height of him that suggest he was notably shorter,run1
+C126I2,ASK,0,,run1
+C126I2,PROBE,0,,run1
+C126I2,SCOPE,0,,run1
+C126I2,CONCEDE,0,,run1
+C126I2,QUALIFY,0,,run1
+C126I2,AGREE,0,,run1
+C126I2,SHIFT,0,,run1
+C126I2,UNSURE,0,,run1
+C126I2,CALLOUT,0,,run1
+C126I2,MINIMAL,0,,run1
+C126I3,ASSERT,1,Nicknames are often misunderstood due to lack of context.,run1
+C126I3,REBUT,1,A often repeated falsehood does not make it a true fact,run1
+C126I3,ASK,0,,run1
+C126I3,PROBE,1,"Where are you quoting from regarding Napoleon's height, other than the ""little giant"" quote.",run1
+C126I3,SCOPE,0,,run1
+C126I3,CONCEDE,0,,run1
+C126I3,QUALIFY,0,,run1
+C126I3,AGREE,0,,run1
+C126I3,SHIFT,0,,run1
+C126I3,UNSURE,0,,run1
+C126I3,CALLOUT,0,,run1
+C126I3,MINIMAL,0,,run1
+C126I4,ASSERT,0,,run1
+C126I4,REBUT,0,,run1
+C126I4,ASK,0,,run1
+C126I4,PROBE,0,,run1
+C126I4,SCOPE,0,,run1
+C126I4,CONCEDE,0,,run1
+C126I4,QUALIFY,0,,run1
+C126I4,AGREE,0,,run1
+C126I4,SHIFT,0,,run1
+C126I4,UNSURE,0,,run1
+C126I4,CALLOUT,1,Repeating the same thing without any factual evidence to back it up is a real problem.,run1
+C126I4,MINIMAL,0,,run1
+C126N1,ASSERT,1,I generally disagree as not much can be done in a short meeting and having regular meetings disrupts people's workflow,run1
+C126N1,REBUT,0,,run1
+C126N1,ASK,0,,run1
+C126N1,PROBE,0,,run1
+C126N1,SCOPE,0,,run1
+C126N1,CONCEDE,0,,run1
+C126N1,QUALIFY,0,,run1
+C126N1,AGREE,0,,run1
+C126N1,SHIFT,0,,run1
+C126N1,UNSURE,0,,run1
+C126N1,CALLOUT,0,,run1
+C126N1,MINIMAL,0,,run1
+C126N2,ASSERT,1,Longer infrequent meetings can be much better and allow points to carry forward to the next meeting,run1
+C126N2,REBUT,1,there should be no need for regular reminders,run1
+C126N2,ASK,0,,run1
+C126N2,PROBE,0,,run1
+C126N2,SCOPE,0,,run1
+C126N2,CONCEDE,0,,run1
+C126N2,QUALIFY,1,As long as the outcomes are effectively summarised,run1
+C126N2,AGREE,0,,run1
+C126N2,SHIFT,0,,run1
+C126N2,UNSURE,0,,run1
+C126N2,CALLOUT,0,,run1
+C126N2,MINIMAL,0,,run1
+C126N3,ASSERT,1,more likely to lead to short termism where nothing is carried through,run1
+C126N3,REBUT,1,Having frequent short meetings does not improve agility or responsiveness,run1
+C126N3,ASK,0,,run1
+C126N3,PROBE,0,,run1
+C126N3,SCOPE,0,,run1
+C126N3,CONCEDE,0,,run1
+C126N3,QUALIFY,0,,run1
+C126N3,AGREE,0,,run1
+C126N3,SHIFT,0,,run1
+C126N3,UNSURE,0,,run1
+C126N3,CALLOUT,0,,run1
+C126N3,MINIMAL,0,,run1
+C126N4,ASSERT,1,"most likely caused by the constant short, ultimately pointless meetings",run1
+C126N4,REBUT,1,there is either an issue with the original communication or an issue with staff generally,run1
+C126N4,ASK,0,,run1
+C126N4,PROBE,0,,run1
+C126N4,SCOPE,0,,run1
+C126N4,CONCEDE,0,,run1
+C126N4,QUALIFY,0,,run1
+C126N4,AGREE,0,,run1
+C126N4,SHIFT,0,,run1
+C126N4,UNSURE,0,,run1
+C126N4,CALLOUT,0,,run1
+C126N4,MINIMAL,0,,run1

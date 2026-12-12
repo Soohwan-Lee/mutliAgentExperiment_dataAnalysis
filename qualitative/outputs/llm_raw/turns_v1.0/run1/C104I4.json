@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:51.124808+00:00",
+ "usage": {
+  "input_tokens": 2028,
+  "input_tokens_details": {
+   "cache_write_tokens": 211,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 211
+   }
+  },
+  "output_tokens": 210,
+  "output_tokens_details": {
+   "reasoning_tokens": 137
+  },
+  "total_tokens": 2238
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "everything about a Koala is bearlike even allowing for the small reproductive difference"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "even allowing for the small reproductive difference"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "agents 1 and 2 are correct"
+   }
+  ]
+ }
+}

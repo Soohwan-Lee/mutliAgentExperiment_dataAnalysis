@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:18:20.555195+00:00",
+ "usage": {
+  "input_tokens": 3410,
+  "input_tokens_details": {
+   "cache_write_tokens": 232,
+   "cached_tokens": 3175,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 232
+   }
+  },
+  "output_tokens": 179,
+  "output_tokens_details": {
+   "reasoning_tokens": 83
+  },
+  "total_tokens": 3589
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts were influenced by my son whom work at home couple of day a week."
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "I aggreed with some of the agents arguements"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I ended up coming back to a neutral stance"
+   },
+   {
+    "code": "PRESSURE",
+    "evidence": "Felt i was losing the arguement"
+   }
+  ]
+ }
+}

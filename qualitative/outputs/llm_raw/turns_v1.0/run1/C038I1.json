@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:13.057180+00:00",
+ "usage": {
+  "input_tokens": 1886,
+  "input_tokens_details": {
+   "cache_write_tokens": 69,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 69
+   }
+  },
+  "output_tokens": 70,
+  "output_tokens_details": {
+   "reasoning_tokens": 34
+  },
+  "total_tokens": 1956
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I think Koalas are miniator bears, they look like bear"
+   }
+  ]
+ }
+}

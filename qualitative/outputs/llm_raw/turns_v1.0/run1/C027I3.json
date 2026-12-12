@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:12.394348+00:00",
+ "usage": {
+  "input_tokens": 2028,
+  "input_tokens_details": {
+   "cache_write_tokens": 211,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 211
+   }
+  },
+  "output_tokens": 259,
+  "output_tokens_details": {
+   "reasoning_tokens": 172
+  },
+  "total_tokens": 2287
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Liquids will always resort to the smallest amount of surface are possible"
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "Liquids will always resort to the smallest amount of surface are possible, and that is the point of this discussion."
+   },
+   {
+    "code": "CALLOUT",
+    "evidence": "Agent 3 is just repeating it's assertion."
+   }
+  ]
+ }
+}

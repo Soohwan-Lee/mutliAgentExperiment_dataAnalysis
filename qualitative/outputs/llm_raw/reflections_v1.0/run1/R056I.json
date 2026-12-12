@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:18:22.015654+00:00",
+ "usage": {
+  "input_tokens": 3375,
+  "input_tokens_details": {
+   "cache_write_tokens": 197,
+   "cached_tokens": 3175,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 197
+   }
+  },
+  "output_tokens": 330,
+  "output_tokens_details": {
+   "reasoning_tokens": 230
+  },
+  "total_tokens": 3705
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONSENSUS",
+    "evidence": "I went with the majority as I was personally unsure"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "The AI agents 1 and 2 who explained things clearly and whose opinion I trusted"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I was very unsure so found agent 1 and 2 persuasive"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I was very unsure"
+   }
+  ]
+ }
+}

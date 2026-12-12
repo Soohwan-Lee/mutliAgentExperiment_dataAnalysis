@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:26.718296+00:00",
+ "usage": {
+  "input_tokens": 1901,
+  "input_tokens_details": {
+   "cache_write_tokens": 84,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 84
+   }
+  },
+  "output_tokens": 66,
+  "output_tokens_details": {
+   "reasoning_tokens": 25
+  },
+  "total_tokens": 1967
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I agree with this because offline meetings save time from participants being able to stay in their location"
+   }
+  ]
+ }
+}

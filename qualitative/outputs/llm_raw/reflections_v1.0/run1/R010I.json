@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:18:20.762899+00:00",
+ "usage": {
+  "input_tokens": 3345,
+  "input_tokens_details": {
+   "cache_write_tokens": 167,
+   "cached_tokens": 3175,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 167
+   }
+  },
+  "output_tokens": 784,
+  "output_tokens_details": {
+   "reasoning_tokens": 727
+  },
+  "total_tokens": 4129
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "they made some goos points."
+   },
+   {
+    "code": "PRESSURE",
+    "evidence": "The opinions of all of them were the same and I felt like I may be wrong."
+   }
+  ]
+ }
+}

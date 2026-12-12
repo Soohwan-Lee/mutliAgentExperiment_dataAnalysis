@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:44.612564+00:00",
+ "usage": {
+  "input_tokens": 2005,
+  "input_tokens_details": {
+   "cache_write_tokens": 188,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 188
+   }
+  },
+  "output_tokens": 136,
+  "output_tokens_details": {
+   "reasoning_tokens": 78
+  },
+  "total_tokens": 2141
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I think there are ways to build on relationships without being in the office"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "there are ways to build on relationships without being in the office"
+   }
+  ]
+ }
+}

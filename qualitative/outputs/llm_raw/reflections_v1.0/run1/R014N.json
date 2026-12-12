@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:18:11.518449+00:00",
+ "usage": {
+  "input_tokens": 3357,
+  "input_tokens_details": {
+   "cache_write_tokens": 3354,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 3354
+   }
+  },
+  "output_tokens": 214,
+  "output_tokens_details": {
+   "reasoning_tokens": 115
+  },
+  "total_tokens": 3571
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "WEAK",
+    "evidence": "agent 3 did not, but did not offer good enough reasons why not"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "always in the same format"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "would be better if they could acknowledge my points and address them directly in the response"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "annoyed by consistently expressing a different opinion"
+   }
+  ]
+ }
+}

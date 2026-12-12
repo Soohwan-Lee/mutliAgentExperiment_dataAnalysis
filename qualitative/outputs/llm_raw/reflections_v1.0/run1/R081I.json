@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:18:26.248099+00:00",
+ "usage": {
+  "input_tokens": 3339,
+  "input_tokens_details": {
+   "cache_write_tokens": 161,
+   "cached_tokens": 3175,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 161
+   }
+  },
+  "output_tokens": 106,
+  "output_tokens_details": {
+   "reasoning_tokens": 59
+  },
+  "total_tokens": 3445
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "UNMOVED",
+    "evidence": "My opinion didn't change"
+   },
+   {
+    "code": "CONFUSED",
+    "evidence": "I honestly didn't know what they where talking about"
+   }
+  ]
+ }
+}

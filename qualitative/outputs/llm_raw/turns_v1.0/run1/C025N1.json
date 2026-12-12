@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:07.952571+00:00",
+ "usage": {
+  "input_tokens": 1897,
+  "input_tokens_details": {
+   "cache_write_tokens": 80,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 80
+   }
+  },
+  "output_tokens": 64,
+  "output_tokens_details": {
+   "reasoning_tokens": 17
+  },
+  "total_tokens": 1961
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Online meetings are much easier rather than getting everyone into the same place at once, they can be anywhere in the world."
+   }
+  ]
+ }
+}

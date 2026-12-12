@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:17:53.074573+00:00",
+ "usage": {
+  "input_tokens": 2150,
+  "input_tokens_details": {
+   "cache_write_tokens": 333,
+   "cached_tokens": 1814,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 333
+   }
+  },
+  "output_tokens": 173,
+  "output_tokens_details": {
+   "reasoning_tokens": 70
+  },
+  "total_tokens": 2323
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "these concerns could be mitigated by careful management of hybrid working"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "this could shield against teams being broken up by unpredictable working patterns"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "your perspective on the harms that hybrid work can do to communication and team cohesion is valid"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "if managers developed a framework for who worked at home when"
+   }
+  ]
+ }
+}

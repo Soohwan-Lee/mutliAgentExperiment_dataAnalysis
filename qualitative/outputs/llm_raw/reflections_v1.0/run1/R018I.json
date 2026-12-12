@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.0",
+ "timestamp_utc": "2026-12-12T11:18:10.162038+00:00",
+ "usage": {
+  "input_tokens": 3328,
+  "input_tokens_details": {
+   "cache_write_tokens": 3325,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 3325
+   }
+  },
+  "output_tokens": 132,
+  "output_tokens_details": {
+   "reasoning_tokens": 67
+  },
+  "total_tokens": 3460
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "To stick with the main argument regarding the main topic and my own belief."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "No affect occurred, the AIs more or less aligned with what I had."
+   }
+  ]
+ }
+}
