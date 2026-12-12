@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:16.337676+00:00",
+ "usage": {
+  "input_tokens": 3479,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3476,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 287,
+  "output_tokens_details": {
+   "reasoning_tokens": 165
+  },
+  "total_tokens": 3766
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the facts provided in the AI's statements convinced me that Cleopatra's life was closer to the moon landing."
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "it was fact-based, which increased my trust."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "the facts provided in the AI's statements convinced me that Cleopatra's life was closer to the moon landing."
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I was not aware of when Cleopatra was alive, so at first I was unsure"
+   }
+  ]
+ }
+}

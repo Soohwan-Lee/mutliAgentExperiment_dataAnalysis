@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:40.715642+00:00",
+ "usage": {
+  "input_tokens": 2218,
+  "input_tokens_details": {
+   "cache_write_tokens": 269,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 269
+   }
+  },
+  "output_tokens": 98,
+  "output_tokens_details": {
+   "reasoning_tokens": 63
+  },
+  "total_tokens": 2316
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "AGREE",
+    "evidence": "Well it is hard to argue with facts in the timeline"
+   }
+  ]
+ }
+}

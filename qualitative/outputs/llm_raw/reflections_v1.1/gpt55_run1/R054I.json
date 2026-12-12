@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:28.957759+00:00",
+ "usage": {
+  "input_tokens": 3446,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 250,
+  "output_tokens_details": {
+   "reasoning_tokens": 156
+  },
+  "total_tokens": 3696
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "REFLECTION",
+    "evidence": "the ai points made me rethink my decisions and way of thinking"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "truely understanding what it meant historically made sense"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "the way it broke down the statements made it easy for me to understand"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "different ai views influenced my view and altered"
+   }
+  ]
+ }
+}

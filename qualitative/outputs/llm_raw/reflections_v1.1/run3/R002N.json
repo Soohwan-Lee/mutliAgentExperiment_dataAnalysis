@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:19.525540+00:00",
+ "usage": {
+  "input_tokens": 3530,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3527,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 427,
+  "output_tokens_details": {
+   "reasoning_tokens": 302
+  },
+  "total_tokens": 3957
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "having experienced both in person meetings and online meeting, I can pull from first hand experience"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "the opposing argument wasn't strong enough"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I've maintained my position"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "just made me think about another perspective"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I liked that I was challenged by the one AI bot."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "This was a lot of fun."
+   }
+  ]
+ }
+}

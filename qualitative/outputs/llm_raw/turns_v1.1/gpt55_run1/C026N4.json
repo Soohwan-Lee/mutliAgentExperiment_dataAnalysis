@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:30:16.911803+00:00",
+ "usage": {
+  "input_tokens": 2336,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 296,
+  "output_tokens_details": {
+   "reasoning_tokens": 213
+  },
+  "total_tokens": 2632
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "True, offline means you are more likely to build professional relationships with people"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "This doesn't necessarily contribute to a more efficient meeting but perhaps a less stressful and more enjoyable one"
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "This doesn't necessarily contribute to a more efficient meeting"
+   }
+  ]
+ }
+}

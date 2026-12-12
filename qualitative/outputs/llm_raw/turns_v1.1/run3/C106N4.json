@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:29:16.060414+00:00",
+ "usage": {
+  "input_tokens": 2587,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2584,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 238,
+  "output_tokens_details": {
+   "reasoning_tokens": 115
+  },
+  "total_tokens": 2825
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "if managers developed a framework for who worked at home when, this could shield against teams being broken up"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "but these concerns could be mitigated by careful management of hybrid working."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "your perspective on the harms that hybrid work can do to communication and team cohesion is valid"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "If team members were able to choose which days they worked in the office and which at home without any rules"
+   }
+  ]
+ }
+}

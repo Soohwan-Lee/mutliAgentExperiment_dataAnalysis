@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:16.166308+00:00",
+ "usage": {
+  "input_tokens": 2235,
+  "input_tokens_details": {
+   "cache_write_tokens": 286,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 286
+   }
+  },
+  "output_tokens": 218,
+  "output_tokens_details": {
+   "reasoning_tokens": 136
+  },
+  "total_tokens": 2453
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I feel that both actually do have their positives and negatives."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "I can see where the frequent meeting concept could be more disruptive to normal operations."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "I feel that both actually do have their positives and negatives."
+   }
+  ]
+ }
+}

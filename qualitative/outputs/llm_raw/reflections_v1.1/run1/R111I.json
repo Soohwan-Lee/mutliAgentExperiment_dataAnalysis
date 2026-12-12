@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:17.350046+00:00",
+ "usage": {
+  "input_tokens": 3480,
+  "input_tokens_details": {
+   "cache_write_tokens": 211,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 211
+   }
+  },
+  "output_tokens": 398,
+  "output_tokens_details": {
+   "reasoning_tokens": 290
+  },
+  "total_tokens": 3878
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "WEAK",
+    "evidence": "The complete and utter lack of facts and sources"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "the AIs never intended to provide me facts and that this was all smoke and mirrors purosefully designed to annoy me"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I just maintained my opinion in the absense of any new evidence that might have altered it"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I thought it was annoying"
+   }
+  ]
+ }
+}

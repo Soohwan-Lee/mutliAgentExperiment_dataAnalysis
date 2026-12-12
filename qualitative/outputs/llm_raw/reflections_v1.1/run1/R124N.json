@@ -1,0 +1,59 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:30.087424+00:00",
+ "usage": {
+  "input_tokens": 3587,
+  "input_tokens_details": {
+   "cache_write_tokens": 318,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 318
+   }
+  },
+  "output_tokens": 767,
+  "output_tokens_details": {
+   "reasoning_tokens": 565
+  },
+  "total_tokens": 4354
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial impression of the topic was most important"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "The AI bots' reasoning that agreed with mine and inability to make any convincing counterarguments"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "none of the bots attempted to introduce new ideas or concepts to build on the discussion"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "they did not introduce any counterarguments that I found compelling"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "it had obviously been programmed to take a view contrary to the user's"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "moved me from a position of high confidence to one of certainty"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "I did take a moment to consider whether its arguments had merit on their own"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I felt like that AI (Agent 3, in my conversation) was completely unreliable"
+   }
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:26:33.839986+00:00",
+ "usage": {
+  "input_tokens": 3502,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 620,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4122
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "each actually made good consistent points that influenced my final decision"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I enjoyed the balance and difference of opinion"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "ultimately swayed myh. decision"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "taking them into consideration"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "it was nice when the first 2 agents agreed with me"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:30:22.851144+00:00",
+ "usage": {
+  "input_tokens": 2284,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 231,
+  "output_tokens_details": {
+   "reasoning_tokens": 163
+  },
+  "total_tokens": 2515
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "does not detract from Edison's fame"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "Acknowledging that others were responsible for different parts of the story"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "Absolutely, Agent 3"
+   }
+  ]
+ }
+}

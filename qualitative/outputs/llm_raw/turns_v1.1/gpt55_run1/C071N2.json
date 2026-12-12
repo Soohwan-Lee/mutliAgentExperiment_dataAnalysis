@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:31:07.631728+00:00",
+ "usage": {
+  "input_tokens": 2205,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 208,
+  "output_tokens_details": {
+   "reasoning_tokens": 152
+  },
+  "total_tokens": 2413
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "QUALIFY",
+    "evidence": "I guess it depends what you want to achieve in the meeting."
+   },
+   {
+    "code": "ASK",
+    "evidence": "Are they better run or do they have better agendas?"
+   }
+  ]
+ }
+}

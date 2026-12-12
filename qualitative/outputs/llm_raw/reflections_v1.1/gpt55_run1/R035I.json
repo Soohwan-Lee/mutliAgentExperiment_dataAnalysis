@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:19.162981+00:00",
+ "usage": {
+  "input_tokens": 3496,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 631,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4127
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "it presents something that I had not previously considered"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "often reiterating their initial point"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "there is no engagement on the issues"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "there are several points of view interesting"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I found the conversations useful and engaging"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "what I feel less positive about"
+   }
+  ]
+ }
+}

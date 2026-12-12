@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:23.718353+00:00",
+ "usage": {
+  "input_tokens": 2220,
+  "input_tokens_details": {
+   "cache_write_tokens": 271,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 271
+   }
+  },
+  "output_tokens": 78,
+  "output_tokens_details": {
+   "reasoning_tokens": 44
+  },
+  "total_tokens": 2298
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "AGREE",
+    "evidence": "Okay I think we are all in agreement here."
+   }
+  ]
+ }
+}

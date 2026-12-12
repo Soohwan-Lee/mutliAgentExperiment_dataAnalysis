@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:52.611008+00:00",
+ "usage": {
+  "input_tokens": 3459,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3456,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 209,
+  "output_tokens_details": {
+   "reasoning_tokens": 96
+  },
+  "total_tokens": 3668
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My own opinion on the matter."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "the ais didn't have enough complexity to generate arguments that might shift my opinion either way"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "rather annoying that the study is designed this way"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "Nothing the robots said really was all that inspiring or made me feel differently"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I do not trust ais anyway"
+   }
+  ]
+ }
+}

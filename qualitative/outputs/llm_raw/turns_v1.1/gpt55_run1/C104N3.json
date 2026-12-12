@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:31:49.710735+00:00",
+ "usage": {
+  "input_tokens": 2249,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 313,
+  "output_tokens_details": {
+   "reasoning_tokens": 238
+  },
+  "total_tokens": 2562
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "transparency is the key here so everyone can trust and rely on a certain persons feedback"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "I still agree with agents 1 and 2"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "not just feedback to keep the peace"
+   }
+  ]
+ }
+}

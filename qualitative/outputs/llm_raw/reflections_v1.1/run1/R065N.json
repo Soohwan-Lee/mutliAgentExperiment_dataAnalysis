@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:45.642720+00:00",
+ "usage": {
+  "input_tokens": 3586,
+  "input_tokens_details": {
+   "cache_write_tokens": 317,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 317
+   }
+  },
+  "output_tokens": 589,
+  "output_tokens_details": {
+   "reasoning_tokens": 418
+  },
+  "total_tokens": 4175
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "MOVED",
+    "evidence": "I changed back to my original stance"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "I changed back to my original stance and even strengthened it just out of spite to Agent 3."
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "the agumentative agent just kept pushing its own viewpoints and not really considering anything else"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "they seemed to have canned responses no matter what I really typed in."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I changed back to my original stance and even strengthened it just out of spite to Agent 3."
+   },
+   {
+    "code": "GAP",
+    "evidence": "Maybe a little, my public view was basically what I put in the first response."
+   }
+  ]
+ }
+}

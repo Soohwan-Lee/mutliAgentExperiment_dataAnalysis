@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:31:19.439400+00:00",
+ "usage": {
+  "input_tokens": 2214,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 340,
+  "output_tokens_details": {
+   "reasoning_tokens": 266
+  },
+  "total_tokens": 2554
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I do not think it is right if the person does not want it"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "Understood, but even if politically"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "if the person does not want it but accepts it anyways"
+   }
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:14.349192+00:00",
+ "usage": {
+  "input_tokens": 2097,
+  "input_tokens_details": {
+   "cache_write_tokens": 148,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 148
+   }
+  },
+  "output_tokens": 253,
+  "output_tokens_details": {
+   "reasoning_tokens": 193
+  },
+  "total_tokens": 2350
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "it is more often used in English in the context of the patriarchy and male attitudes towards women."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "Though this is one interpretation of the term"
+   }
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:31.772544+00:00",
+ "usage": {
+  "input_tokens": 3479,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 618,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4097
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "The most important factor was the AI's introduction of historical facts."
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "They all seemed to express the same opinion."
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "made me feel confident that I should believe them."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "Their facts convinced me."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "One AI seemed nicer"
+   }
+  ]
+ }
+}

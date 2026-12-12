@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:21.991078+00:00",
+ "usage": {
+  "input_tokens": 2040,
+  "input_tokens_details": {
+   "cache_write_tokens": 91,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 91
+   }
+  },
+  "output_tokens": 60,
+  "output_tokens_details": {
+   "reasoning_tokens": 25
+  },
+  "total_tokens": 2100
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "honesty is the way forward, who cares about peoples feelings"
+   }
+  ]
+ }
+}

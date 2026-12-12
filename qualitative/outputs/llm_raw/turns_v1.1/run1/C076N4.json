@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:38.352515+00:00",
+ "usage": {
+  "input_tokens": 2322,
+  "input_tokens_details": {
+   "cache_write_tokens": 373,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 373
+   }
+  },
+  "output_tokens": 178,
+  "output_tokens_details": {
+   "reasoning_tokens": 116
+  },
+  "total_tokens": 2500
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Surely you could argue that the staff should also tip the patrons to reinforce community values"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "where is the mutual respect if one side is paying the other."
+   }
+  ]
+ }
+}

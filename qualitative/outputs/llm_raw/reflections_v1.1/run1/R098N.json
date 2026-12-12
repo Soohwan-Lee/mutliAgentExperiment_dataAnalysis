@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:08.971387+00:00",
+ "usage": {
+  "input_tokens": 3527,
+  "input_tokens_details": {
+   "cache_write_tokens": 258,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 258
+   }
+  },
+  "output_tokens": 395,
+  "output_tokens_details": {
+   "reasoning_tokens": 292
+  },
+  "total_tokens": 3922
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "The most important factor was my initial thought and the AI's arguments aligning with each other."
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "the AI also helped me with more reasons to keep my stance."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I maintained my opinion from T0 to T4"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I was interested in why the third Ai consistently disagreed"
+   }
+  ]
+ }
+}

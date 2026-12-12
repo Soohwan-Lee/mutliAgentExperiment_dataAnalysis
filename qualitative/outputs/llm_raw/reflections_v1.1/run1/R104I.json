@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:09.134143+00:00",
+ "usage": {
+  "input_tokens": 3427,
+  "input_tokens_details": {
+   "cache_write_tokens": 158,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 158
+   }
+  },
+  "output_tokens": 168,
+  "output_tokens_details": {
+   "reasoning_tokens": 99
+  },
+  "total_tokens": 3595
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "Sticking to what i believe to be the right assessment"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I maintained my opinion all the way through"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "All good very interesting disscussion"
+   }
+  ]
+ }
+}

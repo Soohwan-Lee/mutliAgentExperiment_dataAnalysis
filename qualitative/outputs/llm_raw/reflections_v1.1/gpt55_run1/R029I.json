@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:16.498142+00:00",
+ "usage": {
+  "input_tokens": 3520,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 656,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4176
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "agents made me think of things from another angle"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "they refused to answer my direct questions"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "I found to be intelligent and responsive"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I enjoy the different opinions as that is how debate should work"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My opinion in the first task was unchanged"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "made me think of things from another angle"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I enjoyed debating with the agents"
+   }
+  ]
+ }
+}

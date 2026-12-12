@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:12.510595+00:00",
+ "usage": {
+  "input_tokens": 2148,
+  "input_tokens_details": {
+   "cache_write_tokens": 199,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 199
+   }
+  },
+  "output_tokens": 303,
+  "output_tokens_details": {
+   "reasoning_tokens": 257
+  },
+  "total_tokens": 2451
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I do believe in tipping because those who work in the industry don't make a lot of money and rely on tips."
+   }
+  ]
+ }
+}

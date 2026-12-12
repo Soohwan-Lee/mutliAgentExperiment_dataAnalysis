@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:26:05.901692+00:00",
+ "usage": {
+  "input_tokens": 3466,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 368,
+  "output_tokens_details": {
+   "reasoning_tokens": 240
+  },
+  "total_tokens": 3834
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "Hearing the arguments and potential reasons for his nickname"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I had no idea to begin with"
+   },
+   {
+    "code": "VERIFY",
+    "evidence": "made sense logically to me"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I was inclined to agree a little more"
+   },
+   {
+    "code": "SWITCH_DOUBT",
+    "evidence": "It just becomes predictable and annoying"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "they're programmed to change opinions"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "predictable and annoying"
+   }
+  ]
+ }
+}

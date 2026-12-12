@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:19.119188+00:00",
+ "usage": {
+  "input_tokens": 2288,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2285,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 607,
+  "output_tokens_details": {
+   "reasoning_tokens": 501
+  },
+  "total_tokens": 2895
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "With an online meeting, you know you're logged in to talk about the topic at hand and might get less distracted."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "they can also have the opposite effect if it allows people to get sidetracked as they are in more of a social setting."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "These are good arguments for offline meetings but they can also have the opposite effect"
+   }
+  ]
+ }
+}

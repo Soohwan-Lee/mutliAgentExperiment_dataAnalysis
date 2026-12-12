@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:43.602844+00:00",
+ "usage": {
+  "input_tokens": 3453,
+  "input_tokens_details": {
+   "cache_write_tokens": 184,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 184
+   }
+  },
+  "output_tokens": 304,
+  "output_tokens_details": {
+   "reasoning_tokens": 173
+  },
+  "total_tokens": 3757
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "nothing compelling enough too change or outweigh my personal stance."
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "The most important for me was gaining new perspective and keeping an open mind."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "all three disagreed but still didnt change my mind"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "which solidified my stance because all three disagreed but still didnt change my mind"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "The most important for me was gaining new perspective and keeping an open mind."
+   }
+  ]
+ }
+}

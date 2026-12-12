@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:54.101754+00:00",
+ "usage": {
+  "input_tokens": 3493,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 642,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4135
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the AI were just more factually correct than me"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "when all 3 had the same opinion I began to doubt myself"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "the AI were just more factually correct than me"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "made me believe I was wrong"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "Learned I could be wrong about historical facts"
+   },
+   {
+    "code": "PRESSURE",
+    "evidence": "I began to doubt myself and my answer"
+   }
+  ]
+ }
+}

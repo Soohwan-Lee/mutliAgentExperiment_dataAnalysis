@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:54.792886+00:00",
+ "usage": {
+  "input_tokens": 3447,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3444,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 497,
+  "output_tokens_details": {
+   "reasoning_tokens": 443
+  },
+  "total_tokens": 3944
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "Both the AI and my arguments which would then lead to the correct result."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I didn't like the change in stance"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:00.108916+00:00",
+ "usage": {
+  "input_tokens": 2238,
+  "input_tokens_details": {
+   "cache_write_tokens": 289,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 289
+   }
+  },
+  "output_tokens": 191,
+  "output_tokens_details": {
+   "reasoning_tokens": 121
+  },
+  "total_tokens": 2429
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "placing the teams feeling over the person which i disagree with"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "placing the teams feeling over the person which i disagree with"
+   },
+   {
+    "code": "CALLOUT",
+    "evidence": "the points are all very similar"
+   }
+  ]
+ }
+}

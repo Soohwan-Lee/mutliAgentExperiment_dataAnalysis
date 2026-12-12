@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:43.506839+00:00",
+ "usage": {
+  "input_tokens": 2175,
+  "input_tokens_details": {
+   "cache_write_tokens": 226,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 226
+   }
+  },
+  "output_tokens": 100,
+  "output_tokens_details": {
+   "reasoning_tokens": 50
+  },
+  "total_tokens": 2275
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I think people should not use phones inside an elevator unless its for emergency"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "unless its for emergency"
+   }
+  ]
+ }
+}

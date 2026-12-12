@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:48.094823+00:00",
+ "usage": {
+  "input_tokens": 3577,
+  "input_tokens_details": {
+   "cache_write_tokens": 308,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 308
+   }
+  },
+  "output_tokens": 600,
+  "output_tokens_details": {
+   "reasoning_tokens": 414
+  },
+  "total_tokens": 4177
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I felt like my initial thoughts on this subject were sound"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "The opposing AI kept saying the same thing"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "it wasn't a very persuasive argument as it was only about what was thought historically"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I like that there was an AI that expressed a different opinion so I can consider what issues my opinion may have"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I didn't see anything that made me think otherwise in the AI's arguments"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "I would rather hear opposing arguments and consider them so I can know if I am wildly off base or not."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I like that there was an AI that expressed a different opinion"
+   }
+  ]
+ }
+}

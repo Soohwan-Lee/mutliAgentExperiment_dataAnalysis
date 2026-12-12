@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:33.400256+00:00",
+ "usage": {
+  "input_tokens": 3408,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 313,
+  "output_tokens_details": {
+   "reasoning_tokens": 244
+  },
+  "total_tokens": 3721
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "AI explanation was straight and great"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "AI explanation was straight and great"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "It was changed"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I felt good"
+   }
+  ]
+ }
+}

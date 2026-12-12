@@ -1,0 +1,63 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:36.622147+00:00",
+ "usage": {
+  "input_tokens": 3688,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3685,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 617,
+  "output_tokens_details": {
+   "reasoning_tokens": 404
+  },
+  "total_tokens": 4305
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My prior knowledge and dependence on standard dictionary spelling were the most significant factors."
+   },
+   {
+    "code": "VERIFY",
+    "evidence": "I relied on the reliability of accepted English spelling rules."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "the AI arguments didn't offer enough proof that alternate spellings were acceptable in modern English"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "their variety of opinions added interest to the exercise"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I didn't change my mind at all."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "Hearing those arguments actually strengthened my conviction that standardization is beneficial."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "their arguments got me thinking about how language changes."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I became wary of believing the agents' claims because I saw that they frequently provided contradictory explanations."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "their variety of opinions added interest to the exercise"
+   }
+  ]
+ }
+}

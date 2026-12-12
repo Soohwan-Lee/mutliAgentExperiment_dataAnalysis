@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:16.668720+00:00",
+ "usage": {
+  "input_tokens": 3511,
+  "input_tokens_details": {
+   "cache_write_tokens": 242,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 242
+   }
+  },
+  "output_tokens": 210,
+  "output_tokens_details": {
+   "reasoning_tokens": 96
+  },
+  "total_tokens": 3721
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts were my main reasons for the way I structured all me replies."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I felt from the beginning that my beliefs were correct and I would not change them."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "None of the arguments were sufficiently strong enough for me to form an altrnative opinion."
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "I felt it was just an exercise on the studies objectives"
+   }
+  ]
+ }
+}

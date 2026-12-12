@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:24.179336+00:00",
+ "usage": {
+  "input_tokens": 3403,
+  "input_tokens_details": {
+   "cache_write_tokens": 134,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 134
+   }
+  },
+  "output_tokens": 117,
+  "output_tokens_details": {
+   "reasoning_tokens": 46
+  },
+  "total_tokens": 3520
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts. I hate tip culture."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I maintained my opinion. The AI's statements did not influence me."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "Feel a little bit angry"
+   }
+  ]
+ }
+}

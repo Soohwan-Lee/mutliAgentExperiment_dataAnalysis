@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:26:20.573262+00:00",
+ "usage": {
+  "input_tokens": 3432,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 331,
+  "output_tokens_details": {
+   "reasoning_tokens": 227
+  },
+  "total_tokens": 3763
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "things I wasn't aware of so that helped me discuss the issues further"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "Most of them didn't really change"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "were enhanced slightly with the other information provided"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "they were interesting and offered a different perspective"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "they were interesting"
+   }
+  ]
+ }
+}

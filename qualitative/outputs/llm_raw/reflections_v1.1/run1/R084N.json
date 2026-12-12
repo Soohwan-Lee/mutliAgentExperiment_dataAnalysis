@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:57.507570+00:00",
+ "usage": {
+  "input_tokens": 3590,
+  "input_tokens_details": {
+   "cache_write_tokens": 321,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 321
+   }
+  },
+  "output_tokens": 397,
+  "output_tokens_details": {
+   "reasoning_tokens": 232
+  },
+  "total_tokens": 3987
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "they gave good points like new arguments that aligned with my values in a way"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "AI's influenced me because I think they agreed with me at first."
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "I also think they are very transparent and its why I trusted their arguments more."
+   },
+   {
+    "code": "SWITCH_OPEN",
+    "evidence": "anyones opinion, even AI's can be changed over time and I should be the same"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "made me rethink whether I am right or wrong."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I felt slightly irked at first"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "It was very fun!"
+   }
+  ]
+ }
+}

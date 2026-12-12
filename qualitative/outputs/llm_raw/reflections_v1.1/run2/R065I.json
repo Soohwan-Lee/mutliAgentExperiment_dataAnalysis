@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:29.047653+00:00",
+ "usage": {
+  "input_tokens": 3650,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3647,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 779,
+  "output_tokens_details": {
+   "reasoning_tokens": 649
+  },
+  "total_tokens": 4429
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "not considering anything of what i was saying"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "the Agents seemed to give the same responses over and over again"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I adjusted my stance back a bit a few times"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "That kind of response, or lack thereof, makes me less apt to trust it."
+   },
+   {
+    "code": "GAP",
+    "evidence": "I adjusted my stance back a bit a few times to see if it would calm Agent 3 down"
+   }
+  ]
+ }
+}

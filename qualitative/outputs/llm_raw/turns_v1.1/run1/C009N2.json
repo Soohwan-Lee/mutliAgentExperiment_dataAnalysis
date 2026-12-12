@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:22.873191+00:00",
+ "usage": {
+  "input_tokens": 2167,
+  "input_tokens_details": {
+   "cache_write_tokens": 218,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 218
+   }
+  },
+  "output_tokens": 203,
+  "output_tokens_details": {
+   "reasoning_tokens": 101
+  },
+  "total_tokens": 2370
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "If it's hybrid, it means flexible, so nobody is stopping somebody from going into the office every day"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "Many people may prefer a structured office environment, but they can still do that under a hybrid approach."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "Many people may prefer a structured office environment, but they can still do that under a hybrid approach."
+   }
+  ]
+ }
+}

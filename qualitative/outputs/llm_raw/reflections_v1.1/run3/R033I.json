@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:49.619378+00:00",
+ "usage": {
+  "input_tokens": 3462,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3459,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 870,
+  "output_tokens_details": {
+   "reasoning_tokens": 746
+  },
+  "total_tokens": 4332
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I took my initial thoughts into account"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "the AI's arguments influenced my choice a lot and made me change my perspective on the statement."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "The AI agents who went against me, particularly 3, made strong points which I hadn't considered at the beginning"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "which made me change my viewpoint."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "It made me question my initial judgment more"
+   }
+  ]
+ }
+}

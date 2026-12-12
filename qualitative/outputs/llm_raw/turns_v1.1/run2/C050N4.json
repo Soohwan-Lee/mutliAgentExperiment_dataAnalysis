@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:37.615764+00:00",
+ "usage": {
+  "input_tokens": 2346,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2343,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 127,
+  "output_tokens_details": {
+   "reasoning_tokens": 46
+  },
+  "total_tokens": 2473
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CALLOUT",
+    "evidence": "All agents are just repeating themselves at this point"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "if it's a smaller team who work together regularly offline meetings is the best"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "if it's a team who work together from time to time then online meetings take precedent"
+   }
+  ]
+ }
+}

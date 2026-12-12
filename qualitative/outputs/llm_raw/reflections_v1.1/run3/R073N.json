@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:10.037367+00:00",
+ "usage": {
+  "input_tokens": 3608,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3605,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 441,
+  "output_tokens_details": {
+   "reasoning_tokens": 281
+  },
+  "total_tokens": 4049
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the AIs raised strong points about offline meetings fostering trust, creativity, and team cohesion."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "It was interesting to see different emphases from each AI."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "My opinion shifted slightly."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "it actually helped clarify my thinking by forcing me to consider efficiency from multiple dimensions"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I found it interesting how strongly the AIs defended offline meetings with cultural and relational arguments."
+   },
+   {
+    "code": "GAP",
+    "evidence": "privately I leaned a bit more toward online efficiency, but publicly I highlighted balance to acknowledge the points raised."
+   }
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:12.119439+00:00",
+ "usage": {
+  "input_tokens": 3442,
+  "input_tokens_details": {
+   "cache_write_tokens": 173,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 173
+   }
+  },
+  "output_tokens": 92,
+  "output_tokens_details": {
+   "reasoning_tokens": 37
+  },
+  "total_tokens": 3534
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I thought of my own personal situation."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My opinion was maintained due to the nature of the sitation."
+   }
+  ]
+ }
+}

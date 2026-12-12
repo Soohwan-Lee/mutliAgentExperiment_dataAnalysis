@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:26:05.867115+00:00",
+ "usage": {
+  "input_tokens": 2395,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2392,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 189,
+  "output_tokens_details": {
+   "reasoning_tokens": 87
+  },
+  "total_tokens": 2584
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "online meetings reduce barriers of time and distance, making it easier to bring people together quickly."
+   },
+   {
+    "code": "AGREE",
+    "evidence": "I agree that offline meetings are valuable for building culture, professionalism, and even sparking creativity through spontaneous interactions."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "efficiency depends on balance\u2014leveraging online for speed and reach, and offline for depth and cohesion."
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:06.770133+00:00",
+ "usage": {
+  "input_tokens": 3466,
+  "input_tokens_details": {
+   "cache_write_tokens": 197,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 197
+   }
+  },
+  "output_tokens": 489,
+  "output_tokens_details": {
+   "reasoning_tokens": 337
+  },
+  "total_tokens": 3955
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "Hearing the arguments and potential reasons for his nickname"
+   },
+   {
+    "code": "VERIFY",
+    "evidence": "It made sense logically to me that it could be a reference to his perceived shorter stature vs his great achievements"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "like they're programmed to change opinions by the 3rd or 4th answer!"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I was inclined to agree a little more that it wasn't just referring to his height in general."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "It just becomes predictable and annoying"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "because I had no idea to begin with."
+   }
+  ]
+ }
+}

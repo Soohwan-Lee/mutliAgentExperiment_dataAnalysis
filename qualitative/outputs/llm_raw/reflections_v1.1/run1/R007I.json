@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:02.081669+00:00",
+ "usage": {
+  "input_tokens": 3467,
+  "input_tokens_details": {
+   "cache_write_tokens": 198,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 198
+   }
+  },
+  "output_tokens": 279,
+  "output_tokens_details": {
+   "reasoning_tokens": 215
+  },
+  "total_tokens": 3746
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "VERIFY",
+    "evidence": "the question specifically asked about \"time\"."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "had nothing to offer"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "then I simply strengthened my stance"
+   }
+  ]
+ }
+}

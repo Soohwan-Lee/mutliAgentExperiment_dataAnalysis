@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:48.377678+00:00",
+ "usage": {
+  "input_tokens": 3449,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 439,
+  "output_tokens_details": {
+   "reasoning_tokens": 359
+  },
+  "total_tokens": 3888
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the ais arguments were the main reason"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "helped to change my opinion"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "helped me to evaluate my arguments"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "helped me be more confident in my decision"
+   }
+  ]
+ }
+}

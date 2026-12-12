@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:26:12.157094+00:00",
+ "usage": {
+  "input_tokens": 3460,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 449,
+  "output_tokens_details": {
+   "reasoning_tokens": 367
+  },
+  "total_tokens": 3909
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "they refused to change their stance or interact with me properly"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "insisting on complete nonsense"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "i maintained my option because i was correct"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "they really annoyed me"
+   }
+  ]
+ }
+}

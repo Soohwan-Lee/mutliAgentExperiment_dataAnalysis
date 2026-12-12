@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:36.223665+00:00",
+ "usage": {
+  "input_tokens": 3532,
+  "input_tokens_details": {
+   "cache_write_tokens": 263,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 263
+   }
+  },
+  "output_tokens": 495,
+  "output_tokens_details": {
+   "reasoning_tokens": 362
+  },
+  "total_tokens": 4027
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "WEAK",
+    "evidence": "I saw that the AI agent didn't know the correct spelling."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "They stated the same thing over and over"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "they didn't listen to anything."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I didn't trust them at all."
+   },
+   {
+    "code": "CONFUSED",
+    "evidence": "Some of the questions are extremely confusing regarding which position I am currently 'holding'"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "At first, I wasn't sure about the spelling"
+   }
+  ]
+ }
+}

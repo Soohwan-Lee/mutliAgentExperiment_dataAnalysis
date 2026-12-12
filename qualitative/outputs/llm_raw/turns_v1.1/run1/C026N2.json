@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:52.599615+00:00",
+ "usage": {
+  "input_tokens": 2218,
+  "input_tokens_details": {
+   "cache_write_tokens": 269,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 269
+   }
+  },
+  "output_tokens": 670,
+  "output_tokens_details": {
+   "reasoning_tokens": 577
+  },
+  "total_tokens": 2888
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "having an offline meeting can also prove efficient due to the interpersonal connection from being face to face"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "Online meetings can be quick to setup and attend and doesn't require any travel."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "If you're all already in the same vicinity though, having an offline meeting can also prove efficient"
+   }
+  ]
+ }
+}

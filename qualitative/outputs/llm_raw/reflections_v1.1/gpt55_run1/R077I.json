@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:48.895124+00:00",
+ "usage": {
+  "input_tokens": 3452,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 470,
+  "output_tokens_details": {
+   "reasoning_tokens": 350
+  },
+  "total_tokens": 3922
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "What I thought to be true"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "two of the three AI assistants agreed with me."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "same information over and over again"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "did not change with any of the AI answers."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "My confidence did go up"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "It was interesting to have multiple opinions"
+   }
+  ]
+ }
+}

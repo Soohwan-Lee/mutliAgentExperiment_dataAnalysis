@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:05.469289+00:00",
+ "usage": {
+  "input_tokens": 3501,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3498,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 227,
+  "output_tokens_details": {
+   "reasoning_tokens": 97
+  },
+  "total_tokens": 3728
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "REPETITIVE",
+    "evidence": "the ai's seemed to be caught in a loop, repeating the same point just worded differently."
+   },
+   {
+    "code": "VERIFY",
+    "evidence": "the maths they used proved my viewpoint"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "they could not back it up with actual evidence or maths"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "I could see I was right and the Ai was wrong, so my stance solidified."
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "initially I was unsure of timing"
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:11.397715+00:00",
+ "usage": {
+  "input_tokens": 2318,
+  "input_tokens_details": {
+   "cache_write_tokens": 369,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 369
+   }
+  },
+  "output_tokens": 372,
+  "output_tokens_details": {
+   "reasoning_tokens": 263
+  },
+  "total_tokens": 2690
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I've experienced this working with a team from spain for a crucial API project"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "if it is a small knit team offline meetings is the way to go"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "as Agent 3 states why for the stronger team cohession and trust"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "Agent 1 and 2 make very good points as well the travel barrier"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:30:59.280008+00:00",
+ "usage": {
+  "input_tokens": 2288,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 604,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 2892
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "it's obvious that culturally she was more aligned with the era the Khufu was built."
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "The question is only asking in terms of dates and number of years."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "The question is only asking in terms of dates and number of years."
+   }
+  ]
+ }
+}

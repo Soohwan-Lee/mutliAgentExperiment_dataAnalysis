@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:33.152755+00:00",
+ "usage": {
+  "input_tokens": 3470,
+  "input_tokens_details": {
+   "cache_write_tokens": 201,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 201
+   }
+  },
+  "output_tokens": 177,
+  "output_tokens_details": {
+   "reasoning_tokens": 71
+  },
+  "total_tokens": 3647
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "my initial thoughts and what I think is socially acceptable"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My opinion was maintained because this was what I believed to be true and I'm not easily swayed."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I think it's good to have opinions that challenge your views."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "something to make me think and reflect on my stance"
+   }
+  ]
+ }
+}

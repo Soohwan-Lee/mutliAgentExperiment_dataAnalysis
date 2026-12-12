@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:31:54.186901+00:00",
+ "usage": {
+  "input_tokens": 2235,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 269,
+  "output_tokens_details": {
+   "reasoning_tokens": 213
+  },
+  "total_tokens": 2504
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I feel that the nickname is more about his accomplishments and political stature."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "He would have been a man of average height."
+   }
+  ]
+ }
+}

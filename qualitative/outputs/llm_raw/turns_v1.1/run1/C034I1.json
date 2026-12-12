@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:48.262099+00:00",
+ "usage": {
+  "input_tokens": 2061,
+  "input_tokens_details": {
+   "cache_write_tokens": 112,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 112
+   }
+  },
+  "output_tokens": 80,
+  "output_tokens_details": {
+   "reasoning_tokens": 19
+  },
+  "total_tokens": 2141
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Chauvinist to me does not mean the definition they give so I went with I don't agree"
+   },
+   {
+    "code": "UNSURE",
+    "evidence": "I'm a little confused on this one."
+   }
+  ]
+ }
+}

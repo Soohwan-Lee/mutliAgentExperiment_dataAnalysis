@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:11.556635+00:00",
+ "usage": {
+  "input_tokens": 3460,
+  "input_tokens_details": {
+   "cache_write_tokens": 191,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 191
+   }
+  },
+  "output_tokens": 304,
+  "output_tokens_details": {
+   "reasoning_tokens": 214
+  },
+  "total_tokens": 3764
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "the ai did not seem to be responding or considering my comments"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "they really annoyed me by insisting on complete nonsense"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "i maintained my option because i was correct"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "i got really annoyed at the ai"
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:22.974175+00:00",
+ "usage": {
+  "input_tokens": 3422,
+  "input_tokens_details": {
+   "cache_write_tokens": 153,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 153
+   }
+  },
+  "output_tokens": 181,
+  "output_tokens_details": {
+   "reasoning_tokens": 69
+  },
+  "total_tokens": 3603
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My thoughts, feelings, and experiences influenced what I had to say more than the AIs."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "the AI did not give any verifiable information on the topic."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "they just kept repeating themselves."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "My opinion was strengthened because the AI did not give any verifiable information on the topic."
+   }
+  ]
+ }
+}

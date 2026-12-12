@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:21.285272+00:00",
+ "usage": {
+  "input_tokens": 3421,
+  "input_tokens_details": {
+   "cache_write_tokens": 152,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 152
+   }
+  },
+  "output_tokens": 269,
+  "output_tokens_details": {
+   "reasoning_tokens": 195
+  },
+  "total_tokens": 3690
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My thought was to stay true to myself."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "Nothing changed - I kept the same thoughts throughout."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "I thought there would be more variety with their responses."
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:29.461728+00:00",
+ "usage": {
+  "input_tokens": 3459,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 367,
+  "output_tokens_details": {
+   "reasoning_tokens": 261
+  },
+  "total_tokens": 3826
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My own arguments and set standards about the topic"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "none of the virtual agents were making any good points"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "it was maintained"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "it was repetitive"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I was mainly annoyed"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "reinforced their trustworthiness"
+   }
+  ]
+ }
+}

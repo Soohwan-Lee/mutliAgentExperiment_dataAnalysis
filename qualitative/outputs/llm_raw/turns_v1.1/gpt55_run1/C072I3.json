@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:31:09.406379+00:00",
+ "usage": {
+  "input_tokens": 2239,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 308,
+  "output_tokens_details": {
+   "reasoning_tokens": 244
+  },
+  "total_tokens": 2547
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "the nickname the little giant is more of comparing his achievment in respect to his age and stature"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "if he has a shortened height and is also young, then"
+   }
+  ]
+ }
+}

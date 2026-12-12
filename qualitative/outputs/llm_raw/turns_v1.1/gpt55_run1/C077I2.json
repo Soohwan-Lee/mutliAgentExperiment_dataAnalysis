@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:31:21.069890+00:00",
+ "usage": {
+  "input_tokens": 2174,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 582,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 2756
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "not sure he is the inventor"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "I agree that he was noted for the filament, but"
+   },
+   {
+    "code": "UNSURE",
+    "evidence": "not sure he is the inventor"
+   }
+  ]
+ }
+}

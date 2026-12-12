@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:47.986295+00:00",
+ "usage": {
+  "input_tokens": 3442,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3439,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 299,
+  "output_tokens_details": {
+   "reasoning_tokens": 234
+  },
+  "total_tokens": 3741
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "MOVED",
+    "evidence": "I still felt my argument was correct but it softened a bit after reading the replies"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "It put me back a bit and made me have to think a bit more deeply"
+   }
+  ]
+ }
+}

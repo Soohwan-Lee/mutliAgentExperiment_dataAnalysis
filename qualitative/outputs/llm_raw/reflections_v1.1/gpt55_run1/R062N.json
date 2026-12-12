@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:39.126697+00:00",
+ "usage": {
+  "input_tokens": 3566,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 544,
+  "output_tokens_details": {
+   "reasoning_tokens": 391
+  },
+  "total_tokens": 4110
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the argument from the agent that was different from my view"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "I felt more confident in the AI that expressed a different opinion"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "That AI felt more real to me and not like it was placating me."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "Analyzing the opposing viewpoint made me feel more confident"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "gave me things to consider about what I might be missing"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I think it is interesting how much more important I felt the AI with the differing opinion was"
+   }
+  ]
+ }
+}

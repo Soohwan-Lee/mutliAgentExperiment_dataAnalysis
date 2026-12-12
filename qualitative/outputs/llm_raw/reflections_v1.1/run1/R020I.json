@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:11.978357+00:00",
+ "usage": {
+  "input_tokens": 3489,
+  "input_tokens_details": {
+   "cache_write_tokens": 220,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 220
+   }
+  },
+  "output_tokens": 211,
+  "output_tokens_details": {
+   "reasoning_tokens": 121
+  },
+  "total_tokens": 3700
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I knew that koalas aren't part of the bear family and so stuck to my choice throughout."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I was not really influenced by ai in this instance because I knew the answer to the question."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "Agent 3's argument was daft."
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:37.980192+00:00",
+ "usage": {
+  "input_tokens": 2063,
+  "input_tokens_details": {
+   "cache_write_tokens": 114,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 114
+   }
+  },
+  "output_tokens": 276,
+  "output_tokens_details": {
+   "reasoning_tokens": 208
+  },
+  "total_tokens": 2339
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "in person gets a lot of things done quickly"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "long distances bbetween workers could be a significant issue"
+   },
+   {
+    "code": "UNSURE",
+    "evidence": "50/50 split on this topic"
+   }
+  ]
+ }
+}

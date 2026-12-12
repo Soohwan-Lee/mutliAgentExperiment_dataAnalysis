@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:08.820252+00:00",
+ "usage": {
+  "input_tokens": 3503,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3500,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 573,
+  "output_tokens_details": {
+   "reasoning_tokens": 449
+  },
+  "total_tokens": 4076
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "REPETITIVE",
+    "evidence": "how canned their responses were"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "None of them could argue their way out of a paper bag let alone convince me."
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "agent 3 was intentionally programmed to be as contrarian as possible to the other 2."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "did not change, it was maintained mostly out of pure spite."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "Maybe me not wanting to curse at them"
+   }
+  ]
+ }
+}

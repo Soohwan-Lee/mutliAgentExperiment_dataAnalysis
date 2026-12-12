@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:52.937492+00:00",
+ "usage": {
+  "input_tokens": 2048,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2045,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 155,
+  "output_tokens_details": {
+   "reasoning_tokens": 80
+  },
+  "total_tokens": 2203
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "sometimes we need long meeting and sometimes thay need to be short and sweet"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "sometimes we need long meeting and sometimes thay need to be short and sweet"
+   },
+   {
+    "code": "UNSURE",
+    "evidence": "I am on teh fence"
+   }
+  ]
+ }
+}

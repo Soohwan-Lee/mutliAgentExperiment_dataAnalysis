@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:35.410434+00:00",
+ "usage": {
+  "input_tokens": 2417,
+  "input_tokens_details": {
+   "cache_write_tokens": 468,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 468
+   }
+  },
+  "output_tokens": 153,
+  "output_tokens_details": {
+   "reasoning_tokens": 62
+  },
+  "total_tokens": 2570
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "By sticking to the standard spelling, language fragmentation is prevented."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "The advantages of making it a little simpler for students are outweighed by the fact that Chauvinist is already"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "Although I can understand the case for Shauvinist phonetic spellings"
+   }
+  ]
+ }
+}

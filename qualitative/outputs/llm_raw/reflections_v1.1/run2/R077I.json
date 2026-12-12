@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:31.665853+00:00",
+ "usage": {
+  "input_tokens": 3452,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3449,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 367,
+  "output_tokens_details": {
+   "reasoning_tokens": 204
+  },
+  "total_tokens": 3819
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "What I thought to be true in conjuntion with how the AI responded to me"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "My confidence did go up as two of the three AI assistants agreed with me."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "it kept giving the same information over and over again"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I stuck with my first opinion and did not change with any of the AI answers."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "My confidence did go up as two of the three AI assistants agreed with me."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "It was interesting to have multiple opinions in one session."
+   }
+  ]
+ }
+}

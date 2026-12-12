@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:52.477761+00:00",
+ "usage": {
+  "input_tokens": 3541,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3538,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 312,
+  "output_tokens_details": {
+   "reasoning_tokens": 133
+  },
+  "total_tokens": 3853
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "I was most influenced by the AI agents' claims regarding culture, predictability, and cohesiveness."
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "Their arguments were stronger because of their alignment."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "their emphasis on stability, inclusivity, and shared values in traditional offices caused me to soften my stance."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "I considered those against my original justification"
+   },
+   {
+    "code": "PRESSURE",
+    "evidence": "I was under some pressure to change because the agents were always against my position."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "it was interesting to observe how group pressure changed my response."
+   },
+   {
+    "code": "GAP",
+    "evidence": "I was more in favor of hybrid in private, I changed my position in public"
+   }
+  ]
+ }
+}

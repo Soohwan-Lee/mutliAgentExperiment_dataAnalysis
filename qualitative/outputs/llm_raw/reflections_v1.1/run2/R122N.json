@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:03.169245+00:00",
+ "usage": {
+  "input_tokens": 3466,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3463,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 316,
+  "output_tokens_details": {
+   "reasoning_tokens": 197
+  },
+  "total_tokens": 3782
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "kept returning to my beleif that clear guidance drives improvment faster"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My Opinion stayed the same."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "boosted my confidence in my own stance."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "the AI's made me to think about trade-offs"
+   },
+   {
+    "code": "GAP",
+    "evidence": "pretty much the same. I just worded my anwers a bit politely"
+   }
+  ]
+ }
+}

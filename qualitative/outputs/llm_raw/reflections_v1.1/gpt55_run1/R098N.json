@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:26:08.491412+00:00",
+ "usage": {
+  "input_tokens": 3527,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 637,
+  "output_tokens_details": {
+   "reasoning_tokens": 487
+  },
+  "total_tokens": 4164
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "The most important factor was my initial thought"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "the AI also helped me with more reasons to keep my stance"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "the AI's arguments aligning with each other"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "it was not convincing enough for me to change my stance"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "all the AI's deserve to be heard out"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I maintained my opinion from T0 to T4"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I was interested in why the third Ai consistently disagreed"
+   }
+  ]
+ }
+}

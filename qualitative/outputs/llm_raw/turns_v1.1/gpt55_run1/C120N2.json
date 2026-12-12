@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:32:13.071233+00:00",
+ "usage": {
+  "input_tokens": 2209,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 523,
+  "output_tokens_details": {
+   "reasoning_tokens": 444
+  },
+  "total_tokens": 2732
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "AGREE",
+    "evidence": "I think it's a valid point that more frequent meetings improve accountability."
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "They also help with a more proactive approach to dealing with issues."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "far outweighs any risk of more frequent meetings causing irritation."
+   }
+  ]
+ }
+}

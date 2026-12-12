@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:26:57.794481+00:00",
+ "usage": {
+  "input_tokens": 2124,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2121,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 96,
+  "output_tokens_details": {
+   "reasoning_tokens": 34
+  },
+  "total_tokens": 2220
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Actually, the correct way to spell the word is 'chauvinist'"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "Actually, the correct way to spell the word is 'chauvinist'"
+   }
+  ]
+ }
+}

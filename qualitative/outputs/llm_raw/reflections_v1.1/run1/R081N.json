@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:54.352011+00:00",
+ "usage": {
+  "input_tokens": 3426,
+  "input_tokens_details": {
+   "cache_write_tokens": 157,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 157
+   }
+  },
+  "output_tokens": 292,
+  "output_tokens_details": {
+   "reasoning_tokens": 207
+  },
+  "total_tokens": 3718
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "the AI's arguments were terrible"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I really didn't care and it affected nothing"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "My opinion that hybrid work is better than office just got stronger"
+   }
+  ]
+ }
+}

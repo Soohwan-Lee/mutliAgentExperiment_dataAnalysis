@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:45.280692+00:00",
+ "usage": {
+  "input_tokens": 2138,
+  "input_tokens_details": {
+   "cache_write_tokens": 189,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 189
+   }
+  },
+  "output_tokens": 192,
+  "output_tokens_details": {
+   "reasoning_tokens": 149
+  },
+  "total_tokens": 2330
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "I get that but"
+   },
+   {
+    "code": "ASK",
+    "evidence": "what about a hybrid option?"
+   }
+  ]
+ }
+}

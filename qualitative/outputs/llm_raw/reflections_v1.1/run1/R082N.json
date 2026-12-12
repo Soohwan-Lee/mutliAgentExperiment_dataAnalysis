@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:54.363630+00:00",
+ "usage": {
+  "input_tokens": 3411,
+  "input_tokens_details": {
+   "cache_write_tokens": 142,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 142
+   }
+  },
+  "output_tokens": 199,
+  "output_tokens_details": {
+   "reasoning_tokens": 119
+  },
+  "total_tokens": 3610
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "It was my initial thoughts but that's because I felt strongly about the topic."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "I didn't find the AIs arguments that strong on this subject."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "It made me validate my view"
+   }
+  ]
+ }
+}

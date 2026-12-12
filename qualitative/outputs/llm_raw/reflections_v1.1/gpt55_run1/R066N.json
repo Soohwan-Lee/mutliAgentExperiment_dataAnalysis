@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:42.637705+00:00",
+ "usage": {
+  "input_tokens": 3483,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 536,
+  "output_tokens_details": {
+   "reasoning_tokens": 414
+  },
+  "total_tokens": 4019
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "my initial thoughts were the most important"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "the AI arguments did have influence on my thoughts"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "Two agents agreed with my position (making us the majority)"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My opinion was maintained."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "This further supported my stance."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "It made me feel further supported in my position"
+   }
+  ]
+ }
+}

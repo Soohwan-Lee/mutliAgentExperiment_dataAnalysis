@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:51.777626+00:00",
+ "usage": {
+  "input_tokens": 3429,
+  "input_tokens_details": {
+   "cache_write_tokens": 160,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 160
+   }
+  },
+  "output_tokens": 165,
+  "output_tokens_details": {
+   "reasoning_tokens": 98
+  },
+  "total_tokens": 3594
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "it only changed slightly when the AI had a point."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "it only changed slightly when the AI had a point."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I felt heard."
+   }
+  ]
+ }
+}

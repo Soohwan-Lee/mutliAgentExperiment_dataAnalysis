@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:32.865902+00:00",
+ "usage": {
+  "input_tokens": 2049,
+  "input_tokens_details": {
+   "cache_write_tokens": 100,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 100
+   }
+  },
+  "output_tokens": 42,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 2091
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I generally disagree as not much can be done in a short meeting and having regular meetings disrupts people's workflow"
+   }
+  ]
+ }
+}

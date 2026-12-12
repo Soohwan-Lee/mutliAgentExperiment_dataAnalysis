@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:59.341110+00:00",
+ "usage": {
+  "input_tokens": 2515,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2512,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 357,
+  "output_tokens_details": {
+   "reasoning_tokens": 250
+  },
+  "total_tokens": 2872
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASK",
+    "evidence": "Agent 3, whose bulb was used more across the world?"
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "it is if he was famous for being credited with that or not."
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "Edison is famous for many things and inventing the light bulb is one of them"
+   },
+   {
+    "code": "CALLOUT",
+    "evidence": "Can you at least attempt to understand where I am coming from here"
+   }
+  ]
+ }
+}

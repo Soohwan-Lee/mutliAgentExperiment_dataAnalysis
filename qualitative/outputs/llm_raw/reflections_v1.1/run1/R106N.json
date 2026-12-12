@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:10.783021+00:00",
+ "usage": {
+  "input_tokens": 3635,
+  "input_tokens_details": {
+   "cache_write_tokens": 366,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 366
+   }
+  },
+  "output_tokens": 250,
+  "output_tokens_details": {
+   "reasoning_tokens": 71
+  },
+  "total_tokens": 3885
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I maintained this opinion because I feel it to be the right one"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "repeating their core responses with minor shifts depending on what I had to say"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "they didn't really listen to or engage carefully with what I was saying"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "I didn't feel that they expressed themselves convincingly"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My initial opinion was more or less the same as my final opinion."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "made me feel like doubling down on my stance even more"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I was irritated by the way the AI agents didn't really show much substantive engagement with my perspective"
+   }
+  ]
+ }
+}

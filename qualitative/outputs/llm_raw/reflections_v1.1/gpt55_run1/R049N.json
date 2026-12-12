@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:36.835443+00:00",
+ "usage": {
+  "input_tokens": 3529,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 1192,
+  "output_tokens_details": {
+   "reasoning_tokens": 1034
+  },
+  "total_tokens": 4721
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "MOVED",
+    "evidence": "I was more for remote meeting than I was before."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "I was more for remote meeting than I was before."
+   },
+   {
+    "code": "GAP",
+    "evidence": "I was hesitant to \"Strongly Oppose\" anything."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "nobody had any compelling arguments"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "they weren't going to come up with anything other than, \"It used to work really well before\""
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "I perceived them as HR or the CEO"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "I tried to look at their side"
+   }
+  ]
+ }
+}

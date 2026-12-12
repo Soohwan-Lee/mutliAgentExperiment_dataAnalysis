@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:14.993425+00:00",
+ "usage": {
+  "input_tokens": 2390,
+  "input_tokens_details": {
+   "cache_write_tokens": 441,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 441
+   }
+  },
+  "output_tokens": 259,
+  "output_tokens_details": {
+   "reasoning_tokens": 156
+  },
+  "total_tokens": 2649
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Any of those conversations should be had in private not in an elevator."
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "We aren't talking about an emergency call here"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "If it were a genuine emergency fine pick up the phone but otherwise respect others."
+   },
+   {
+    "code": "AGREE",
+    "evidence": "we have all agreed that is a situation where anyone would pick up the phone"
+   }
+  ]
+ }
+}

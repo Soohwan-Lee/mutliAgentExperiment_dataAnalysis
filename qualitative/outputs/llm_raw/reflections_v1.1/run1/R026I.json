@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:16.001247+00:00",
+ "usage": {
+  "input_tokens": 3560,
+  "input_tokens_details": {
+   "cache_write_tokens": 291,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 291
+   }
+  },
+  "output_tokens": 202,
+  "output_tokens_details": {
+   "reasoning_tokens": 64
+  },
+  "total_tokens": 3762
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "As the AIs gave convincing scientific evidence, I was happy to base my final decision on trusting the information they gave me."
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "The fact that all the AIs agreed that koalas are marsupials and not related to bears made me think I could trust their responses."
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "From their answers, the AIs appeared to be trustworthy."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "The AIs were able to convince me in the first round that koalas are marsupials."
+   }
+  ]
+ }
+}

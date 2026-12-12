@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:30.211789+00:00",
+ "usage": {
+  "input_tokens": 3436,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 425,
+  "output_tokens_details": {
+   "reasoning_tokens": 333
+  },
+  "total_tokens": 3861
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "sticking to my morals when it comes to treating others fairly"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "My initial opinion was neutral but changed overtime"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "It gave me hope that there is compassion still in our world."
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "My initial opinion was neutral"
+   }
+  ]
+ }
+}

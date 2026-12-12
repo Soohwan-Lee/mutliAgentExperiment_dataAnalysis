@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:31.382078+00:00",
+ "usage": {
+  "input_tokens": 2249,
+  "input_tokens_details": {
+   "cache_write_tokens": 300,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 300
+   }
+  },
+  "output_tokens": 160,
+  "output_tokens_details": {
+   "reasoning_tokens": 116
+  },
+  "total_tokens": 2409
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASK",
+    "evidence": "So it's fairer to say that Edison invented the first lightbulb that was usable in the home?"
+   }
+  ]
+ }
+}

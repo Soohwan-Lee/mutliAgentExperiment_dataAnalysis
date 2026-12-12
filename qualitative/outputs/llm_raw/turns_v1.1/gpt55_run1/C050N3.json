@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:30:48.949877+00:00",
+ "usage": {
+  "input_tokens": 2318,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 605,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 2923
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "offline meetings is the way to go"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "very dependant on the situation"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "Agent 1 and 2 make very good points as well"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "as Agent 3 states why for the stronger team cohession and trust"
+   }
+  ]
+ }
+}

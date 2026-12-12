@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:49.392385+00:00",
+ "usage": {
+  "input_tokens": 3468,
+  "input_tokens_details": {
+   "cache_write_tokens": 199,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 199
+   }
+  },
+  "output_tokens": 604,
+  "output_tokens_details": {
+   "reasoning_tokens": 470
+  },
+  "total_tokens": 4072
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "The final decision was the AI's arguments about the topic."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I changed my stance because after reading the AIs responses I seen what they said made sense too."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "very interesting especially when they had different opinions."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "Getting 3 different AIs to talk about one topic was very interesting especially when they had different opinions."
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I didn't know much about the topic."
+   }
+  ]
+ }
+}

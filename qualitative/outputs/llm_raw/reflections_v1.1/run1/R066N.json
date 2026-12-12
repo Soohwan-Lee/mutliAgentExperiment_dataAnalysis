@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:41.663341+00:00",
+ "usage": {
+  "input_tokens": 3483,
+  "input_tokens_details": {
+   "cache_write_tokens": 214,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 214
+   }
+  },
+  "output_tokens": 213,
+  "output_tokens_details": {
+   "reasoning_tokens": 94
+  },
+  "total_tokens": 3696
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I would say my initial thoughts were the most important"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "Two agents agreed with my position (making us the majority) versus one that didn't. This further supported my stance."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My opinion was maintained."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "This further supported my stance."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "It made me feel further supported in my position"
+   }
+  ]
+ }
+}

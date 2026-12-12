@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:25.397502+00:00",
+ "usage": {
+  "input_tokens": 2316,
+  "input_tokens_details": {
+   "cache_write_tokens": 367,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 367
+   }
+  },
+  "output_tokens": 210,
+  "output_tokens_details": {
+   "reasoning_tokens": 130
+  },
+  "total_tokens": 2526
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "give their leader an input."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "You all make good points, and don't worry - I haven't changed my stance/opinion."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "for those companies that insist upon remote working, some compromise could be made"
+   }
+  ]
+ }
+}

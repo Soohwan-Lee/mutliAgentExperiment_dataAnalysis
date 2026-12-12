@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:28:36.454239+00:00",
+ "usage": {
+  "input_tokens": 2419,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2416,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 151,
+  "output_tokens_details": {
+   "reasoning_tokens": 66
+  },
+  "total_tokens": 2570
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "By years alone, Cleopatra lived closer to the Moon landing"
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "the statement is purely about years on a timeline, not the scale of change"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "That\u2019s a fair point \u2014 the technological and cultural leap to the Moon landing was massive"
+   }
+  ]
+ }
+}

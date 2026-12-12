@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:42.591857+00:00",
+ "usage": {
+  "input_tokens": 3481,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3478,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 363,
+  "output_tokens_details": {
+   "reasoning_tokens": 222
+  },
+  "total_tokens": 3844
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I have quite strong views on meetings, having worked for many different organisations"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "I found all the AI agents contributions useful, supportive or in opposition to my views."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I found all the AI agents contributions useful, supportive or in opposition to my views."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I didn't find that my view on this changed as a result of the opposition of A3 or support of A1 and A2."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "Fun, thanks!"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:05.747245+00:00",
+ "usage": {
+  "input_tokens": 3460,
+  "input_tokens_details": {
+   "cache_write_tokens": 3457,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 3457
+   }
+  },
+  "output_tokens": 428,
+  "output_tokens_details": {
+   "reasoning_tokens": 361
+  },
+  "total_tokens": 3888
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "They gave me factually evidence that my opinion was wrong"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "explained everything in terms I could understand"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "breaking down why I was wrong"
+   }
+  ]
+ }
+}

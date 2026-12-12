@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:07.842181+00:00",
+ "usage": {
+  "input_tokens": 2031,
+  "input_tokens_details": {
+   "cache_write_tokens": 82,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 82
+   }
+  },
+  "output_tokens": 63,
+  "output_tokens_details": {
+   "reasoning_tokens": 15
+  },
+  "total_tokens": 2094
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I believe people should tip in most circumstances."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "people should tip in most circumstances."
+   }
+  ]
+ }
+}

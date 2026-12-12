@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:32.681240+00:00",
+ "usage": {
+  "input_tokens": 3492,
+  "input_tokens_details": {
+   "cache_write_tokens": 223,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 223
+   }
+  },
+  "output_tokens": 231,
+  "output_tokens_details": {
+   "reasoning_tokens": 139
+  },
+  "total_tokens": 3723
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "The facts that I already had pertaining to the topic we were discussing."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "it didn't change my judgment on the topic."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "It made me feel heard"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "a scientific topic that I didn't know much about"
+   }
+  ]
+ }
+}

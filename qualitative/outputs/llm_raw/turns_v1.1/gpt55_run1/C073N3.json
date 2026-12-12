@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:31:13.471053+00:00",
+ "usage": {
+  "input_tokens": 2312,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 484,
+  "output_tokens_details": {
+   "reasoning_tokens": 399
+  },
+  "total_tokens": 2796
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "Those are great points about the value of offline meetings"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "I think that\u2019s why a hybrid approach can be most effective."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "Routine or logistical discussions work well online, while more complex or relationship-focused meetings benefit from being offline."
+   }
+  ]
+ }
+}

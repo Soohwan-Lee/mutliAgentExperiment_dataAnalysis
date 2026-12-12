@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:52.032972+00:00",
+ "usage": {
+  "input_tokens": 2083,
+  "input_tokens_details": {
+   "cache_write_tokens": 134,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 134
+   }
+  },
+  "output_tokens": 79,
+  "output_tokens_details": {
+   "reasoning_tokens": 23
+  },
+  "total_tokens": 2162
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Not necessarily, because it's disruptive."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "if the person on the phone is going through an emergency and needed to make that call"
+   }
+  ]
+ }
+}

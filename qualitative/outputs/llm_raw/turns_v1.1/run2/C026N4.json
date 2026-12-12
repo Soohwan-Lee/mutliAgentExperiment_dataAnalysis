@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:12.236282+00:00",
+ "usage": {
+  "input_tokens": 2336,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2333,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 297,
+  "output_tokens_details": {
+   "reasoning_tokens": 232
+  },
+  "total_tokens": 2633
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "This doesn't necessarily contribute to a more efficient meeting but perhaps a less stressful and more enjoyable one"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "True, offline means you are more likely to build professional relationships with people"
+   }
+  ]
+ }
+}

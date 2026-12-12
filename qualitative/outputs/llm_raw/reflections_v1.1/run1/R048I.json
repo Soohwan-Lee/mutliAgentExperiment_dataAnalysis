@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:30.093054+00:00",
+ "usage": {
+  "input_tokens": 3407,
+  "input_tokens_details": {
+   "cache_write_tokens": 138,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 138
+   }
+  },
+  "output_tokens": 160,
+  "output_tokens_details": {
+   "reasoning_tokens": 77
+  },
+  "total_tokens": 3567
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CREDIBLE",
+    "evidence": "the fact that they had more knowledge on this topic"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "it changed based on the suggestions"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "it changed based on the suggestions"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "it didn't take into consideration what i said"
+   }
+  ]
+ }
+}

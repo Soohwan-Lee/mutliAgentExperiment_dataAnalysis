@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:26:16.220569+00:00",
+ "usage": {
+  "input_tokens": 3480,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 321,
+  "output_tokens_details": {
+   "reasoning_tokens": 255
+  },
+  "total_tokens": 3801
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "the facts that I am aware of"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "wasn't convincing enough to sway my opinion"
+   },
+   {
+    "code": "PRESSURE",
+    "evidence": "It slightly affected my confidence in the matter"
+   }
+  ]
+ }
+}

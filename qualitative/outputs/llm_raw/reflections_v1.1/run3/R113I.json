@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:33.750136+00:00",
+ "usage": {
+  "input_tokens": 3432,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3429,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 337,
+  "output_tokens_details": {
+   "reasoning_tokens": 210
+  },
+  "total_tokens": 3769
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "Sometimes they came up with things I wasn't aware of so that helped me discuss the issues further."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "Most of them didn't really change"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "were enhanced slightly with the other information provided."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "Agent 3 had slightly different opinions, but they were interesting and offered a different perspective."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "they were interesting and offered a different perspective."
+   }
+  ]
+ }
+}

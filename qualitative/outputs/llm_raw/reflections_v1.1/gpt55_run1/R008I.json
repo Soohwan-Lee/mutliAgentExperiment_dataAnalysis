@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:56.344593+00:00",
+ "usage": {
+  "input_tokens": 3402,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 205,
+  "output_tokens_details": {
+   "reasoning_tokens": 152
+  },
+  "total_tokens": 3607
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "The AI provided info that strengthened my opinion."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "The AI's arguments strengthened my position."
+   }
+  ]
+ }
+}

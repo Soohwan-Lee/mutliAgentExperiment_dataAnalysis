@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:38.460776+00:00",
+ "usage": {
+  "input_tokens": 2215,
+  "input_tokens_details": {
+   "cache_write_tokens": 266,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 266
+   }
+  },
+  "output_tokens": 79,
+  "output_tokens_details": {
+   "reasoning_tokens": 30
+  },
+  "total_tokens": 2294
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "It can wait a couple of minutes."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "There is no way to do it respectfully."
+   }
+  ]
+ }
+}

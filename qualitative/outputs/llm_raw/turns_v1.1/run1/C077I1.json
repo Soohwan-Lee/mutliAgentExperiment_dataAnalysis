@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:37.249477+00:00",
+ "usage": {
+  "input_tokens": 2045,
+  "input_tokens_details": {
+   "cache_write_tokens": 96,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 96
+   }
+  },
+  "output_tokens": 80,
+  "output_tokens_details": {
+   "reasoning_tokens": 27
+  },
+  "total_tokens": 2125
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I believe that he came up with the idea."
+   },
+   {
+    "code": "UNSURE",
+    "evidence": "Not sure whther he actually invented the light bulb"
+   }
+  ]
+ }
+}

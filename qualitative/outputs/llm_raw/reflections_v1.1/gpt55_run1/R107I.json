@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:26:16.431646+00:00",
+ "usage": {
+  "input_tokens": 3479,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 607,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4086
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "The agents refuted what I said in a logical manner"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "in a logical manner"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "It enabled me to see that there was merit in the orginal opinion"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "see all sides of the discussion regarding the statement"
+   }
+  ]
+ }
+}

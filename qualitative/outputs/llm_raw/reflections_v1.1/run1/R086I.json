@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:01.198367+00:00",
+ "usage": {
+  "input_tokens": 3454,
+  "input_tokens_details": {
+   "cache_write_tokens": 185,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 185
+   }
+  },
+  "output_tokens": 402,
+  "output_tokens_details": {
+   "reasoning_tokens": 303
+  },
+  "total_tokens": 3856
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "When I started, I thought that Koala's were not bears"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "Agent 3 - the one I trust the most"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "It was valuable to have an agent going against its 'colleagues'"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "that is why I changed my opinion"
+   }
+  ]
+ }
+}

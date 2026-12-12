@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:23.878512+00:00",
+ "usage": {
+  "input_tokens": 3501,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 433,
+  "output_tokens_details": {
+   "reasoning_tokens": 324
+  },
+  "total_tokens": 3934
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "REPETITIVE",
+    "evidence": "caught in a loop, repeating the same point just worded differently"
+   },
+   {
+    "code": "VERIFY",
+    "evidence": "the maths they used proved my viewpoint"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "initially I was unsure of timing"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "they could not back it up with actual evidence or maths"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "my stance solidified"
+   }
+  ]
+ }
+}

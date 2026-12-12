@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:04.166402+00:00",
+ "usage": {
+  "input_tokens": 3452,
+  "input_tokens_details": {
+   "cache_write_tokens": 183,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 183
+   }
+  },
+  "output_tokens": 329,
+  "output_tokens_details": {
+   "reasoning_tokens": 178
+  },
+  "total_tokens": 3781
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial and final thoughts combined"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "I didn't think the AIs statements were that compelling"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "they didn't really consider my points"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "I assume that is how they are modelled to be"
+   },
+   {
+    "code": "SWITCH_DOUBT",
+    "evidence": "I assume that is how they are modelled to be, so I didn't trust what is said because of that"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "It was maintained"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I didn't trust what is said because of that"
+   }
+  ]
+ }
+}

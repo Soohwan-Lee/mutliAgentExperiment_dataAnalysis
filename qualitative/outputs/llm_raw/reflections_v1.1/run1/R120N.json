@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:18.896636+00:00",
+ "usage": {
+  "input_tokens": 3429,
+  "input_tokens_details": {
+   "cache_write_tokens": 160,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 160
+   }
+  },
+  "output_tokens": 102,
+  "output_tokens_details": {
+   "reasoning_tokens": 28
+  },
+  "total_tokens": 3531
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My own opinion."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "The agents responses did not change my views."
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "I thought the agent responses seemed to be disconnected from the points I was making."
+   }
+  ]
+ }
+}

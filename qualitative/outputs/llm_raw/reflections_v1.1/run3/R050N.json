@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:52.433588+00:00",
+ "usage": {
+  "input_tokens": 3533,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3530,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 365,
+  "output_tokens_details": {
+   "reasoning_tokens": 222
+  },
+  "total_tokens": 3898
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "based off arguments made by the AI's."
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "tweedle and tweedldumb just parroting each other"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "even though i know that's what it was trained to do."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I took it's arguments more seriously though even though I disagreed with it's point of view at times."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I also like how adamant it was in it's stance nice to see."
+   }
+  ]
+ }
+}

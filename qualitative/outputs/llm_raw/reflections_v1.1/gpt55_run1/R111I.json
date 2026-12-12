@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:26:24.675682+00:00",
+ "usage": {
+  "input_tokens": 3480,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 617,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4097
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "WEAK",
+    "evidence": "complete and utter lack of facts and sources"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I just maintained my opinion"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I thought it was annoying"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "purosefully designed to annoy me"
+   },
+   {
+    "code": "SWITCH_DOUBT",
+    "evidence": "all smoke and mirrors purosefully designed to annoy me"
+   }
+  ]
+ }
+}

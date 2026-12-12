@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:27:41.420107+00:00",
+ "usage": {
+  "input_tokens": 2204,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2201,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 134,
+  "output_tokens_details": {
+   "reasoning_tokens": 50
+  },
+  "total_tokens": 2338
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "having to wait long periods of time to meet or having to stop someone else's work to ask for help"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "Meeting fatigue could be a problem but having to wait long periods of time to meet"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "Meeting fatigue could be a problem"
+   }
+  ]
+ }
+}

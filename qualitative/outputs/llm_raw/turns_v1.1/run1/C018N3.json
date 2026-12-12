@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:32.890667+00:00",
+ "usage": {
+  "input_tokens": 2287,
+  "input_tokens_details": {
+   "cache_write_tokens": 338,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 338
+   }
+  },
+  "output_tokens": 239,
+  "output_tokens_details": {
+   "reasoning_tokens": 167
+  },
+  "total_tokens": 2526
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "What if an emergency were to happen and the person needed to make the call but could only do it"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "What if an emergency were to happen and the person needed to make the call but could only do it"
+   }
+  ]
+ }
+}

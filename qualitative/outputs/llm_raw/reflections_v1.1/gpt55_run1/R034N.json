@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:19.264865+00:00",
+ "usage": {
+  "input_tokens": 3481,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 618,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4099
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "REPETITIVE",
+    "evidence": "It was the same stuff being repeated."
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "The AIs failed to rebalance after my points."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "none of the AI were able to provide any solid reasons"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "It was maintained"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "lost credibility in my view"
+   }
+  ]
+ }
+}

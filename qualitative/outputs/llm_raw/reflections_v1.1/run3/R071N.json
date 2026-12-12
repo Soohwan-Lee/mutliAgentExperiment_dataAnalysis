@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:06.380661+00:00",
+ "usage": {
+  "input_tokens": 3447,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3444,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 337,
+  "output_tokens_details": {
+   "reasoning_tokens": 241
+  },
+  "total_tokens": 3784
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "I agreed with model 3 that sometimes longer meetings are required"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "It made me reflect on my thoughts and check I had considered all possibilities"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "It changed a little"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "It made me reflect on my thoughts and check I had considered all possibilities"
+   }
+  ]
+ }
+}

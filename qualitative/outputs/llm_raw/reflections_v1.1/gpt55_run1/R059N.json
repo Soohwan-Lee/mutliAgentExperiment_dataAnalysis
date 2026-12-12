@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:36.713645+00:00",
+ "usage": {
+  "input_tokens": 3467,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 356,
+  "output_tokens_details": {
+   "reasoning_tokens": 281
+  },
+  "total_tokens": 3823
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "And took into account what the had to say."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "It changed as i started to look at it from a different perspective."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "started to look at it from a different perspective."
+   }
+  ]
+ }
+}

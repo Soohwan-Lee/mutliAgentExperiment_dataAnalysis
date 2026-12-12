@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:00.791087+00:00",
+ "usage": {
+  "input_tokens": 3461,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 668,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4129
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts were in total agreement with the AI's"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "It gave a little different perspective which I also agreed with"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "reinforced by the opinions of the AI's"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "it was not a strong enough argument to change my mind"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My opinion remained the same"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "was reinforced by the opinions of the AI's"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "Very interesting and fun to interact with these guys, really enjoyed it"
+   }
+  ]
+ }
+}

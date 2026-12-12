@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:15.756988+00:00",
+ "usage": {
+  "input_tokens": 2274,
+  "input_tokens_details": {
+   "cache_write_tokens": 325,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 325
+   }
+  },
+  "output_tokens": 138,
+  "output_tokens_details": {
+   "reasoning_tokens": 64
+  },
+  "total_tokens": 2412
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "My experience with this type meeting has shown me that online meetings show more excitement to be a part of the group"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "That fosters more of a connection, and encourages their own accountability, and that sense of being a group"
+   }
+  ]
+ }
+}

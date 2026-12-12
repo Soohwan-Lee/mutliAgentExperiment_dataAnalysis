@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:27:58.197908+00:00",
+ "usage": {
+  "input_tokens": 2328,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2325,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 314,
+  "output_tokens_details": {
+   "reasoning_tokens": 200
+  },
+  "total_tokens": 2642
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "meetings have to be well chaired and efficient to work, however long they are."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "people can see their contribution to the team while not feeling that they are being overly managed."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "I understand the risk of the perception of micromanagement"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "meetings have to be well chaired and efficient to work, however long they are."
+   }
+  ]
+ }
+}

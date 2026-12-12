@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:15.597683+00:00",
+ "usage": {
+  "input_tokens": 3526,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3523,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 305,
+  "output_tokens_details": {
+   "reasoning_tokens": 147
+  },
+  "total_tokens": 3831
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I used my own experience in online/offline meetings as a baseline."
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "The agents did rasie a few extra points which were helpful some for my position and some against"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "Agent 2 felt like it wasn't very original."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I felt Agent 3 was more helpful because it was presenting ideas I hadn't thought of"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "there was never enough to change my position"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "Agent 3 gave a different perspective so I was able to weigh that up against my View"
+   }
+  ]
+ }
+}

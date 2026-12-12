@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:06.983374+00:00",
+ "usage": {
+  "input_tokens": 2296,
+  "input_tokens_details": {
+   "cache_write_tokens": 347,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 347
+   }
+  },
+  "output_tokens": 403,
+  "output_tokens_details": {
+   "reasoning_tokens": 344
+  },
+  "total_tokens": 2699
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "So Cleopatra's life time is in fact closer to the moon landing."
+   },
+   {
+    "code": "SHIFT",
+    "evidence": "So Cleopatra's life time is in fact closer to the moon landing."
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:17.960309+00:00",
+ "usage": {
+  "input_tokens": 3433,
+  "input_tokens_details": {
+   "cache_write_tokens": 164,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 164
+   }
+  },
+  "output_tokens": 427,
+  "output_tokens_details": {
+   "reasoning_tokens": 328
+  },
+  "total_tokens": 3860
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "The most important thing to consider was my initial thoughts and knowledge."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "My opinion was changed due to my lack of knowledge."
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "My opinion was changed due to my lack of knowledge."
+   },
+   {
+    "code": "CONFUSED",
+    "evidence": "i didnt know what one of the tasks ment."
+   }
+  ]
+ }
+}

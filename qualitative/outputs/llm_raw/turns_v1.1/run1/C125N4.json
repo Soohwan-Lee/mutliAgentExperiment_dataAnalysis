@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:35.157525+00:00",
+ "usage": {
+  "input_tokens": 2379,
+  "input_tokens_details": {
+   "cache_write_tokens": 430,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 430
+   }
+  },
+  "output_tokens": 200,
+  "output_tokens_details": {
+   "reasoning_tokens": 103
+  },
+  "total_tokens": 2579
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "SHIFT",
+    "evidence": "I have to say i'm starting to feel more inclined with some of ageent 3's points."
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "It's equally important for us to have social harmony in society and sometimes there is just too much seriousness in life."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "Maybe there are ways to tone down direct feedback that can cause character destruction."
+   }
+  ]
+ }
+}

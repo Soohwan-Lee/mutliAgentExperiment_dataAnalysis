@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:45.029201+00:00",
+ "usage": {
+  "input_tokens": 3437,
+  "input_tokens_details": {
+   "cache_write_tokens": 168,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 168
+   }
+  },
+  "output_tokens": 213,
+  "output_tokens_details": {
+   "reasoning_tokens": 95
+  },
+  "total_tokens": 3650
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I went in with the same thought that I left with. I stand by what I think."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "It did not change the way I thought at all."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "It got stronger just by the more I thought about it."
+   },
+   {
+    "code": "SWITCH_DOUBT",
+    "evidence": "The changing of one of the AI's seemed like they just went along with whoever."
+   }
+  ]
+ }
+}

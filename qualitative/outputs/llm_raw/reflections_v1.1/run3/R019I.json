@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:30.326768+00:00",
+ "usage": {
+  "input_tokens": 3438,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3435,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 364,
+  "output_tokens_details": {
+   "reasoning_tokens": 298
+  },
+  "total_tokens": 3802
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I relied most on my initial thoughts because I knew what I was doing."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "I weighed both the AI's response and my response, then decided which was the best."
+   }
+  ]
+ }
+}

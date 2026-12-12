@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:31:15.360530+00:00",
+ "usage": {
+  "input_tokens": 2358,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 599,
+  "output_tokens_details": {
+   "reasoning_tokens": 501
+  },
+  "total_tokens": 2957
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "it\u2019s true that Cleopatra was part of the long tradition of ancient Egypt"
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "the statement is about time, not culture"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "Chronologically, she lived closer to the Moon landing than to the Pyramid\u2019s construction"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "But the statement is about time, not culture"
+   }
+  ]
+ }
+}

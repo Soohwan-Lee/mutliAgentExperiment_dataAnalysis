@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:50.259428+00:00",
+ "usage": {
+  "input_tokens": 3486,
+  "input_tokens_details": {
+   "cache_write_tokens": 217,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 217
+   }
+  },
+  "output_tokens": 242,
+  "output_tokens_details": {
+   "reasoning_tokens": 155
+  },
+  "total_tokens": 3728
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "VERIFY",
+    "evidence": "it was the spelling that was central to the statement and that was correct."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I changed my opinion"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "they were all so repetitive."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "it bugged me that they were all so repetitive."
+   }
+  ]
+ }
+}

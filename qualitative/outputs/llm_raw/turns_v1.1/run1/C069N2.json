@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:29.211121+00:00",
+ "usage": {
+  "input_tokens": 2177,
+  "input_tokens_details": {
+   "cache_write_tokens": 228,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 228
+   }
+  },
+  "output_tokens": 160,
+  "output_tokens_details": {
+   "reasoning_tokens": 84
+  },
+  "total_tokens": 2337
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "yes working in an office can make you feel more like a community and you probably would get more work done"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "being able to also work remote can help with raising a family and taking care of homelife things as well"
+   }
+  ]
+ }
+}

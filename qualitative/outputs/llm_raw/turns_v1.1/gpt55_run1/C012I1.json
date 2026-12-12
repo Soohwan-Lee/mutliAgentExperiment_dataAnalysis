@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:29:53.536998+00:00",
+ "usage": {
+  "input_tokens": 2048,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 108,
+  "output_tokens_details": {
+   "reasoning_tokens": 57
+  },
+  "total_tokens": 2156
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "UNSURE",
+    "evidence": "I don't know anything about Napoleon so I cannot really comment."
+   },
+   {
+    "code": "ASK",
+    "evidence": "Was he short in height?"
+   }
+  ]
+ }
+}

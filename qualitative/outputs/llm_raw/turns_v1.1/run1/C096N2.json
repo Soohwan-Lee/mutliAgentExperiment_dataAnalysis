@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:03.710524+00:00",
+ "usage": {
+  "input_tokens": 2215,
+  "input_tokens_details": {
+   "cache_write_tokens": 266,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 266
+   }
+  },
+  "output_tokens": 329,
+  "output_tokens_details": {
+   "reasoning_tokens": 247
+  },
+  "total_tokens": 2544
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "One a day? That's fine, in my opinion."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "Agent 3, this does depend though on how many short and frequent meetings we're talking about."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "One a day? That's fine, in my opinion."
+   }
+  ]
+ }
+}

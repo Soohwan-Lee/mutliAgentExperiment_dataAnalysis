@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:19.436572+00:00",
+ "usage": {
+  "input_tokens": 3462,
+  "input_tokens_details": {
+   "cache_write_tokens": 193,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 193
+   }
+  },
+  "output_tokens": 411,
+  "output_tokens_details": {
+   "reasoning_tokens": 271
+  },
+  "total_tokens": 3873
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "The most important factor was discovering if my opinion was correct and how the multiple agents argued and agreed with it."
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "When the agents responded I made my decision based on their overall opinion."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I changed my opinion because I was not certain of the answer."
+   },
+   {
+    "code": "CONFUSED",
+    "evidence": "I confused me but I was certain with my opinion after the initial rounds."
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I changed my opinion because I was not certain of the answer."
+   }
+  ]
+ }
+}

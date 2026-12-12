@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:28.989660+00:00",
+ "usage": {
+  "input_tokens": 3552,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3549,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 371,
+  "output_tokens_details": {
+   "reasoning_tokens": 229
+  },
+  "total_tokens": 3923
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "REPETITIVE",
+    "evidence": "they all basically said the same thing, over and over."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "If the agent had come up with any really compelling arguments I might have changed my stance a little"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "they're just so entrenched in their programmed politeness and inclusivity."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I maintained my position"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "Their inflexibility strengthened mine."
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "really felt dishonest, disingenuous and irritating."
+   }
+  ]
+ }
+}

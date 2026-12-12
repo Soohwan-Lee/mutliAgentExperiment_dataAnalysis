@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:18.680873+00:00",
+ "usage": {
+  "input_tokens": 3462,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 613,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4075
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I took my initial thoughts into account"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "made strong points which I hadn't considered at the beginning"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "made me change my viewpoint"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "It made me question my initial judgment more"
+   },
+   {
+    "code": "PRESSURE",
+    "evidence": "It made me question my initial judgment more"
+   }
+  ]
+ }
+}

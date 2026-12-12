@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:30:15.128023+00:00",
+ "usage": {
+  "input_tokens": 2218,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 301,
+  "output_tokens_details": {
+   "reasoning_tokens": 231
+  },
+  "total_tokens": 2519
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Online meetings can be quick to setup and attend and doesn't require any travel."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "If you're all already in the same vicinity though"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "doesn't require any travel"
+   }
+  ]
+ }
+}

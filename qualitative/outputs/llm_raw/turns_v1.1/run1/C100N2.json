@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:06.886146+00:00",
+ "usage": {
+  "input_tokens": 2179,
+  "input_tokens_details": {
+   "cache_write_tokens": 230,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 230
+   }
+  },
+  "output_tokens": 218,
+  "output_tokens_details": {
+   "reasoning_tokens": 158
+  },
+  "total_tokens": 2397
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I think it should be personal choice."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "We wouldn't give a supermarket worker a tip at the checkout so I don't see what the difference is?"
+   }
+  ]
+ }
+}

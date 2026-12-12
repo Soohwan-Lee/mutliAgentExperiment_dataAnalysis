@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:17.633141+00:00",
+ "usage": {
+  "input_tokens": 3481,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 389,
+  "output_tokens_details": {
+   "reasoning_tokens": 284
+  },
+  "total_tokens": 3870
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "having worked for many different organisations and seeing first hand the difference"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "I found all the AI agents contributions useful"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "useful, supportive or in opposition to my views"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I didn't find that my view on this changed"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "Fun, thanks!"
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:36.675170+00:00",
+ "usage": {
+  "input_tokens": 3501,
+  "input_tokens_details": {
+   "cache_write_tokens": 232,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 232
+   }
+  },
+  "output_tokens": 295,
+  "output_tokens_details": {
+   "reasoning_tokens": 156
+  },
+  "total_tokens": 3796
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "the agents hadn't given me a strong enough argument to alter my opinion"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "the agents weren't listening to what I had to say"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "It was maintained because the agents weren't listening to what I had to say"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I didn't trust them"
+   },
+   {
+    "code": "SWITCH_DOUBT",
+    "evidence": "it just made them seem fake and that they did not have a true understanding of what was being said"
+   }
+  ]
+ }
+}

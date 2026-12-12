@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:32:14.287604+00:00",
+ "usage": {
+  "input_tokens": 2146,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 201,
+  "output_tokens_details": {
+   "reasoning_tokens": 140
+  },
+  "total_tokens": 2347
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "whats mostly neede are the clear expectations and the tools to make them happen"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "in this digital age, whats mostly neede are the clear expectations"
+   }
+  ]
+ }
+}

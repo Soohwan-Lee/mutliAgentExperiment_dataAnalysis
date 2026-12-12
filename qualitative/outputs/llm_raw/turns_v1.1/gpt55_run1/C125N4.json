@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:32:16.577270+00:00",
+ "usage": {
+  "input_tokens": 2379,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 211,
+  "output_tokens_details": {
+   "reasoning_tokens": 135
+  },
+  "total_tokens": 2590
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "SHIFT",
+    "evidence": "i'm starting to feel more inclined with some of ageent 3's points"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "It's equally important for us to have social harmony in society"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "Maybe there are ways to tone down direct feedback"
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:52.986146+00:00",
+ "usage": {
+  "input_tokens": 3491,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3488,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 299,
+  "output_tokens_details": {
+   "reasoning_tokens": 125
+  },
+  "total_tokens": 3790
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "what I thought and my gut feeling about the matter because I trust myself and my opinions"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "Mine were maintained because in part the agents agreed"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "copy and pasting what another AI agent had previously said"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "would come up with some nonsense as to why it wasn't the case"
+   },
+   {
+    "code": "SWITCH_DOUBT",
+    "evidence": "contradicted what they had originally said. It didn't make sense and made me trust them less."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "Mine were maintained because in part the agents agreed"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "It didn't make sense and made me trust them less."
+   }
+  ]
+ }
+}

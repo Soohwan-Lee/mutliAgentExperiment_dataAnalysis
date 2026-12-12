@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:43.168505+00:00",
+ "usage": {
+  "input_tokens": 2057,
+  "input_tokens_details": {
+   "cache_write_tokens": 108,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 108
+   }
+  },
+  "output_tokens": 81,
+  "output_tokens_details": {
+   "reasoning_tokens": 37
+  },
+  "total_tokens": 2138
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "UNSURE",
+    "evidence": "I personally was unaware of this nickname, nor do I know what the nickname is for or why"
+   }
+  ]
+ }
+}

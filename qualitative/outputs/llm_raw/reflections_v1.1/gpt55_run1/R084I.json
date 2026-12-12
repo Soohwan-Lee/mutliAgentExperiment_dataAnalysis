@@ -1,0 +1,59 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:56.489034+00:00",
+ "usage": {
+  "input_tokens": 3530,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 661,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4191
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I wasnt that enlightened on topic"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "I let the AI teach me about it"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "I considered all their points before making decision."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I let them change my opinion"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "I thought they were smarter than me in this aspect"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I liked seeing conflicting opinions"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I felt cared for and understood"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "It was enjoyable"
+   }
+  ]
+ }
+}

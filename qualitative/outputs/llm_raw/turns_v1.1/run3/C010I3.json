@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:27:21.819776+00:00",
+ "usage": {
+  "input_tokens": 2194,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2191,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 61,
+  "output_tokens_details": {
+   "reasoning_tokens": 23
+  },
+  "total_tokens": 2255
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASK",
+    "evidence": "Does this mean that they are not considering any other opinions to being patriotic?"
+   }
+  ]
+ }
+}

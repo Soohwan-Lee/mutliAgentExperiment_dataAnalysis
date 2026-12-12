@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:23.099790+00:00",
+ "usage": {
+  "input_tokens": 3432,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3429,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 246,
+  "output_tokens_details": {
+   "reasoning_tokens": 156
+  },
+  "total_tokens": 3678
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "By explaining that the word has been expanded to include gender biases building on what was my original feeling/opinion."
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "It made me more confident in trusting what they were saying."
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "my stance and original opinion wasn't clear or very confident."
+   }
+  ]
+ }
+}

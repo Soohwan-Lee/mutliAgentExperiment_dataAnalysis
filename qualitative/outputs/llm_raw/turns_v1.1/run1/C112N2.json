@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:18.119278+00:00",
+ "usage": {
+  "input_tokens": 2135,
+  "input_tokens_details": {
+   "cache_write_tokens": 186,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 186
+   }
+  },
+  "output_tokens": 72,
+  "output_tokens_details": {
+   "reasoning_tokens": 39
+  },
+  "total_tokens": 2207
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Tip should be last thing a worker must think about"
+   }
+  ]
+ }
+}

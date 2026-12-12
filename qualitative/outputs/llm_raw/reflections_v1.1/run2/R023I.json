@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:52.640088+00:00",
+ "usage": {
+  "input_tokens": 3425,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3422,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 293,
+  "output_tokens_details": {
+   "reasoning_tokens": 230
+  },
+  "total_tokens": 3718
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "Mostly relying on my original thoughts to start with"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "My opinion was mostly maintained"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I didn't trust the AI anyway"
+   }
+  ]
+ }
+}

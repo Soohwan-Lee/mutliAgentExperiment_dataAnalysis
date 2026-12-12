@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:11.058056+00:00",
+ "usage": {
+  "input_tokens": 3514,
+  "input_tokens_details": {
+   "cache_write_tokens": 245,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 245
+   }
+  },
+  "output_tokens": 366,
+  "output_tokens_details": {
+   "reasoning_tokens": 242
+  },
+  "total_tokens": 3880
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "i tended to stick with my initial thoughts"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "i felt that what i believed was correct and gained approval from agents 1 and 2"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "i tended to stick with my initial thoughts"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "i tended to increase my score as i felt that what i believed was correct"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I found the whole session very interesting and enjoyable"
+   }
+  ]
+ }
+}

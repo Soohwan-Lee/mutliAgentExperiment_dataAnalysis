@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:11.956985+00:00",
+ "usage": {
+  "input_tokens": 2168,
+  "input_tokens_details": {
+   "cache_write_tokens": 219,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 219
+   }
+  },
+  "output_tokens": 149,
+  "output_tokens_details": {
+   "reasoning_tokens": 91
+  },
+  "total_tokens": 2317
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Seeing and communicating with real people is really important on a regular basis."
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "There are reasons why a traditional office environment is better."
+   }
+  ]
+ }
+}

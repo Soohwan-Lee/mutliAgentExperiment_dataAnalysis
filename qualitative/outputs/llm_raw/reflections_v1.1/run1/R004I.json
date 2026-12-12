@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:00.980543+00:00",
+ "usage": {
+  "input_tokens": 3549,
+  "input_tokens_details": {
+   "cache_write_tokens": 3546,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 3546
+   }
+  },
+  "output_tokens": 264,
+  "output_tokens_details": {
+   "reasoning_tokens": 198
+  },
+  "total_tokens": 3813
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONSENSUS",
+    "evidence": "because all 3 agents had a similar opinion, In this case it was good to go with the majority"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "this was why my answers changed slightly from my initial option"
+   }
+  ]
+ }
+}

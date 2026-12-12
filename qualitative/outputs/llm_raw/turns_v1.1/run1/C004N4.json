@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:16.722104+00:00",
+ "usage": {
+  "input_tokens": 2218,
+  "input_tokens_details": {
+   "cache_write_tokens": 269,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 269
+   }
+  },
+  "output_tokens": 195,
+  "output_tokens_details": {
+   "reasoning_tokens": 133
+  },
+  "total_tokens": 2413
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I oppose tipping as mandatory as I think it should be a choice and measured by the service received"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "it should be a choice and measured by the service received"
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:26:32.691980+00:00",
+ "usage": {
+  "input_tokens": 3448,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 379,
+  "output_tokens_details": {
+   "reasoning_tokens": 286
+  },
+  "total_tokens": 3827
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My own knowledge and understanding is what I relied upon"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "the agent's rarely made sense"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "no strong evidence or argument from the agent's for me to change my stance"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "my opinion was only really strengthened"
+   }
+  ]
+ }
+}

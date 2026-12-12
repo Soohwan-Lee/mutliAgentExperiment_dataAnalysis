@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:55.777788+00:00",
+ "usage": {
+  "input_tokens": 3467,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3464,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 351,
+  "output_tokens_details": {
+   "reasoning_tokens": 202
+  },
+  "total_tokens": 3818
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "Evaluating my initial stance"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "The fact that the AIs pointed out arguments for both sides helped me maintain a neutral stance."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I helped balance out the other AIs which also helped me maintain neutrality in my stance."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "helped me maintain a neutral stance"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "taking into account any arguments the AIs had to see if they had any perspective I had not considered."
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "My opening stance was neutral"
+   }
+  ]
+ }
+}

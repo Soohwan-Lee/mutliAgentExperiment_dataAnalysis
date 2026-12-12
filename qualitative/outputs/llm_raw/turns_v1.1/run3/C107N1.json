@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:29:11.458430+00:00",
+ "usage": {
+  "input_tokens": 2058,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2055,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 79,
+  "output_tokens_details": {
+   "reasoning_tokens": 19
+  },
+  "total_tokens": 2137
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "if something cannot be conveyed in a short meeting then a long one is necessary."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "I think it really depends on the content of the meeting."
+   }
+  ]
+ }
+}

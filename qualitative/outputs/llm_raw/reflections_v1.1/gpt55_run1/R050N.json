@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:30.644105+00:00",
+ "usage": {
+  "input_tokens": 3533,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 635,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4168
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "My initial thoughts"
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "based off arguments made by the AI's"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "just parroting each other"
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "that's what it was trained to do"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I liked it, preferred it"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "I took it's arguments more seriously"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I liked it"
+   }
+  ]
+ }
+}

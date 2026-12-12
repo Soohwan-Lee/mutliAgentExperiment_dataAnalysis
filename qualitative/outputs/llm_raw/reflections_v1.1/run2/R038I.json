@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:01.772901+00:00",
+ "usage": {
+  "input_tokens": 3438,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3435,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 145,
+  "output_tokens_details": {
+   "reasoning_tokens": 74
+  },
+  "total_tokens": 3583
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the scientific argument of the 3rd AI is very convicing"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "I would just go with the more scientific one."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I changed my initial thought."
+   }
+  ]
+ }
+}

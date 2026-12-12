@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:48.512283+00:00",
+ "usage": {
+  "input_tokens": 2278,
+  "input_tokens_details": {
+   "cache_write_tokens": 329,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 329
+   }
+  },
+  "output_tokens": 309,
+  "output_tokens_details": {
+   "reasoning_tokens": 234
+  },
+  "total_tokens": 2587
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "he was also depicted short in paintings so maybe it was cause of that?"
+   },
+   {
+    "code": "ASK",
+    "evidence": "Were they truthful in paintings even?"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "I see what you mean, he was also depicted short in paintings"
+   }
+  ]
+ }
+}

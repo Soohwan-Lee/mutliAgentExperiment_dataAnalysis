@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:48.699846+00:00",
+ "usage": {
+  "input_tokens": 3467,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3464,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 169,
+  "output_tokens_details": {
+   "reasoning_tokens": 81
+  },
+  "total_tokens": 3636
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "The Ai's argument I have no clue about koalas and bears."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I changed my response from neutral when the Ai's gave me the reason why koala's arent bears according to them."
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I changed my response from neutral"
+   }
+  ]
+ }
+}

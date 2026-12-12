@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:29:13.418639+00:00",
+ "usage": {
+  "input_tokens": 2271,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2268,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 792,
+  "output_tokens_details": {
+   "reasoning_tokens": 697
+  },
+  "total_tokens": 3063
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "it makes a lot more sense that his nickname was little giant due to the great things he achieved"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "If what you say is true then it makes a lot more sense"
+   },
+   {
+    "code": "UNSURE",
+    "evidence": "I still don't see how 'little' would come into it if he really were average height, though."
+   }
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:18.307507+00:00",
+ "usage": {
+  "input_tokens": 2270,
+  "input_tokens_details": {
+   "cache_write_tokens": 321,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 321
+   }
+  },
+  "output_tokens": 100,
+  "output_tokens_details": {
+   "reasoning_tokens": 33
+  },
+  "total_tokens": 2370
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "with an honest and truthful approach, there can be no misinterpretation."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "your suggestion to not be trutful will lead to the things you are intending to not do."
+   }
+  ]
+ }
+}

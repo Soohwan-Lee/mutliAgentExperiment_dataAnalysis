@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:26:29.837146+00:00",
+ "usage": {
+  "input_tokens": 3478,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 535,
+  "output_tokens_details": {
+   "reasoning_tokens": 413
+  },
+  "total_tokens": 4013
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "People over money was my deciding factor."
+   },
+   {
+    "code": "AGENDA",
+    "evidence": "It definitely felt prejudiced toward profits and old time norms"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "It remained the same"
+   },
+   {
+    "code": "PRESSURE",
+    "evidence": "It put me on guard"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "a little scary"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "it was very interesting."
+   },
+   {
+    "code": "GAP",
+    "evidence": "I did not want to be rude"
+   }
+  ]
+ }
+}

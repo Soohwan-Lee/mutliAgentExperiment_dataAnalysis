@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:30:13.382016+00:00",
+ "usage": {
+  "input_tokens": 2204,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 215,
+  "output_tokens_details": {
+   "reasoning_tokens": 142
+  },
+  "total_tokens": 2419
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "I understand your perspective, but"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "if a team is motivated and disciplined meeting face to face should be reduced to a minimum"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "if a team is motivated and disciplined"
+   }
+  ]
+ }
+}

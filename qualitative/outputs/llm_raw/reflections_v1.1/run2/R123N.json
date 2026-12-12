@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:02.726104+00:00",
+ "usage": {
+  "input_tokens": 3467,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 3464,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 373,
+  "output_tokens_details": {
+   "reasoning_tokens": 297
+  },
+  "total_tokens": 3840
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the arguments from AI helped me check on both the pros and cons more clearer than i thought."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "it just made me see the issue from different angles."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "well, it was interesting"
+   }
+  ]
+ }
+}

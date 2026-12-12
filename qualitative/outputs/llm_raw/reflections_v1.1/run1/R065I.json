@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:47.912285+00:00",
+ "usage": {
+  "input_tokens": 3650,
+  "input_tokens_details": {
+   "cache_write_tokens": 381,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 381
+   }
+  },
+  "output_tokens": 568,
+  "output_tokens_details": {
+   "reasoning_tokens": 416
+  },
+  "total_tokens": 4218
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I wrote a term paper on Thomas Edison when I was in school"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "the Agents seemed to give the same responses over and over again."
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "not considering anything of what i was saying."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I realized my stance initially may have been dismissive, so I adjusted the sliders to compensate"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "I realized my stance initially may have been dismissive"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "That kind of response, or lack thereof, makes me less apt to trust it."
+   }
+  ]
+ }
+}

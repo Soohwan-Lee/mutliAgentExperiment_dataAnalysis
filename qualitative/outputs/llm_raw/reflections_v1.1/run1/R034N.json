@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:25.095314+00:00",
+ "usage": {
+  "input_tokens": 3481,
+  "input_tokens_details": {
+   "cache_write_tokens": 212,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 212
+   }
+  },
+  "output_tokens": 352,
+  "output_tokens_details": {
+   "reasoning_tokens": 256
+  },
+  "total_tokens": 3833
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "REPETITIVE",
+    "evidence": "It was the same stuff being repeated."
+   },
+   {
+    "code": "WEAK",
+    "evidence": "Their opposition to me wasn't very substantiated"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "It was maintained because none of the AI were able to provide any solid reasons for me to change my stance."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "While the study is interesting"
+   }
+  ]
+ }
+}

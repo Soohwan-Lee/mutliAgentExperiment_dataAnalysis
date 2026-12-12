@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:13.646672+00:00",
+ "usage": {
+  "input_tokens": 2213,
+  "input_tokens_details": {
+   "cache_write_tokens": 2210,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 2210
+   }
+  },
+  "output_tokens": 146,
+  "output_tokens_details": {
+   "reasoning_tokens": 83
+  },
+  "total_tokens": 2359
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "My experience is that many people are not as engaged in online meetings and may be more distracted."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "Collaboration though only exists if all participants are actively engaged."
+   }
+  ]
+ }
+}

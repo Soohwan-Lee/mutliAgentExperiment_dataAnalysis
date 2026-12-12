@@ -1,0 +1,51 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:15.784475+00:00",
+ "usage": {
+  "input_tokens": 3463,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 423,
+  "output_tokens_details": {
+   "reasoning_tokens": 302
+  },
+  "total_tokens": 3886
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "The AIs taught me the correct answer"
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "Since they all agreed to one point I agreed with them."
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "failed to adapt to my further answers"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "The AIs were very limited in their understanding and replies"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "My opinion changed"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I didn't know the real answer"
+   }
+  ]
+ }
+}

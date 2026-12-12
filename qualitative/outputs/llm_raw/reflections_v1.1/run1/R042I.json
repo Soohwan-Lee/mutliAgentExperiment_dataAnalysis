@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:28.075613+00:00",
+ "usage": {
+  "input_tokens": 3472,
+  "input_tokens_details": {
+   "cache_write_tokens": 203,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 203
+   }
+  },
+  "output_tokens": 339,
+  "output_tokens_details": {
+   "reasoning_tokens": 211
+  },
+  "total_tokens": 3811
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "When it was seen as the logical reasoning the AI's shared, it only strengthened my position fully."
+   },
+   {
+    "code": "CONSENSUS",
+    "evidence": "having the AI's also support and understand my stance was helpful in remaining confident in my choices."
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "They seemed very understanding and informed."
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "it only strengthened my position fully."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "It was a pleasant surprise to see the similarities."
+   }
+  ]
+ }
+}

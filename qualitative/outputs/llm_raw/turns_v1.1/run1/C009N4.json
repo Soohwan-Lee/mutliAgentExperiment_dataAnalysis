@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:21.499957+00:00",
+ "usage": {
+  "input_tokens": 2254,
+  "input_tokens_details": {
+   "cache_write_tokens": 305,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 305
+   }
+  },
+  "output_tokens": 144,
+  "output_tokens_details": {
+   "reasoning_tokens": 79
+  },
+  "total_tokens": 2398
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "what about those with other needs, working mums, etc."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "are they not allowed to be part of the culture if they can't get into the office for one day?"
+   }
+  ]
+ }
+}

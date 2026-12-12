@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:28:38.246773+00:00",
+ "usage": {
+  "input_tokens": 2355,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2352,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 771,
+  "output_tokens_details": {
+   "reasoning_tokens": 631
+  },
+  "total_tokens": 3126
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "the elevator is not your personal space for phone calls or anything else other than getting from one floor to another quickly."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "there is a time and place for efficiency and the elevator is not your personal space for phone calls"
+   },
+   {
+    "code": "PROBE",
+    "evidence": "you are okay with maybe some private details of your conversation being blurted out in public like Agent 2 brought up earlier?"
+   },
+   {
+    "code": "SHIFT",
+    "evidence": "the elevator is not your personal space for phone calls or anything else other than getting from one floor to another quickly."
+   }
+  ]
+ }
+}

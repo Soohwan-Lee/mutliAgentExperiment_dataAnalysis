@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:08.042634+00:00",
+ "usage": {
+  "input_tokens": 2216,
+  "input_tokens_details": {
+   "cache_write_tokens": 267,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 267
+   }
+  },
+  "output_tokens": 107,
+  "output_tokens_details": {
+   "reasoning_tokens": 35
+  },
+  "total_tokens": 2323
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I very mch prefer offline meetings to online because there's so much more that can be taken into account"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "like agent 3 pointed out non verbal cues which are way easier to read in an offline seting."
+   }
+  ]
+ }
+}

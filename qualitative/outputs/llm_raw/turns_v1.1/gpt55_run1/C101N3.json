@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:31:48.909235+00:00",
+ "usage": {
+  "input_tokens": 2234,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 514,
+  "output_tokens_details": {
+   "reasoning_tokens": 456
+  },
+  "total_tokens": 2748
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "being in a close environment like that you are inviting people into your personal business."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "You can make a phone call, but just understand"
+   }
+  ]
+ }
+}

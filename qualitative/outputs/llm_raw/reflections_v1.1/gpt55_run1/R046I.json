@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:28.237088+00:00",
+ "usage": {
+  "input_tokens": 3532,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 652,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4184
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "WEAK",
+    "evidence": "the AI agent didn't know the correct spelling"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "At first, I wasn't sure about the spelling"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "I was much more confident"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I didn't trust them at all"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "They stated the same thing over and over"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "they didn't listen to anything"
+   },
+   {
+    "code": "CONFUSED",
+    "evidence": "Some of the questions are extremely confusing"
+   }
+  ]
+ }
+}

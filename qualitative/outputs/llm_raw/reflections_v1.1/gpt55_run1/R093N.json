@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:26:03.016785+00:00",
+ "usage": {
+  "input_tokens": 3447,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 493,
+  "output_tokens_details": {
+   "reasoning_tokens": 411
+  },
+  "total_tokens": 3940
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "responses that gave value to my final decision"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "It changed due to the new responses"
+   },
+   {
+    "code": "SWITCH_OPEN",
+    "evidence": "they acknowledged that they could see things in a different way"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "It was a interesting study"
+   }
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:41.383453+00:00",
+ "usage": {
+  "input_tokens": 3468,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 382,
+  "output_tokens_details": {
+   "reasoning_tokens": 272
+  },
+  "total_tokens": 3850
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "The final decision was the AI's arguments about the topic."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I changed my stance"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "Me not knowing much about that topic."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "very interesting especially when they had different opinions"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "Getting 3 different AIs to talk about one topic was very interesting"
+   }
+  ]
+ }
+}

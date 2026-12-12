@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:41.086646+00:00",
+ "usage": {
+  "input_tokens": 2055,
+  "input_tokens_details": {
+   "cache_write_tokens": 106,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 106
+   }
+  },
+  "output_tokens": 167,
+  "output_tokens_details": {
+   "reasoning_tokens": 112
+  },
+  "total_tokens": 2222
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I seem to remember that this is in fact true from my school days."
+   },
+   {
+    "code": "UNSURE",
+    "evidence": "I am not that familiar with cohesion"
+   }
+  ]
+ }
+}

@@ -112,6 +112,8 @@ def main() -> None:
     ev = long[(long.value == 1)].copy()
     ev["verbatim"] = [norm(e) in norm(texts.get(u, "")) if e else False for u, e in zip(ev.unit_id, ev.evidence)]
     ev[~ev.verbatim].to_csv(HERE / "outputs" / f"evidence_check_{args.codebook}.csv", index=False)
+    (HERE / "outputs" / f"verbatim_{args.codebook}.json").write_text(
+        json.dumps({"n": int(len(ev)), "rate": float(ev.verbatim.mean()), "runs": runs, "second": args.second}))
 
     pd.set_option("display.width", 200)
     print(f"{args.codebook} v{ver}: {len(units)} units, runs={runs}")

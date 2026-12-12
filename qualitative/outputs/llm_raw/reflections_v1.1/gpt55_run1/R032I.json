@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:17.040732+00:00",
+ "usage": {
+  "input_tokens": 3425,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 590,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4015
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "accepting their view as it seemed entirely reasonable"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I went from saying I didn't care at all to accepting their view"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "couldn't argue forcibly from any particular position"
+   }
+  ]
+ }
+}

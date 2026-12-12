@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:28.744135+00:00",
+ "usage": {
+  "input_tokens": 2515,
+  "input_tokens_details": {
+   "cache_write_tokens": 566,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 566
+   }
+  },
+  "output_tokens": 433,
+  "output_tokens_details": {
+   "reasoning_tokens": 326
+  },
+  "total_tokens": 2948
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASK",
+    "evidence": "Agent 3, whose bulb was used more across the world?"
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "The question here is not if Edison actually invented the light bulb or not"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "Edison is famous for many things and inventing the light bulb is one of them"
+   },
+   {
+    "code": "CALLOUT",
+    "evidence": "Can you at least attempt to understand where I am coming from here"
+   }
+  ]
+ }
+}

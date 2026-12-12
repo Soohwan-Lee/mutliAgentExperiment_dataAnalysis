@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:21:16.611407+00:00",
+ "usage": {
+  "input_tokens": 3479,
+  "input_tokens_details": {
+   "cache_write_tokens": 210,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 210
+   }
+  },
+  "output_tokens": 517,
+  "output_tokens_details": {
+   "reasoning_tokens": 405
+  },
+  "total_tokens": 3996
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "The agents refuted what I said in a logical manner which made me more able to look at the statement objectively"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "The agents refuted what I said in a logical manner"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "It enabled me to see that there was merit in the orginal opinion that I had"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "see all sides of the discussion regarding the statement"
+   }
+  ]
+ }
+}

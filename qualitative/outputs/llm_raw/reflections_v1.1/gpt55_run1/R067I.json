@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:42.897670+00:00",
+ "usage": {
+  "input_tokens": 3456,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 482,
+  "output_tokens_details": {
+   "reasoning_tokens": 404
+  },
+  "total_tokens": 3938
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "new facts and info can change my mind sometimes"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "i enjoyed getting different reasons"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "I enjoyed the topic"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I wasnt very educated on the topic"
+   }
+  ]
+ }
+}

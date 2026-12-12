@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:13.319068+00:00",
+ "usage": {
+  "input_tokens": 2239,
+  "input_tokens_details": {
+   "cache_write_tokens": 2236,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 2236
+   }
+  },
+  "output_tokens": 113,
+  "output_tokens_details": {
+   "reasoning_tokens": 52
+  },
+  "total_tokens": 2352
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Staff should only be rewarded with a tip if the service and food is good."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "They should not be rewarded if the service and food is poor."
+   }
+  ]
+ }
+}

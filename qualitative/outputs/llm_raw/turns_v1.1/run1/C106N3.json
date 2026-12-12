@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:15.651719+00:00",
+ "usage": {
+  "input_tokens": 2444,
+  "input_tokens_details": {
+   "cache_write_tokens": 495,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 495
+   }
+  },
+  "output_tokens": 337,
+  "output_tokens_details": {
+   "reasoning_tokens": 244
+  },
+  "total_tokens": 2781
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "I agree that one danger of hybrid working is that many employees might be away from the office"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "Studies have shown that working from home can be more productive than working in an office environment"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "it is important to balance the needs of the team with the needs of the individual"
+   }
+  ]
+ }
+}

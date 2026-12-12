@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:29:09.720862+00:00",
+ "usage": {
+  "input_tokens": 2190,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2187,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 213,
+  "output_tokens_details": {
+   "reasoning_tokens": 150
+  },
+  "total_tokens": 2403
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "It was a scam made up the the british press to curry favour across the isles and diminish his achievements."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "He was no smaller than many of his peers"
+   }
+  ]
+ }
+}

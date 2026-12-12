@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:30:56.052159+00:00",
+ "usage": {
+  "input_tokens": 2247,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 304,
+  "output_tokens_details": {
+   "reasoning_tokens": 206
+  },
+  "total_tokens": 2551
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "I do appreciate the comment about building to better efficiency over time when meeting offline"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "even online meetings can build more effective collaboration over time"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "I also think that even online meetings can build more effective collaboration over time"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "just maybe not as quickly as offline meetings"
+   }
+  ]
+ }
+}

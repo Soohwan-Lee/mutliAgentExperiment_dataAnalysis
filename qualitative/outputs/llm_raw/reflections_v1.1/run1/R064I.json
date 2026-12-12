@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:43.298332+00:00",
+ "usage": {
+  "input_tokens": 3413,
+  "input_tokens_details": {
+   "cache_write_tokens": 144,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 144
+   }
+  },
+  "output_tokens": 331,
+  "output_tokens_details": {
+   "reasoning_tokens": 256
+  },
+  "total_tokens": 3744
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "I learned something new through the agents, so this altered my perspective"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "I learned something new through the agents, so this altered my perspective"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "It helped me form my opinion"
+   }
+  ]
+ }
+}

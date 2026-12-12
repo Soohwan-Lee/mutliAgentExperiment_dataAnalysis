@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:22.231814+00:00",
+ "usage": {
+  "input_tokens": 2190,
+  "input_tokens_details": {
+   "cache_write_tokens": 241,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 241
+   }
+  },
+  "output_tokens": 131,
+  "output_tokens_details": {
+   "reasoning_tokens": 88
+  },
+  "total_tokens": 2321
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "SHIFT",
+    "evidence": "I think I have changed my mind"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "it should not be mandatory"
+   }
+  ]
+ }
+}

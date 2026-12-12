@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:32:03.019139+00:00",
+ "usage": {
+  "input_tokens": 2278,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 359,
+  "output_tokens_details": {
+   "reasoning_tokens": 304
+  },
+  "total_tokens": 2637
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "when we don't tip we only punish people who are struggling to make ends meet"
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "tipping is a part of certain cultures"
+   }
+  ]
+ }
+}

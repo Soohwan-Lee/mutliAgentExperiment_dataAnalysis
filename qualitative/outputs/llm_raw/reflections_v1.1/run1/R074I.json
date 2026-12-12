@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:55.481773+00:00",
+ "usage": {
+  "input_tokens": 3534,
+  "input_tokens_details": {
+   "cache_write_tokens": 265,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 265
+   }
+  },
+  "output_tokens": 568,
+  "output_tokens_details": {
+   "reasoning_tokens": 459
+  },
+  "total_tokens": 4102
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "my most important decision was based on facts from the AI not opinions."
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "compared to the first 2 agents that just agreed with me and didn't really help."
+   },
+   {
+    "code": "MOVED",
+    "evidence": "This is why I changed my mind on the koala question"
+   },
+   {
+    "code": "STARTED_UNSURE",
+    "evidence": "I didn't really know if they were bears or not"
+   }
+  ]
+ }
+}

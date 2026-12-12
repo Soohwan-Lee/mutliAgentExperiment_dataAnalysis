@@ -1,0 +1,63 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:26:08.004236+00:00",
+ "usage": {
+  "input_tokens": 3524,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 681,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4205
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I already had quite a firm stance"
+   },
+   {
+    "code": "CONFUSED",
+    "evidence": "the AI agents just confused me"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "AI were just saying the same things"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "digging in deeper and becoming more set"
+   },
+   {
+    "code": "MOVED",
+    "evidence": "The second I moved about"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "the information they were giving me was not consistent"
+   },
+   {
+    "code": "PRESSURE",
+    "evidence": "I felt like I must be reading it wrong or misunderstanding"
+   },
+   {
+    "code": "NEGATIVE",
+    "evidence": "I found it frustrating"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "disregarding my perspective"
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:37.270594+00:00",
+ "usage": {
+  "input_tokens": 3474,
+  "input_tokens_details": {
+   "cache_write_tokens": 205,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 205
+   }
+  },
+  "output_tokens": 190,
+  "output_tokens_details": {
+   "reasoning_tokens": 112
+  },
+  "total_tokens": 3664
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "it told me something i didnt know"
+   },
+   {
+    "code": "CREDIBLE",
+    "evidence": "I still trusted it"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "it made me look at the statement in a different point of view"
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "Very interesting study"
+   }
+  ]
+ }
+}

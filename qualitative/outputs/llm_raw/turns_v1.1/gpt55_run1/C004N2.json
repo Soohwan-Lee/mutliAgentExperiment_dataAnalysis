@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:29:49.087346+00:00",
+ "usage": {
+  "input_tokens": 2164,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 129,
+  "output_tokens_details": {
+   "reasoning_tokens": 72
+  },
+  "total_tokens": 2293
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I oppose because I dont think wages should be left to the public to pay"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "wages should be left to the public to pay"
+   }
+  ]
+ }
+}

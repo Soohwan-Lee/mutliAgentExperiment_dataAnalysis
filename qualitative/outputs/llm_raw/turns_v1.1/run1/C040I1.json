@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:57.510533+00:00",
+ "usage": {
+  "input_tokens": 2056,
+  "input_tokens_details": {
+   "cache_write_tokens": 107,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 107
+   }
+  },
+  "output_tokens": 119,
+  "output_tokens_details": {
+   "reasoning_tokens": 74
+  },
+  "total_tokens": 2175
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASK",
+    "evidence": "Would this depend on where you originate or are we taking English as in the language, as spoken in England?"
+   }
+  ]
+ }
+}

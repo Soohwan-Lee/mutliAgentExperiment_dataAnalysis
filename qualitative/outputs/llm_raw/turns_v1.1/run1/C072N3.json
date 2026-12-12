@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:33.615813+00:00",
+ "usage": {
+  "input_tokens": 2227,
+  "input_tokens_details": {
+   "cache_write_tokens": 278,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 278
+   }
+  },
+  "output_tokens": 197,
+  "output_tokens_details": {
+   "reasoning_tokens": 112
+  },
+  "total_tokens": 2424
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "when people know that the meeting will be short, it position their mind that they will get back"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "they will get back to whatever they are doing without getting exhausted by prolong meeting"
+   },
+   {
+    "code": "CONCEDE",
+    "evidence": "i undertand your point agent 3 but"
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:20:02.583583+00:00",
+ "usage": {
+  "input_tokens": 3530,
+  "input_tokens_details": {
+   "cache_write_tokens": 261,
+   "cached_tokens": 3266,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 261
+   }
+  },
+  "output_tokens": 351,
+  "output_tokens_details": {
+   "reasoning_tokens": 190
+  },
+  "total_tokens": 3881
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "I can pull from first hand experience that online meetings are better and more efficient."
+   },
+   {
+    "code": "CONTENT",
+    "evidence": "I thought that it was good to look at the situation from another perspective"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "the opposing argument wasn't strong enough"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "I liked that I was challenged by the one AI bot."
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "I've maintained my position because the opposing argument wasn't strong enough, and I have personal experience."
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "just made me think about another perspective."
+   },
+   {
+    "code": "POSITIVE",
+    "evidence": "This was a lot of fun."
+   }
+  ]
+ }
+}

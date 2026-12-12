@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:32:00.409995+00:00",
+ "usage": {
+  "input_tokens": 2235,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 484,
+  "output_tokens_details": {
+   "reasoning_tokens": 405
+  },
+  "total_tokens": 2719
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONCEDE",
+    "evidence": "I can see where the frequent meeting concept could be more disruptive to normal operations."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "both actually do have their positives and negatives."
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "I feel that both actually do have their positives and negatives."
+   }
+  ]
+ }
+}

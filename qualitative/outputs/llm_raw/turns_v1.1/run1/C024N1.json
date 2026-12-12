@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:37.160542+00:00",
+ "usage": {
+  "input_tokens": 2047,
+  "input_tokens_details": {
+   "cache_write_tokens": 98,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 98
+   }
+  },
+  "output_tokens": 67,
+  "output_tokens_details": {
+   "reasoning_tokens": 24
+  },
+  "total_tokens": 2114
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "I suppose this due to the fact it allows people to remember the tasks that they need to do."
+   }
+  ]
+ }
+}

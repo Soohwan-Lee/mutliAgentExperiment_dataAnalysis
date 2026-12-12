@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:30.969888+00:00",
+ "usage": {
+  "input_tokens": 2445,
+  "input_tokens_details": {
+   "cache_write_tokens": 496,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 496
+   }
+  },
+  "output_tokens": 484,
+  "output_tokens_details": {
+   "reasoning_tokens": 413
+  },
+  "total_tokens": 2929
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Making phone calls in an elevator is rude and unsophisticated. It shows a lack of professionalism and patience."
+   },
+   {
+    "code": "CALLOUT",
+    "evidence": "but you did not really care to read that did you, Agent 3?"
+   }
+  ]
+ }
+}

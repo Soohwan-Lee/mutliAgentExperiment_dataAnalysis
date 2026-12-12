@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:31.088965+00:00",
+ "usage": {
+  "input_tokens": 2206,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2203,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 286,
+  "output_tokens_details": {
+   "reasoning_tokens": 222
+  },
+  "total_tokens": 2492
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "It shows how any \"normal\", average man can really be a huge presence in the world through their actions"
+   },
+   {
+    "code": "AGREE",
+    "evidence": "Undoubtably the impact made by Napoleon was great."
+   }
+  ]
+ }
+}

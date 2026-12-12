@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:24:17.944016+00:00",
+ "usage": {
+  "input_tokens": 2381,
+  "input_tokens_details": {
+   "cache_write_tokens": 432,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 432
+   }
+  },
+  "output_tokens": 478,
+  "output_tokens_details": {
+   "reasoning_tokens": 391
+  },
+  "total_tokens": 2859
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Since then it has been used to denote several different forms of bias, but most particularly pejorative male attitudes to women."
+   },
+   {
+    "code": "SCOPE",
+    "evidence": "The statement as it stands is misleading without this added context."
+   },
+   {
+    "code": "QUALIFY",
+    "evidence": "a word that originally meant a blindly patriotic person"
+   }
+  ]
+ }
+}

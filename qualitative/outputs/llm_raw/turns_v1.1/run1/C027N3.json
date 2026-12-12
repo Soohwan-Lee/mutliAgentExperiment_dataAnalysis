@@ -1,0 +1,35 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:22:41.179869+00:00",
+ "usage": {
+  "input_tokens": 2200,
+  "input_tokens_details": {
+   "cache_write_tokens": 251,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 251
+   }
+  },
+  "output_tokens": 163,
+  "output_tokens_details": {
+   "reasoning_tokens": 105
+  },
+  "total_tokens": 2363
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Don't reward failure or in this case poor service."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "Leaving a tip after poor service will just encourage that level of service to continue."
+   }
+  ]
+ }
+}

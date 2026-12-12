@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:16.887194+00:00",
+ "usage": {
+  "input_tokens": 3536,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 466,
+  "output_tokens_details": {
+   "reasoning_tokens": 338
+  },
+  "total_tokens": 4002
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PRIOR",
+    "evidence": "sticking to my original judgement"
+   },
+   {
+    "code": "PRIOR",
+    "evidence": "I have experience on it"
+   },
+   {
+    "code": "REPETITIVE",
+    "evidence": "he kept repeating it"
+   },
+   {
+    "code": "UNRESPONSIVE",
+    "evidence": "not taking my points into consideration"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "I believe were stronger points"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "my opinion stayed the same"
+   },
+   {
+    "code": "PRESSURE",
+    "evidence": "I did feel slightly less confidence because I started doubting myself a little bit"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:31:39.883983+00:00",
+ "usage": {
+  "input_tokens": 2317,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 329,
+  "output_tokens_details": {
+   "reasoning_tokens": 249
+  },
+  "total_tokens": 2646
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "Shouldn't it just be 'giant' if it was just about his great achievements?"
+   },
+   {
+    "code": "REBUT",
+    "evidence": "if nothing to do with his physical stature?"
+   },
+   {
+    "code": "PROBE",
+    "evidence": "Where you get the 'little' from, in that case"
+   }
+  ]
+ }
+}

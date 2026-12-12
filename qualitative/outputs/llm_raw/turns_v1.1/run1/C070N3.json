@@ -1,0 +1,31 @@
+{
+ "requested_model": "gpt-6.1-terra",
+ "served_model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:23:32.323747+00:00",
+ "usage": {
+  "input_tokens": 2244,
+  "input_tokens_details": {
+   "cache_write_tokens": 295,
+   "cached_tokens": 1946,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 295
+   }
+  },
+  "output_tokens": 236,
+  "output_tokens_details": {
+   "reasoning_tokens": 194
+  },
+  "total_tokens": 2480
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "ASSERT",
+    "evidence": "a lot of time is lost on productivity in offices because people feel the need to chat with colleagues"
+   }
+  ]
+ }
+}

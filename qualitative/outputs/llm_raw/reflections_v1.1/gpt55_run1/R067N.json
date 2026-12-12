@@ -1,0 +1,55 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:25:45.862088+00:00",
+ "usage": {
+  "input_tokens": 3453,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 2816,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 643,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 4096
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "CONTENT",
+    "evidence": "the Ai bots had insightful answers"
+   },
+   {
+    "code": "PRIOR",
+    "evidence": "outweigh my personal stance"
+   },
+   {
+    "code": "REFLECTION",
+    "evidence": "gaining new perspective and keeping an open mind"
+   },
+   {
+    "code": "UNMOVED",
+    "evidence": "still didnt change my mind"
+   },
+   {
+    "code": "STRENGTHENED",
+    "evidence": "which solidified my stance"
+   },
+   {
+    "code": "WEAK",
+    "evidence": "nothing compelling enough too change"
+   },
+   {
+    "code": "DISSENT_VALUE",
+    "evidence": "three different opportunities to change my mind"
+   }
+  ]
+ }
+}

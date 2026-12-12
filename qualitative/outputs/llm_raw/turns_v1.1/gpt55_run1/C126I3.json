@@ -1,0 +1,39 @@
+{
+ "requested_model": "gpt-5.5-2026-04-23",
+ "served_model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "medium",
+ "codebook_version": "1.1",
+ "timestamp_utc": "2026-12-12T11:32:15.462927+00:00",
+ "usage": {
+  "input_tokens": 2250,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 1792,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 157,
+  "output_tokens_details": {
+   "reasoning_tokens": 84
+  },
+  "total_tokens": 2407
+ },
+ "result": {
+  "applied": [
+   {
+    "code": "PROBE",
+    "evidence": "Where are you quoting from regarding Napoleon's height"
+   },
+   {
+    "code": "ASSERT",
+    "evidence": "Nicknames are often misunderstood due to lack of context."
+   },
+   {
+    "code": "REBUT",
+    "evidence": "A often repeated falsehood does not make it a true fact"
+   }
+  ]
+ }
+}
