@@ -9,6 +9,7 @@ uv sync                                        # Python >= 3.11
 uv run python src/09_analysis.py               # descriptive tables and tests   -> outputs/analysis/
 uv run python src/13_process_analysis.py       # turn-level, switch, semantic   -> outputs/analysis/process_*
 uv run python src/14_contrasts.py              # exploratory timing, accounts and factual endpoints
+uv run python src/15_person_situation.py       # cross-task consistency within participants
 uv run python src/10_export_tex.py [--paper ../../<manuscript repo>]   # numbers and tables -> outputs/tex/
 ```
 
@@ -34,6 +35,7 @@ All LLM outputs and embeddings are cached, so these steps need no API key. Scrip
 | 12 | `12_check_codebook.py` | Checks that every codebook example occurs verbatim in the dev split | console |
 | 13 | `13_process_analysis.py` | GEE of the opinion updates before and after each move; Diffusion vs. Minority cycle updates; semantic measures vs. appraisals; GEE robustness of the Toward/Away contrasts with participant clusters | `outputs/analysis/process_*`, `outputs/figure_data/process.json` |
 | 14 | `14_contrasts.py` | Paired update contrasts, threshold sensitivity, final polarity and ASK by correctness interaction | `outputs/analysis/contrasts.json` |
+| 15 | `15_person_situation.py` | Which outcomes recur within a person across the two tasks: trajectory agreement, net-movement correlation, condition-stratified Mantel–Haenszel tests per code (BH), agent-adjusted GEE for recurring appraisals, task-order check | `outputs/analysis/person_*` |
 
 ## Trajectories
 

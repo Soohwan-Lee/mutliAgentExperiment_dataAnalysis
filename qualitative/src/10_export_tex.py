@@ -275,6 +275,12 @@ def numbers() -> None:
         for k, v in json.loads(pf.read_text()).items():
             put(k, v)
 
+    # Numbers from 15_person_situation.py (keys already prefixed "person:").
+    pn = A / "person_numbers.json"
+    if pn.exists():
+        for k, v in json.loads(pn.read_text()).items():
+            put(k, v)
+
     for key, value in json.loads((A / "contrasts.json").read_text()).items():
         put("check:" + key, value)
 
