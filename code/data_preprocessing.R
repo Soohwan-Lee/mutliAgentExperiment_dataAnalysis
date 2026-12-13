@@ -13,15 +13,20 @@ library(lubridate)
 
 
 ### Participant List Refining ###
+# The identifiable originals (with Prolific IDs) are not in the public repository. Each has a public
+# copy with the suffix _deid.csv in which every Prolific/study/session ID is replaced by a keyed
+# pseudonym (same pseudonym in every file, so joins still work) and completion codes are blanked.
+# The script uses an original if it exists locally and the _deid copy otherwise.
+deid <- function(p) if (file.exists(p)) p else sub("\\.csv$", "_deid.csv", p)
 
 # Paths (Windows에서도 슬래시는 / 로 써도 됩니다) -------------------------
 raw_dir      <- "C:/Users/USER/Desktop/github/mutliAgentExperiment_dataAnalysis/raw_data"
 refined_dir  <- "C:/Users/USER/Desktop/github/mutliAgentExperiment_dataAnalysis/refined_data"
 
-path_participants <- file.path(raw_dir, "participants_rows.csv")
+path_participants <- deid(file.path(raw_dir, "participants_rows.csv"))
 # 파일명 오타 주의: 요청하신 경로 그대로 사용합니다 (demograhpic_1)
-path_prolific_1   <- file.path(raw_dir, "prolific_export_demograhpic_1.csv")
-path_prolific_2   <- file.path(raw_dir, "prolific_export_demographic_2.csv")
+path_prolific_1   <- deid(file.path(raw_dir, "prolific_export_demograhpic_1.csv"))
+path_prolific_2   <- deid(file.path(raw_dir, "prolific_export_demographic_2.csv"))
 
 # Helper: 가장 먼저 매칭되는 컬럼명을 찾아주는 함수 -----------------------
 pick_col <- function(df, candidates) {
@@ -226,7 +231,7 @@ base_out <- "C:/Users/USER/Desktop/github/mutliAgentExperiment_dataAnalysis/refi
 dir.create(base_out, recursive = TRUE, showWarnings = FALSE)
 
 # 마스터 파일 탐색: raw_data 또는 refined_data 중 존재하는 곳 사용
-master_candidates <- file.path(c(base_raw, base_out), "FINAL_participants_rows_refined_reindexed.csv")
+master_candidates <- sapply(file.path(c(base_raw, base_out), "FINAL_participants_rows_refined_reindexed.csv"), deid)
 master_candidates_exists <- file.exists(master_candidates)
 if (!any(master_candidates_exists)) {
   stop("FINAL_participants_rows_refined_reindexed.csv 파일을 raw_data나 refined_data에서 찾을 수 없습니다. master_path를 직접 지정하세요.")

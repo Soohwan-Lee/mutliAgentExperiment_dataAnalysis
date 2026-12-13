@@ -1,3 +1,13 @@
 qualitative/outputs/embeddings/
 .DS_Store
 **/.DS_Store
+
+# Identifiable originals (Prolific IDs) stay local; pseudonymised *_deid.csv copies are public.
+.pseudonym_key
+raw_data/participants_rows.csv
+raw_data/prolific_export_demograhpic_1.csv
+raw_data/prolific_export_demographic_2.csv
+refined_data/FINAL_participants_rows_refined_reindexed.csv
+refined_data/approved_prolific_ids_from_exports.csv
+refined_data/participants_rows_dropped_not_approved.csv
+refined_data/participants_rows_refined.csv

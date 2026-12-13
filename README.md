@@ -68,6 +68,7 @@ Re-running the LLM coding (`src/04_llm_code.py`) or the embeddings (`src/08b_sem
 ## Data and privacy
 
 - Use `qualitative/data/` for analysis of the chat and reflection text. It is keyed by `participant_no` only, and one passage that a participant asked to keep private is redacted (`qualitative/data/redactions.json`).
+- Recruitment records (`raw_data/participants_rows*`, `raw_data/prolific_export_*`, `refined_data/*participants_rows*`, `refined_data/approved_prolific_ids*`) are published only as `*_deid.csv` copies: every Prolific, study and session ID is replaced by a keyed pseudonym (consistent across files, so joins still work) and completion codes are blanked. The identifiable originals are kept offline.
 - Only de-identified text was sent to external APIs, with `store=False`.
 - Participants consented to the use of their responses for research. Please do not attempt to re-identify participants.
 
