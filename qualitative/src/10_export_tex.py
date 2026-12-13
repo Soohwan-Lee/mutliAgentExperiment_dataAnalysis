@@ -55,7 +55,8 @@ def esc(s: str) -> str:
 def numbers() -> None:
     s = pd.read_csv(HERE / "data" / "sessions.csv")
     turns = pd.read_csv(HERE / "data" / "turns.csv")
-    put("nSessions", len(s)); put("nParticipants", s.participant_no.nunique()); put("nTurns", len(turns))
+    put("nSessions", len(s)); put("nParticipants", s.participant_no.nunique())
+    put("nTurns", f"{len(turns):,}".replace(",", "{,}"))
     put("nReflections", len(pd.read_csv(HERE / "data" / "reflections.csv")))
     for g in ["Away", "Toward", "Mixed"]:
         put(f"trajall:{g}", int((s.trajectory == g).sum()))

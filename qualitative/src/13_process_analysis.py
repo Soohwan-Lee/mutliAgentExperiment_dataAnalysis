@@ -335,7 +335,7 @@ def main() -> None:
     for tt in ("informative", "normative"):
         sub = st_all[st_all.task_type == tt]
         rho, rp = spearmanr(sub.conf_T0, sub.net_toward.abs())
-        NUM[f"conf:rho:{tt}"] = f"{rho:.2f}".replace("-", "$-$")
+        NUM[f"conf:rho:{tt}"] = f"{rho:.2f}".replace("-", r"\ensuremath{-}")
         NUM[f"conf:rho:{tt}:p"] = fp(rp)
         for tr in ("Toward", "Away", "Mixed"):
             NUM[f"conf:mean:{tt}:{tr}"] = f1(sub.loc[sub.trajectory == tr, "conf_T0"].mean())

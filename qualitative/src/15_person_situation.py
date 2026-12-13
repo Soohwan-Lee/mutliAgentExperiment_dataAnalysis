@@ -33,7 +33,7 @@ def fp(p: float) -> str:
 
 
 def r2(x: float) -> str:
-    return f"{x:.2f}".replace("0.", ".", 1).replace("-", "$-$")
+    return f"{x:.2f}".replace("0.", ".", 1).replace("-", r"\ensuremath{-}")
 
 
 def wide(col: str) -> pd.DataFrame:
@@ -53,7 +53,7 @@ pn, pi = w.normative.value_counts(normalize=True), w.informative.value_counts(no
 NUM["trajSameExp"] = f"{127 * sum(pn.get(k, 0) * pi.get(k, 0) for k in pn.index):.0f}"
 wn = wide("net_toward")
 rho = stats.spearmanr(wn.normative, wn.informative)
-NUM["netRho"] = r2(rho.statistic).replace("$-$.00", ".00")
+NUM["netRho"] = r2(rho.statistic).replace(r"\ensuremath{-}.00", ".00")
 NUM["netRhoP"] = fp(rho.pvalue)
 # same question within each structure
 for c in ["Majority", "Minority", "Diffusion"]:
@@ -106,29 +106,32 @@ for m in ["sem_self_repetition", "sem_cross_similarity", "sem_responsiveness"]:
     NUM[f"agentRhoP:{m}"] = fp(rr.pvalue)
 
 # --- 3b. Does an appraisal recur even when the agents' measured behaviour in the second task is held fixed?
-# Logistic model across the two directions (code in task B ~ code in task A + agent measure in task B +
-# condition + task B), with participant clusters.
+# Chronological logistic model (n = 127 participants): predict second-task appraisal from first-task
+# appraisal, adjusting for the second task's demeaned/standardised agent measures, condition and task type.
 pairs = {"REPETITIVE": ["sem_self_repetition", "sem_cross_similarity"], "UNRESPONSIVE": ["sem_responsiveness"]}
-agm = ag.merge(s[["participant_no", "task_type"] + list(pairs)], on=["participant_no", "task_type"])
-other = agm.copy()
-other["task_type"] = other.task_type.map({"normative": "informative", "informative": "normative"})
+agm = ag.merge(s[["participant_no", "task_type", "task_position"] + list(pairs)],
+               on=["participant_no", "task_type"], validate="1:1")
+first = agm[agm.task_position == 1].set_index("participant_no").sort_index()
+second = agm[agm.task_position == 2].set_index("participant_no").sort_index()
+assert len(first) == 127 and len(second) == 127 and (first.index == second.index).all()
 for code, ms in pairs.items():
-    d = agm.merge(other[["participant_no", "task_type", code]].rename(columns={code: "other"}),
-                  on=["participant_no", "task_type"])
+    d = second.copy()
+    d["first_code"] = first[code]
     for m in ms:
         d[m] = (d[m] - d.groupby(["condition", "task_type"])[m].transform("mean")) / d[m].std()
-    f = f"{code} ~ other + " + " + ".join(ms) + " + C(condition) + C(task_type)"
-    g = smf.gee(f, "participant_no", d, cov_struct=sm.cov_struct.Independence(), family=sm.families.Binomial()).fit()
-    NUM[f"adj:{code}:or"] = f"{np.exp(g.params['other']):.1f}"
-    NUM[f"adj:{code}:p"] = fp(g.pvalues["other"])
+    f = f"{code} ~ first_code + " + " + ".join(ms) + " + C(condition) + C(task_type)"
+    fit = smf.logit(f, d).fit(disp=False)
+    assert fit.mle_retvals["converged"] and fit.nobs == 127
+    NUM[f"adj:{code}:or"] = f"{np.exp(fit.params['first_code']):.1f}"
+    NUM[f"adj:{code}:p"] = fp(fit.pvalues["first_code"])
     for m in ms:
-        NUM[f"adj:{code}:{m}:p"] = fp(g.pvalues[m])
+        NUM[f"adj:{code}:{m}:p"] = fp(fit.pvalues[m])
 
 # --- 4. Task order (robustness): did the second task go differently? --------------------------------
 s["second"] = (s.task_position == 2).astype(int)
 g = smf.gee("net_toward ~ second + C(task_type) + C(condition)", "participant_no", s,
             cov_struct=sm.cov_struct.Exchangeable()).fit()
-NUM["orderB"] = f"{g.params['second']:.1f}".replace("-", "$-$")
+NUM["orderB"] = f"{g.params['second']:.1f}".replace("-", r"\ensuremath{-}")
 NUM["orderP"] = fp(g.pvalues["second"])
 s["toward"] = (s.trajectory == "Toward").astype(int)
 g = smf.gee("toward ~ second + C(task_type) + C(condition)", "participant_no", s,

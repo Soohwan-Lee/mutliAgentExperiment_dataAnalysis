@@ -16,6 +16,10 @@ assert len(s) == 254 and not s.duplicated(key).any()
 out = {}
 
 
+def fp(p: float) -> str:
+    return "< .001" if p < 0.001 else f"{p:.3f}".lstrip("0")
+
+
 def count(name, mask):
     out[name] = int(mask.sum())
 
@@ -52,7 +56,7 @@ for name, extra in [("raw", ""), ("adjusted", " + conf_T0 + abs(op_T0)")]:
     term = "any_ASK:wrong"
     for suffix, val in zip(["OR", "Lo", "Hi"], [fit.params[term], *fit.conf_int().loc[term]]):
         out[name + suffix] = f"{np.exp(val):.2f}"
-    out[name + "P"] = f"{fit.pvalues[term]:.3f}"
+    out[name + "P"] = fp(float(fit.pvalues[term]))
 
 # Contrasting non-validation cases on the same statement.
 for uid in ["R007I", "R067I"]:
@@ -78,7 +82,7 @@ for move in moves:
         out[move + suffix] = f"{val:.1f}"
     ps.append(fit.pvalues[move])
 for move, p in zip(moves, multipletests(ps, method="fdr_bh")[1]):
-    out[move + "Q"] = f"{p:.4f}"
+    out[move + "Q"] = fp(float(p))
 
 (A / "contrasts.json").write_text(json.dumps(out, indent=2) + "\n")
 print(out)

@@ -40,11 +40,11 @@
   "rawOR": "6.23",
   "rawLo": "1.21",
   "rawHi": "32.13",
-  "rawP": "0.029",
+  "rawP": ".029",
   "adjustedOR": "7.07",
   "adjustedLo": "1.33",
   "adjustedHi": "37.59",
-  "adjustedP": "0.022",
+  "adjustedP": ".022",
   "R007IT0": 0,
   "R007IT1": 28,
   "R007IT2": 32,
@@ -64,7 +64,7 @@
   "AGREEB": "2.3",
   "AGREELo": "-1.5",
   "AGREEHi": "6.1",
-  "REBUTQ": "0.4531",
-  "SHIFTQ": "0.1231",
-  "AGREEQ": "0.3580"
+  "REBUTQ": ".453",
+  "SHIFTQ": ".123",
+  "AGREEQ": ".358"
 }
